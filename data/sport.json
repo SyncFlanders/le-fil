@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-29T14:19+00:00",
+ "genere_le": "2026-11-29T21:51+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -291,20 +291,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
    "prochains": [
     {
-     "date": "2026-11-29T18:00Z",
-     "competition": "Regular Season",
-     "adversaire": "Tennessee Titans",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-     "domicile": true,
-     "lieu": "EverBank Stadium",
-     "tv": [
-      "Fox"
-     ],
-     "termine": false,
-     "id": "401873090",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-06T18:00Z",
      "competition": "Regular Season",
      "adversaire": "Chicago Bears",
@@ -331,51 +317,65 @@
      "termine": false,
      "id": "401873123",
      "ligue": ""
+    },
+    {
+     "date": "2026-12-20T18:00Z",
+     "competition": "Regular Season",
+     "adversaire": "Houston Texans",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+     "domicile": false,
+     "lieu": "Reliant Stadium",
+     "tv": [
+      "CBS"
+     ],
+     "termine": false,
+     "id": "401873132",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-11-22T21:25Z",
+    "date": "2026-11-29T18:00Z",
     "competition": "Regular Season",
-    "adversaire": "New York Giants",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-    "domicile": false,
-    "lieu": "MetLife Stadium",
+    "adversaire": "Tennessee Titans",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+    "domicile": true,
+    "lieu": "EverBank Stadium",
     "tv": [
-     "CBS"
+     "Fox"
     ],
     "termine": true,
-    "id": "401873069",
+    "id": "401873090",
     "ligue": "",
-    "score": "18-23",
-    "resultat": "D",
+    "score": "37-20",
+    "resultat": "V",
     "tops": [
      {
       "nom": "Trevor Lawrence",
       "poste": "Passes",
       "numero": "16",
       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-      "valeur": "25/47, 301 yds, 1 TD, 2 int."
+      "valeur": "25/31, 258 yds"
      },
      {
-      "nom": "Bhayshul Tuten",
+      "nom": "Ameer Abdullah",
       "poste": "Course",
-      "numero": "33",
-      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4882093.png",
-      "valeur": "10 courses, 33 yds"
+      "numero": "20",
+      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/2576336.png",
+      "valeur": "8 courses, 43 yds"
      },
      {
-      "nom": "Parker Washington",
+      "nom": "Jakobi Meyers",
       "poste": "Réception",
-      "numero": "11",
-      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4432620.png",
-      "valeur": "8 réc., 103 yds"
+      "numero": "3",
+      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3916433.png",
+      "valeur": "6 réc., 60 yds"
      },
      {
       "nom": "Josh Hines-Allen",
       "poste": "Sacks",
       "numero": "41",
       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3915239.png",
-      "valeur": "1"
+      "valeur": "1.5"
      }
     ]
    },
@@ -2550,7 +2550,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-11-29T14:19+00:00",
+  "genere_le": "2026-11-29T21:51+00:00",
   "matchs": [
    {
     "id": "401869546",
