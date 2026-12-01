@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-30T17:00+00:00",
+ "genere_le": "2026-12-01T07:46+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -406,10 +406,10 @@
         "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4432773.png"
        },
        {
-        "nom": "Wyatt Milum",
+        "nom": "Cole Van Lanen",
         "poste": "Tackle gauche",
-        "numero": "64",
-        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4431463.png"
+        "numero": "70",
+        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4035791.png"
        },
        {
         "nom": "Emmanuel Pregnon",
@@ -430,10 +430,10 @@
         "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4048231.png"
        },
        {
-        "nom": "Cole Van Lanen",
+        "nom": "Wyatt Milum",
         "poste": "Tackle droit",
-        "numero": "70",
-        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4035791.png"
+        "numero": "64",
+        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4431463.png"
        },
        {
         "nom": "Trevor Lawrence",
@@ -526,10 +526,10 @@
         "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4242149.png"
        },
        {
-        "nom": "Jarrian Jones",
+        "nom": "Jourdan Lewis",
         "poste": "Nickel back",
-        "numero": "4",
-        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426448.png"
+        "numero": "2",
+        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3045207.png"
        }
       ]
      }
@@ -2547,7 +2547,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-11-30T17:00+00:00",
+  "genere_le": "2026-12-01T07:46+00:00",
   "matchs": [
    {
     "id": "401869546",
