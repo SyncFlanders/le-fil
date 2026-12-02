@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-01T07:46+00:00",
+ "genere_le": "2026-12-02T05:51+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -769,7 +769,7 @@
   "mario rivas": {
    "nom": "Mario Rivas",
    "equipe": "real-madrid",
-   "poste": "Défenseur",
+   "poste": "Attaquant",
    "numero": "33",
    "essai_wiki": "2026-11-27T01:02+00:00"
   },
@@ -2321,6 +2321,14 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3916414.png",
    "credit": "ESPN"
   },
+  "cody ford": {
+   "nom": "Cody Ford",
+   "equipe": "jaguars",
+   "poste": "Tackle offensif",
+   "numero": "61",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3707061.png",
+   "credit": "ESPN"
+  },
   "jamal hill": {
    "nom": "Jamal Hill",
    "equipe": "jaguars",
@@ -2335,14 +2343,6 @@
    "poste": "Cornerback",
    "numero": "21",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4577494.png",
-   "credit": "ESPN"
-  },
-  "austin johnson": {
-   "nom": "Austin Johnson",
-   "equipe": "jaguars",
-   "poste": "Tackle défensif",
-   "numero": "99",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/2979591.png",
    "credit": "ESPN"
   },
   "tim jones": {
@@ -2361,14 +2361,6 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4684970.png",
    "credit": "ESPN"
   },
-  "bj ojulari": {
-   "nom": "BJ Ojulari",
-   "equipe": "jaguars",
-   "poste": "Linebacker",
-   "numero": "",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429111.png",
-   "credit": "ESPN"
-  },
   "trebor pena": {
    "nom": "Trebor Pena",
    "equipe": "jaguars",
@@ -2383,6 +2375,14 @@
    "poste": "Running back",
    "numero": "30",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4713118.png",
+   "credit": "ESPN"
+  },
+  "keith taylor": {
+   "nom": "Keith Taylor",
+   "equipe": "jaguars",
+   "poste": "Cornerback",
+   "numero": "32",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4243332.png",
    "credit": "ESPN"
   },
   "michael wortham": {
@@ -2547,7 +2547,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-01T07:46+00:00",
+  "genere_le": "2026-12-02T05:51+00:00",
   "matchs": [
    {
     "id": "401869546",
@@ -2598,7 +2598,7 @@
      "surnom": "Red Raiders",
      "abr": "TTU",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-     "rang": 11,
+     "rang": 9,
      "bilan": "11-1",
      "score": null
     }
@@ -2616,7 +2616,7 @@
      "surnom": "Hurricanes",
      "abr": "MIA",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-     "rang": 7,
+     "rang": 6,
      "bilan": "11-1",
      "score": null
     },
@@ -2625,7 +2625,7 @@
      "surnom": "Demon Deacons",
      "abr": "WAKE",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-     "rang": 8,
+     "rang": 7,
      "bilan": "11-1",
      "score": null
     }
