@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T10:19+00:00",
+ "genere_le": "2026-12-04T07:20+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -703,7 +703,7 @@
    "equipe": "real-madrid",
    "poste": "Gardien",
    "numero": "31",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "thibaut courtois": {
    "nom": "Thibaut Courtois",
@@ -726,14 +726,14 @@
    "equipe": "real-madrid",
    "poste": "Gardien",
    "numero": "26",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "illia voloshyn": {
    "nom": "Illia Voloshyn",
    "equipe": "real-madrid",
    "poste": "Gardien",
    "numero": "39",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "antonio rudiger": {
    "nom": "Antonio Rüdiger",
@@ -804,7 +804,7 @@
    "equipe": "real-madrid",
    "poste": "Attaquant",
    "numero": "33",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "dean huijsen": {
    "nom": "Dean Huijsen",
@@ -819,21 +819,21 @@
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "2",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "joan martinez": {
    "nom": "Joan Martínez",
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "30",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "jesus fortea": {
    "nom": "Jesús Fortea",
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "28",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "bernardo silva": {
    "nom": "Bernardo Silva",
@@ -896,28 +896,28 @@
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "27",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "sergio martinez": {
    "nom": "Sergio Martínez",
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "38",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "jorge cestero": {
    "nom": "Jorge Cestero",
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "29",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "alexis ciria": {
    "nom": "Alexis Ciria",
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "36",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "kylian mbappe": {
    "nom": "Kylian Mbappé",
@@ -956,14 +956,14 @@
    "equipe": "real-madrid",
    "poste": "Attaquant",
    "numero": "35",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "carlos espi": {
    "nom": "Carlos Espí",
    "equipe": "real-madrid",
    "poste": "Attaquant",
    "numero": "19",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "yan diomande": {
    "nom": "Yan Diomande",
@@ -1450,7 +1450,7 @@
    "equipe": "florida-gators",
    "poste": "Linebacker",
    "numero": "14",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "myles graham": {
    "nom": "Myles Graham",
@@ -1569,7 +1569,7 @@
    "equipe": "florida-gators",
    "poste": "Ligne défensive",
    "numero": "56",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "onis konanbanny": {
    "nom": "Onis Konanbanny",
@@ -1648,7 +1648,7 @@
    "equipe": "florida-gators",
    "poste": "Linebacker",
    "numero": "50",
-   "essai_wiki": "2026-11-27T01:02+00:00"
+   "essai_wiki": "2026-12-04T07:20+00:00"
   },
   "elijah owens": {
    "nom": "Elijah Owens",
@@ -1904,14 +1904,6 @@
    "poste": "Tight end",
    "numero": "80",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4244049.png",
-   "credit": "ESPN"
-  },
-  "nick mullens": {
-   "nom": "Nick Mullens",
-   "equipe": "jaguars",
-   "poste": "Quarterback",
-   "numero": "14",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3059989.png",
    "credit": "ESPN"
   },
   "emmanuel pregnon": {
@@ -2346,6 +2338,14 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4431162.png",
    "credit": "ESPN"
   },
+  "carter bradley": {
+   "nom": "Carter Bradley",
+   "equipe": "jaguars",
+   "poste": "Quarterback",
+   "numero": "10",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4362260.png",
+   "credit": "ESPN"
+  },
   "geron christian": {
    "nom": "Geron Christian",
    "equipe": "jaguars",
@@ -2392,6 +2392,14 @@
    "poste": "Tackle offensif",
    "numero": "62",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4684970.png",
+   "credit": "ESPN"
+  },
+  "bj ojulari": {
+   "nom": "BJ Ojulari",
+   "equipe": "jaguars",
+   "poste": "Linebacker",
+   "numero": "51",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429111.png",
    "credit": "ESPN"
   },
   "trebor pena": {
@@ -2580,7 +2588,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-03T10:19+00:00",
+  "genere_le": "2026-12-04T07:20+00:00",
   "matchs": [
    {
     "id": "401869546",

@@ -1,108 +1,108 @@
 {
- "genere_le": "2026-12-03T10:19+00:00",
+ "genere_le": "2026-12-04T07:21+00:00",
  "cours": [
   {
    "id": "^FCHI",
    "sujet": "bourse",
    "nom": "CAC 40",
-   "valeur": 8372.67,
+   "valeur": 8365.59,
    "unite": "pts",
-   "variation": 0.16,
-   "maj": "2026-12-03T10:04+00:00"
+   "variation": 0.08,
+   "maj": "2026-12-03T17:05+00:00"
   },
   {
    "id": "^STOXX50E",
    "sujet": "bourse",
    "nom": "Euro Stoxx 50",
-   "valeur": 6202.02,
+   "valeur": 6221.01,
    "unite": "pts",
-   "variation": -0.14,
-   "maj": "2026-12-03T10:04+00:00"
+   "variation": 0.17,
+   "maj": "2026-12-03T17:00+00:00"
   },
   {
    "id": "^GSPC",
    "sujet": "bourse",
    "nom": "S&P 500",
-   "valeur": 7401.26,
+   "valeur": 7405.98,
    "unite": "pts",
-   "variation": -0.04,
-   "maj": "2026-12-02T21:29+00:00"
+   "variation": 0.06,
+   "maj": "2026-12-03T21:39+00:00"
   },
   {
    "id": "^IXIC",
    "sujet": "bourse",
    "nom": "Nasdaq",
-   "valeur": 24689.012,
+   "valeur": 24773.02,
    "unite": "pts",
-   "variation": -0.45,
-   "maj": "2026-12-02T22:15+00:00"
+   "variation": 0.34,
+   "maj": "2026-12-03T22:15+00:00"
   },
   {
    "id": "^TNX",
    "sujet": "bourse",
    "nom": "Taux US 10 ans",
-   "valeur": 5.076,
+   "valeur": 5.0759997,
    "unite": "%",
-   "variation": 0.44,
-   "maj": "2026-12-02T19:59+00:00",
-   "variation_pb": 2
+   "variation": -0.0,
+   "maj": "2026-12-03T19:59+00:00",
+   "variation_pb": 0
   },
   {
    "id": "EURUSD=X",
    "sujet": "bourse",
    "nom": "Euro / dollar",
-   "valeur": 1.0838,
+   "valeur": 1.0806,
    "unite": "$",
-   "variation": -0.19,
-   "maj": "2026-12-03T10:18+00:00"
+   "variation": -0.35,
+   "maj": "2026-12-04T07:21+00:00"
   },
   {
    "id": "BZ=F",
    "sujet": "bourse",
    "nom": "Pétrole Brent",
-   "valeur": 91.3,
+   "valeur": 89.9,
    "unite": "$",
-   "variation": -4.23,
-   "maj": "2026-12-03T10:09+00:00"
+   "variation": -3.27,
+   "maj": "2026-12-04T07:11+00:00"
   },
   {
    "id": "GC=F",
    "sujet": "bourse",
    "nom": "Or (once)",
-   "valeur": 3742.2,
+   "valeur": 3662.2,
    "unite": "$",
-   "variation": 1.7,
-   "maj": "2026-12-03T10:09+00:00"
+   "variation": -2.88,
+   "maj": "2026-12-04T07:11+00:00"
   },
   {
    "id": "bitcoin",
    "sujet": "crypto",
    "nom": "Bitcoin",
-   "valeur": 49473,
+   "valeur": 47384,
    "unite": "€",
-   "variation": -9.83,
+   "variation": -8.97,
    "sur": "24 h",
-   "maj": "2026-12-03T10:18+00:00"
+   "maj": "2026-12-04T07:20+00:00"
   },
   {
    "id": "ethereum",
    "sujet": "crypto",
    "nom": "Ethereum",
-   "valeur": 1412.87,
+   "valeur": 1439.79,
    "unite": "€",
-   "variation": -7.86,
+   "variation": -1.48,
    "sur": "24 h",
-   "maj": "2026-12-03T10:18+00:00"
+   "maj": "2026-12-04T07:20+00:00"
   },
   {
    "id": "solana",
    "sujet": "crypto",
    "nom": "Solana",
-   "valeur": 60.31,
+   "valeur": 62.61,
    "unite": "€",
-   "variation": -9.43,
+   "variation": 1.81,
    "sur": "24 h",
-   "maj": "2026-12-03T10:18+00:00"
+   "maj": "2026-12-04T07:20+00:00"
   }
  ]
 }
