@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-04T07:20+00:00",
+ "genere_le": "2026-12-04T17:03+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -2588,7 +2588,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-04T07:20+00:00",
+  "genere_le": "2026-12-04T17:03+00:00",
   "matchs": [
    {
     "id": "401869546",
@@ -2749,6 +2749,33 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
      "rang": null,
      "bilan": "8-4",
+     "score": null
+    }
+   },
+   {
+    "id": "401874421",
+    "date": "2026-12-12T17:00Z",
+    "chaine": "ABC",
+    "etat": "pre",
+    "detail": "12/12 - 12:00 PM EST",
+    "neutre": true,
+    "titre": "Cricket Celebration Bowl",
+    "dom": {
+     "nom": "TBD",
+     "surnom": "TBD",
+     "abr": "TBD",
+     "logo": "",
+     "rang": null,
+     "bilan": "",
+     "score": null
+    },
+    "ext": {
+     "nom": "TBD",
+     "surnom": "TBD",
+     "abr": "TBD",
+     "logo": "",
+     "rang": null,
+     "bilan": "",
      "score": null
     }
    }
