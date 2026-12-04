@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-04T17:03+00:00",
+ "genere_le": "2026-12-04T23:57+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -1866,14 +1866,6 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
    "credit": "ESPN"
   },
-  "walker little": {
-   "nom": "Walker Little",
-   "equipe": "jaguars",
-   "poste": "Tackle offensif",
-   "numero": "72",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4242554.png",
-   "credit": "ESPN"
-  },
   "jakobi meyers": {
    "nom": "Jakobi Meyers",
    "equipe": "jaguars",
@@ -2064,14 +2056,6 @@
    "poste": "Safety",
    "numero": "6",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429168.png",
-   "credit": "ESPN"
-  },
-  "jarrian jones": {
-   "nom": "Jarrian Jones",
-   "equipe": "jaguars",
-   "poste": "Cornerback",
-   "numero": "4",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426448.png",
    "credit": "ESPN"
   },
   "jaylon jones": {
@@ -2288,6 +2272,22 @@
    "poste": "Linebacker",
    "numero": "53",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4880861.png",
+   "credit": "ESPN"
+  },
+  "jarrian jones": {
+   "nom": "Jarrian Jones",
+   "equipe": "jaguars",
+   "poste": "Cornerback",
+   "numero": "4",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426448.png",
+   "credit": "ESPN"
+  },
+  "walker little": {
+   "nom": "Walker Little",
+   "equipe": "jaguars",
+   "poste": "Tackle offensif",
+   "numero": "72",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4242554.png",
    "credit": "ESPN"
   },
   "devon marshall": {
@@ -2588,7 +2588,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-04T17:03+00:00",
+  "genere_le": "2026-12-04T23:57+00:00",
   "matchs": [
    {
     "id": "401869546",
