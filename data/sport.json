@@ -1,25 +1,10 @@
 {
- "genere_le": "2026-12-06T14:28+00:00",
+ "genere_le": "2026-12-06T23:26+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
    "prochains": [
-    {
-     "date": "2026-12-06T15:15Z",
-     "competition": "Spanish LALIGA",
-     "adversaire": "Athletic Club",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-     "domicile": false,
-     "lieu": "San Mamés",
-     "tv": [
-      "ESPN Deportes",
-      "ESPN+"
-     ],
-     "termine": false,
-     "id": "401882785",
-     "ligue": "esp.1"
-    },
     {
      "date": "2026-12-09T20:00Z",
      "competition": "UEFA Champions League",
@@ -48,63 +33,56 @@
      "termine": false,
      "id": "401882769",
      "ligue": "esp.1"
+    },
+    {
+     "date": "2026-12-17T20:00Z",
+     "competition": "Spanish Copa del Rey",
+     "adversaire": "Real Ávila",
+     "logo_adversaire": null,
+     "domicile": false,
+     "lieu": "Municipal Adolfo Suárez",
+     "tv": [
+      "ESPN+"
+     ],
+     "termine": false,
+     "id": "401938083",
+     "ligue": "esp.copa_del_rey"
     }
    ],
    "dernier": {
-    "date": "2026-12-02T18:00Z",
+    "date": "2026-12-06T15:15Z",
     "competition": "Spanish LALIGA",
-    "adversaire": "Real Sociedad",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "adversaire": "Athletic Club",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
     "domicile": false,
-    "lieu": "Reale Arena",
+    "lieu": "San Mamés",
     "tv": [
-     "ESPN2",
-     "ESPN Deportes"
+     "ESPN Deportes",
+     "ESPN+"
     ],
     "termine": true,
-    "id": "401882698",
+    "id": "401882785",
     "ligue": "esp.1",
-    "score": "4-0",
-    "resultat": "V",
+    "score": "1-1",
+    "resultat": "N",
     "tops": [
      {
-      "nom": "Eduardo Camavinga",
+      "nom": "Dean Huijsen",
       "poste": "But",
-      "numero": "6",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ofrenda_de_la_Liga_y_la_Champions-13-L.Mill%C3%A1n_%2852109790215%29_%28cropped%29.jpg/330px-Ofrenda_de_la_Liga_y_la_Champions-13-L.Mill%C3%A1n_%2852109790215%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "valeur": "51'"
-     },
-     {
-      "nom": "Antonio Rüdiger",
-      "poste": "But",
-      "numero": "22",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg/330px-Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "valeur": "65'"
-     },
-     {
-      "nom": "Arda Güler",
-      "poste": "But",
-      "numero": "15",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Arda_G%C3%BCler_2025.jpg/330px-Arda_G%C3%BCler_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "valeur": "71'"
-     },
-     {
-      "nom": "Vinícius Júnior",
-      "poste": "But",
-      "numero": "7",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg/330px-Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "valeur": "76'"
+      "numero": "4",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dean_Huijsen_2024.jpg/330px-Dean_Huijsen_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "valeur": "56'"
      }
     ]
    },
    "composition": {
     "type": "terrain",
-    "titre": "Composition officielle",
+    "titre": "Titulaires du dernier match",
     "match": {
      "adversaire": "Athletic Club",
      "date": "2026-12-06T15:15Z",
-     "score": null,
-     "resultat": null,
+     "score": "1-1",
+     "resultat": "N",
      "domicile": false
     },
     "formation": "4-2-3-1",
@@ -119,59 +97,59 @@
      },
      {
       "nom": "Federico Valverde",
-      "poste": "D",
+      "poste": "Latéral droit",
       "numero": "8",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Federico_Valverde_2021_%28cropped%29.jpg/330px-Federico_Valverde_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "place": 2,
-      "code": "D"
+      "code": "RB"
      },
      {
       "nom": "Marc Cucurella",
-      "poste": "D",
+      "poste": "Latéral gauche",
       "numero": "17",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_%28cropped%29.jpg/330px-Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "place": 3,
-      "code": "D"
+      "code": "LB"
      },
      {
       "nom": "Aurélien Tchouaméni",
-      "poste": "M",
+      "poste": "Milieu gauche",
       "numero": "14",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Aurelien_Tchouameni_France_v_Senegal_16_June_2026-447_%28cropped%29.jpg/330px-Aurelien_Tchouameni_France_v_Senegal_16_June_2026-447_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "place": 4,
-      "code": "M"
+      "code": "LM"
      },
      {
       "nom": "Antonio Rüdiger",
-      "poste": "D",
+      "poste": "Défenseur central",
       "numero": "22",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg/330px-Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "place": 5,
-      "code": "D"
+      "code": "CD-R"
      },
      {
       "nom": "Dean Huijsen",
-      "poste": "D",
+      "poste": "Défenseur central",
       "numero": "4",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dean_Huijsen_2024.jpg/330px-Dean_Huijsen_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "place": 6,
-      "code": "D"
+      "code": "CD-L"
      },
      {
       "nom": "Arda Güler",
-      "poste": "M",
+      "poste": "Ailier droit",
       "numero": "15",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Arda_G%C3%BCler_2025.jpg/330px-Arda_G%C3%BCler_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "place": 7,
-      "code": "M"
+      "code": "AM-R"
      },
      {
       "nom": "Eduardo Camavinga",
-      "poste": "M",
+      "poste": "Milieu droit",
       "numero": "6",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ofrenda_de_la_Liga_y_la_Champions-13-L.Mill%C3%A1n_%2852109790215%29_%28cropped%29.jpg/330px-Ofrenda_de_la_Liga_y_la_Champions-13-L.Mill%C3%A1n_%2852109790215%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "place": 8,
-      "code": "M"
+      "code": "RM"
      },
      {
       "nom": "Vinícius Júnior",
@@ -183,34 +161,22 @@
      },
      {
       "nom": "Jude Bellingham",
-      "poste": "M",
+      "poste": "Milieu offensif",
       "numero": "5",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg/330px-Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "place": 10,
-      "code": "M"
+      "code": "AM"
      },
      {
       "nom": "Yan Diomande",
-      "poste": "M",
+      "poste": "Ailier gauche",
       "numero": "25",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_%28cropped%29.jpg/330px-Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "place": 11,
-      "code": "M"
+      "code": "AM-L"
      }
     ],
     "remplacants": [
-     {
-      "nom": "Éder Militão",
-      "poste": "Défenseur",
-      "numero": "3",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Eder_Militao_2021.jpg/330px-Eder_Militao_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-     },
-     {
-      "nom": "Endrick",
-      "poste": "Attaquant",
-      "numero": "9",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_%28Endrick%29.jpg/330px-Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_%28Endrick%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-     },
      {
       "nom": "Kylian Mbappé",
       "poste": "Attaquant",
@@ -218,51 +184,10 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/330px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
      },
      {
-      "nom": "Álvaro Carreras",
-      "poste": "Défenseur",
-      "numero": "18",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/%C3%81lvaroCarreras.jpg/330px-%C3%81lvaroCarreras.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-     },
-     {
-      "nom": "Andriy Lunin",
-      "poste": "Gardien",
-      "numero": "13",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Andriy_Lunin%2C_Real_Madrid%2C_2022.jpg/330px-Andriy_Lunin%2C_Real_Madrid%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-     },
-     {
-      "nom": "Trent Alexander-Arnold",
-      "poste": "Défenseur",
-      "numero": "12",
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Trent_Alexander-Arnold_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-     },
-     {
-      "nom": "Ferland Mendy",
-      "poste": "Défenseur",
-      "numero": "23",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ofrenda_de_la_Liga_y_la_Champions-49-L.Mill%C3%A1n_%2852109311048%29_%28Ferland_Mendy%29.jpg/330px-Ofrenda_de_la_Liga_y_la_Champions-49-L.Mill%C3%A1n_%2852109311048%29_%28Ferland_Mendy%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-     },
-     {
-      "nom": "Brahim Díaz",
-      "poste": "Milieu",
-      "numero": "21",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brahim_Diaz_Morocco_v_Norway_7_June_2026-36_%28cropped_3-4%29.jpg/330px-Brahim_Diaz_Morocco_v_Norway_7_June_2026-36_%28cropped_3-4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-     },
-     {
-      "nom": "Bernardo Silva",
-      "poste": "Milieu",
-      "numero": "20",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bernardo_Silva_Croatia_v_Portugal_2_July_2026-238.jpg/330px-Bernardo_Silva_Croatia_v_Portugal_2_July_2026-238.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-     },
-     {
       "nom": "Denzel Dumfries",
       "poste": "Défenseur",
       "numero": "24",
       "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/213248.png"
-     },
-     {
-      "nom": "Thiago Pitarch",
-      "poste": "Milieu",
-      "numero": "27"
      },
      {
       "nom": "Carlos Espí",
@@ -365,20 +290,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
    "prochains": [
     {
-     "date": "2026-12-06T18:00Z",
-     "competition": "Regular Season",
-     "adversaire": "Chicago Bears",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-     "domicile": false,
-     "lieu": "Soldier Field",
-     "tv": [
-      "Fox"
-     ],
-     "termine": false,
-     "id": "401873100",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-15T01:15Z",
      "competition": "Regular Season",
      "adversaire": "Pittsburgh Steelers",
@@ -405,51 +316,65 @@
      "termine": false,
      "id": "401873132",
      "ligue": ""
+    },
+    {
+     "date": "2026-12-28T01:20Z",
+     "competition": "Regular Season",
+     "adversaire": "Dallas Cowboys",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+     "domicile": false,
+     "lieu": "AT&T Stadium",
+     "tv": [
+      "NBC"
+     ],
+     "termine": false,
+     "id": "401873154",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-11-29T18:00Z",
+    "date": "2026-12-06T18:00Z",
     "competition": "Regular Season",
-    "adversaire": "Tennessee Titans",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-    "domicile": true,
-    "lieu": "EverBank Stadium",
+    "adversaire": "Chicago Bears",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+    "domicile": false,
+    "lieu": "Soldier Field",
     "tv": [
      "Fox"
     ],
     "termine": true,
-    "id": "401873090",
+    "id": "401873100",
     "ligue": "",
-    "score": "37-20",
-    "resultat": "V",
+    "score": "9-27",
+    "resultat": "D",
     "tops": [
      {
       "nom": "Trevor Lawrence",
       "poste": "Passes",
       "numero": "16",
       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-      "valeur": "25/31, 258 yds"
+      "valeur": "18/38, 149 yds, 3 int."
      },
      {
       "nom": "Ameer Abdullah",
       "poste": "Course",
       "numero": "20",
       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/2576336.png",
-      "valeur": "8 courses, 43 yds"
+      "valeur": "12 courses, 51 yds"
      },
      {
       "nom": "Jakobi Meyers",
       "poste": "Réception",
       "numero": "3",
       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3916433.png",
-      "valeur": "6 réc., 60 yds"
+      "valeur": "9 réc., 83 yds"
      },
      {
-      "nom": "Josh Hines-Allen",
+      "nom": "Jessie Bates III",
       "poste": "Sacks",
-      "numero": "41",
-      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3915239.png",
-      "valeur": "1.5"
+      "numero": "0",
+      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3919512.png",
+      "valeur": "1"
      }
     ]
    },
@@ -695,12 +620,12 @@
    },
    "composition": {
     "type": "liste",
-    "titre": "Cinq de départ du dernier match",
+    "titre": "Cinq de départ",
     "match": {
-     "adversaire": "Dallas Mavericks",
-     "date": "2026-12-03T01:00Z",
-     "score": "104-96",
-     "resultat": "V",
+     "adversaire": "Cleveland Cavaliers",
+     "date": "2026-12-06T23:00Z",
+     "score": null,
+     "resultat": null,
      "domicile": false
     },
     "joueurs": [
@@ -2629,7 +2554,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-06T14:28+00:00",
+  "genere_le": "2026-12-06T23:26+00:00",
   "matchs": []
  }
 }
