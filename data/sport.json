@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-07T17:06+00:00",
+ "genere_le": "2026-12-08T05:43+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -1991,14 +1991,6 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4381558.png",
    "credit": "ESPN"
   },
-  "matt dickerson": {
-   "nom": "Matt Dickerson",
-   "equipe": "jaguars",
-   "poste": "Défensif de ligne",
-   "numero": "93",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3134316.png",
-   "credit": "ESPN"
-  },
   "dennis gardeck": {
    "nom": "Dennis Gardeck",
    "equipe": "jaguars",
@@ -2213,6 +2205,14 @@
    "poste": "Linebacker",
    "numero": "45",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426646.png",
+   "credit": "ESPN"
+  },
+  "matt dickerson": {
+   "nom": "Matt Dickerson",
+   "equipe": "jaguars",
+   "poste": "Défensif de ligne",
+   "numero": "93",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3134316.png",
    "credit": "ESPN"
   },
   "garrett digiorgio": {
@@ -2561,7 +2561,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-07T17:06+00:00",
+  "genere_le": "2026-12-08T05:43+00:00",
   "matchs": [
    {
     "id": "401874403",
