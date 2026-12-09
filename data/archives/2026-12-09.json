@@ -161,7 +161,7 @@
     {
      "id": "jaguars",
      "titre": "Jacksonville Jaguars",
-     "resume": "Les Jaguars restent en tête de la AFC South et têtes de série n° 3 de la conférence malgré la lourde défaite contre les Bears (9-27). Ils ont signé le running back J.K. Dobbins pour relancer un jeu au sol à la peine. Trevor Lawrence a vécu une journée à oublier. Prochain match : Pittsburgh, lundi soir (heure française).",
+     "resume": "Les Jaguars restent en tête de la AFC South et troisième tête de série de la conférence malgré la lourde défaite contre les Bears (9-27). Ils ont signé le running back J.K. Dobbins pour relancer un jeu au sol à la peine. Trevor Lawrence a vécu une journée à oublier. Prochain match : Pittsburgh, à domicile, dans la nuit de lundi à mardi.",
      "points": [
       "Signature de J.K. Dobbins pour renforcer le jeu au sol.",
       "Jaguars premiers de la AFC South, 3e tête de série de l'AFC.",
@@ -244,7 +244,7 @@
     {
      "id": "orlando-magic",
      "titre": "Orlando Magic",
-     "resume": "Orlando a battu Cleveland 118-105 sur son parquet dimanche, porté par Franz Wagner (37 points), élu joueur de la semaine de la conférence Est. Paolo Banchero fait l'objet d'un point sur sa blessure. Les Magic reçoivent Chicago demain.",
+     "resume": "Orlando a battu Cleveland 118-105 sur son parquet dimanche, porté par Franz Wagner (37 points), élu joueur de la semaine de la conférence Est. Paolo Banchero fait l'objet d'un point sur sa blessure. Les Magic affrontent Chicago demain.",
      "points": [
       "Franz Wagner, joueur de la semaine à l'Est.",
       "Goga Bitadze : 3 contres lors de la victoire à Cleveland.",
@@ -333,7 +333,7 @@
     {
      "id": "anthropic",
      "titre": "Anthropic",
-     "resume": "Anthropic interdit aux utilisateurs de Claude de développer des méthodes nouvelles ou améliorées pour casser le chiffrement, ce qui fait réagir la presse crypto. L'entreprise sort aussi Claude Tag de la bêta, avec de nouveaux contrôles dans Slack. Elle publie enfin un cas d'usage scientifique : Claude a aidé à repérer une candidate naine planète dans des données publiques de télescope.",
+     "resume": "Anthropic interdit aux utilisateurs de Claude de développer des méthodes nouvelles ou améliorées pour casser le chiffrement, ce qui fait réagir la presse crypto. L'entreprise sort aussi Claude Tag de la bêta, avec de nouveaux contrôles dans Slack. Elle publie enfin un cas d'usage scientifique : Claude a aidé à repérer une candidate planète naine dans des données publiques de télescope.",
      "points": [
       "Interdiction d'usage de Claude pour la cryptanalyse nouvelle.",
       "Claude Tag disponible pour tous, avec des contrôles Slack.",
