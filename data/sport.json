@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T08:53+00:00",
+ "genere_le": "2026-12-11T04:28+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -28,6 +28,7 @@
      "domicile": false,
      "lieu": "Municipal Adolfo Suárez",
      "tv": [
+      "ESPN Deportes",
       "ESPN+"
      ],
      "termine": false,
@@ -556,18 +557,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "prochains": [
     {
-     "date": "2026-12-11T00:00Z",
-     "competition": "Regular Season",
-     "adversaire": "Chicago Bulls",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-     "domicile": true,
-     "lieu": "Kia Center",
-     "tv": [],
-     "termine": false,
-     "id": "401937108",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-13T00:30Z",
      "competition": "Regular Season",
      "adversaire": "Philadelphia 76ers",
@@ -592,30 +581,42 @@
      "termine": false,
      "id": "401910106",
      "ligue": ""
+    },
+    {
+     "date": "2026-12-17T00:00Z",
+     "competition": "Regular Season",
+     "adversaire": "Cleveland Cavaliers",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+     "domicile": true,
+     "lieu": "Kia Center",
+     "tv": [
+      "DAZN CLE"
+     ],
+     "termine": false,
+     "id": "401910121",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-12-06T23:00Z",
+    "date": "2026-12-11T00:00Z",
     "competition": "Regular Season",
-    "adversaire": "Cleveland Cavaliers",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-    "domicile": false,
-    "lieu": "Rocket Arena",
-    "tv": [
-     "DAZN CLE"
-    ],
+    "adversaire": "Chicago Bulls",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+    "domicile": true,
+    "lieu": "Kia Center",
+    "tv": [],
     "termine": true,
-    "id": "401937098",
+    "id": "401937108",
     "ligue": "",
-    "score": "118-105",
-    "resultat": "V",
+    "score": "101-106",
+    "resultat": "D",
     "tops": [
      {
-      "nom": "Franz Wagner",
+      "nom": "Kevin Porter Jr.",
       "poste": "Points",
-      "numero": "22",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4566434.png",
-      "valeur": "37"
+      "numero": "7",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
+      "valeur": "24"
      },
      {
       "nom": "Franz Wagner",
@@ -625,11 +626,11 @@
       "valeur": "7"
      },
      {
-      "nom": "Goga Bitadze",
+      "nom": "Wendell Carter Jr.",
       "poste": "Rebonds",
-      "numero": "35",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png",
-      "valeur": "9"
+      "numero": "34",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png",
+      "valeur": "11"
      }
     ]
    },
@@ -637,11 +638,11 @@
     "type": "liste",
     "titre": "Cinq de départ du dernier match",
     "match": {
-     "adversaire": "Cleveland Cavaliers",
-     "date": "2026-12-06T23:00Z",
-     "score": "118-105",
-     "resultat": "V",
-     "domicile": false
+     "adversaire": "Chicago Bulls",
+     "date": "2026-12-11T00:00Z",
+     "score": "101-106",
+     "resultat": "D",
+     "domicile": true
     },
     "joueurs": [
      {
@@ -2577,7 +2578,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-10T08:53+00:00",
+  "genere_le": "2026-12-11T04:28+00:00",
   "matchs": [
    {
     "id": "401874403",
