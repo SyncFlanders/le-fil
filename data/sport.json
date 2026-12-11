@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T04:28+00:00",
+ "genere_le": "2026-12-11T22:01+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -685,7 +685,7 @@
    "equipe": "real-madrid",
    "poste": "Gardien",
    "numero": "31",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "thibaut courtois": {
    "nom": "Thibaut Courtois",
@@ -708,14 +708,14 @@
    "equipe": "real-madrid",
    "poste": "Gardien",
    "numero": "26",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "illia voloshyn": {
    "nom": "Illia Voloshyn",
    "equipe": "real-madrid",
    "poste": "Gardien",
    "numero": "39",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "antonio rudiger": {
    "nom": "Antonio Rüdiger",
@@ -786,7 +786,7 @@
    "equipe": "real-madrid",
    "poste": "Attaquant",
    "numero": "33",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "dean huijsen": {
    "nom": "Dean Huijsen",
@@ -801,21 +801,21 @@
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "2",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "joan martinez": {
    "nom": "Joan Martínez",
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "30",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "jesus fortea": {
    "nom": "Jesús Fortea",
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "28",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "bernardo silva": {
    "nom": "Bernardo Silva",
@@ -878,28 +878,28 @@
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "27",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "sergio martinez": {
    "nom": "Sergio Martínez",
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "38",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "jorge cestero": {
    "nom": "Jorge Cestero",
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "29",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "alexis ciria": {
    "nom": "Alexis Ciria",
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "36",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "kylian mbappe": {
    "nom": "Kylian Mbappé",
@@ -938,14 +938,14 @@
    "equipe": "real-madrid",
    "poste": "Attaquant",
    "numero": "35",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "carlos espi": {
    "nom": "Carlos Espí",
    "equipe": "real-madrid",
    "poste": "Attaquant",
    "numero": "19",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "yan diomande": {
    "nom": "Yan Diomande",
@@ -1432,7 +1432,7 @@
    "equipe": "florida-gators",
    "poste": "Linebacker",
    "numero": "14",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "myles graham": {
    "nom": "Myles Graham",
@@ -1551,7 +1551,7 @@
    "equipe": "florida-gators",
    "poste": "Ligne défensive",
    "numero": "56",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "onis konanbanny": {
    "nom": "Onis Konanbanny",
@@ -1630,7 +1630,7 @@
    "equipe": "florida-gators",
    "poste": "Linebacker",
    "numero": "50",
-   "essai_wiki": "2026-12-04T07:20+00:00"
+   "essai_wiki": "2026-12-11T22:01+00:00"
   },
   "elijah owens": {
    "nom": "Elijah Owens",
@@ -2578,7 +2578,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-11T04:28+00:00",
+  "genere_le": "2026-12-11T22:01+00:00",
   "matchs": [
    {
     "id": "401874403",
@@ -2712,6 +2712,33 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
      "rang": 9,
      "bilan": "11-2",
+     "score": null
+    }
+   },
+   {
+    "id": "401874296",
+    "date": "2026-12-19T17:00Z",
+    "chaine": "ABC",
+    "etat": "pre",
+    "detail": "12/19 - 12:00 PM EST",
+    "neutre": false,
+    "titre": "College Football Playoff First Round Game",
+    "dom": {
+     "nom": "Tennessee",
+     "surnom": "Volunteers",
+     "abr": "TENN",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+     "rang": 6,
+     "bilan": "10-2",
+     "score": null
+    },
+    "ext": {
+     "nom": "Iowa",
+     "surnom": "Hawkeyes",
+     "abr": "IOWA",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+     "rang": 11,
+     "bilan": "10-2",
      "score": null
     }
    }
