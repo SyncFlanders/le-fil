@@ -1,0 +1,668 @@
+{
+ "date": "2026-12-15",
+ "note": "Collecte en échec (réseau bloqué : proxy 403) : édition rédigée à partir des dépêches du 14/12 à 09 h UTC, sans données sport/marchés à jour.",
+ "a_la_une": [
+  {
+   "sujet": "real-madrid",
+   "titre": "Le Real Madrid corrige Osasuna 5-0",
+   "texte": "Sous Mourinho, le Real a livré une seconde période de gala au Bernabéu. Vinicius, buteur, a été publiquement défendu par son entraîneur."
+  },
+  {
+   "sujet": "anthropic",
+   "titre": "Anthropic : Wall Street haussière avant l'expiration du lock-up",
+   "texte": "Morgan Stanley initie la valeur à l'achat avec un objectif de 175 $. Le titre cédait 4 % en séance nocturne avant l'expiration du lock-up post-introduction."
+  },
+  {
+   "sujet": "bourse",
+   "titre": "Semaine de banques centrales après la Fed",
+   "texte": "La Bourse de Paris reste prudente, le CAC 40 autour de 8 241 points, avant la BCE et la Banque d'Angleterre."
+  }
+ ],
+ "themes": [
+  {
+   "id": "sport",
+   "titre": "Sport",
+   "sujets": [
+    {
+     "id": "real-madrid",
+     "titre": "Real Madrid",
+     "resume": "Le Real Madrid a balayé Osasuna 5-0 au Bernabéu, grâce à une seconde période maîtrisée. José Mourinho a défendu Vinicius après les réactions du public : « Laissez-le tranquille ». Carlos Espí est entré dans l'histoire du club avec son but.",
+     "points": [
+      "Score : 5-0 face à Osasuna en Liga.",
+      "Prochain match : Copa del Rey à Real Ávila, le 17 décembre."
+     ],
+     "articles": [
+      {
+       "titre": "Real Madrid thrash Osasuna 5-0",
+       "source": "middle-east-online.com",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BdC1pbjFOdWx4aWI1TVVTVWVOaUZCdHJoY21RQnNzY2Ztd1ZPTkZnWkEwbUd5MXUzZVVKSjloWDlDZ2Y0eFEtcGV6WWpJeF92SUFTVnNtelQ0MW44STJIcnhHS1ZmSEptdlhQZlNnNmZCUQ?oc=5",
+       "date": "2026-12-14T08:58+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Mourinho defends Vinicius after Bernabéu reaction: “It’s time to leave him alone”",
+       "source": "Diario AS",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0F5V2huanNHOG45bkYzWG4tNUxwVTlvNnRaQ19JOGpYeVBBdnBZbXlXWWtfUmJad1hxc3ZCcjdnaFZ5MzczOWl4NVdOLUI3Z2RLeGF5WmRjQUxmbDFrRXhSTDRmVWswVEVuYjk1QmpWTWhLd3dqWDR0anhZaXNfMHV3M2RoWXJYUVV6NVpXcFlSVm5BWnZQQkU0T282d2paNGs0VUtxczJac0Q5QlNzWHJOTdIBxwFBVV95cUxQX1VXVXo4OXp2aWFOY21hODFycG4tc01HTVFlb0lVWHlUSG93Zk93ZS1NMUtxb1E2LUJlTmRwbHhzVUxkbnBDOWhfT2Q4OXdRVTE0WEFtTHdrWkYtS0hQM3B6Tmh0RkhiTzB4bFk4VjdyTlc4Z3RZMHBjUFZ2ZWFQYmY4OHlLOXlkQVlILXE4Wk9MMzFneUZzME1LY1lNYVpJLWg5TTFtMjJPcHZrU0JrVDFTZ2F2NTJXTUVZa0N1cUI3bmlBZHZB?oc=5",
+       "date": "2026-12-14T07:44+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Carlos Espí makes history with Real Madrid",
+       "source": "Goal.com",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQU91QktGaWRxNzJoNzFfcHVrZUVVM1Q1a2RPX2hOc0VaUnFwRUZaSUdRZFR6QnNPXzZqRVhzbGxpTXQ5bGRFOURpR2ZVY2tIY0Izcm92aDVSOEZxRGlOZ09OclNZaDNvS2gydFZQV3dfcFplT1NUQTFocVJZWno1MV9XZUZCVmtQbE5Bc2lOLTM5MGVIemNtTDZn?oc=5",
+       "date": "2026-12-14T07:47+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Real Madrid : José Mourinho est en train de réussir son pari fou",
+       "source": "Foot Mercato",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkk0ZURuMHdTNUNSV2w3ZjM1V2xtalJMaUZRM1JLUEM3akJLSTREbTBhcVBuYTRHSTMtbVVCclVRWk13T3BaOGo3aDRFRm9ZRFJtYk5yekZ6TE9aTExJLWNYWXpieEp6NW5aeWtjZG5NWlkxNmQtVFZndlhSbGUtUWJ4RlRDUFZuaXhaLWZsdVZsMnIwVllkeFowd2dPRlV6OGZSU1ZmWmtEV2hFbUhpbQ?oc=5",
+       "date": "2026-12-14T07:45+00:00",
+       "origine": "passionnes"
+      }
+     ],
+     "joueurs": [
+      {
+       "nom": "Vinícius Júnior",
+       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg/330px-Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+       "poste": "Attaquant",
+       "numero": "7",
+       "credit": "Wikimedia Commons"
+      },
+      {
+       "nom": "Arda Güler",
+       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Arda_G%C3%BCler_2025.jpg/330px-Arda_G%C3%BCler_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+       "poste": "Milieu",
+       "numero": "15",
+       "credit": "Wikimedia Commons"
+      },
+      {
+       "nom": "Carlos Espí",
+       "poste": "Attaquant",
+       "numero": "19"
+      }
+     ],
+     "compte_rendu": {
+      "titre": "Le Bernabéu s'offre un festival contre Osasuna",
+      "texte": "Cinq buts, zéro frayeur : le Real a surclassé Osasuna 5-0 grâce à une seconde période de grande classe. Arda Güler (69'), Vinícius (77') et Carlos Espí (87') ont figuré parmi les buteurs. Après les sifflets entendus dans le stade, Mourinho a plaidé pour que l'on laisse son joueur tranquille.",
+      "sources": [
+       {
+        "titre": "Real Madrid thrash Osasuna 5-0",
+        "source": "middle-east-online.com",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BdC1pbjFOdWx4aWI1TVVTVWVOaUZCdHJoY21RQnNzY2Ztd1ZPTkZnWkEwbUd5MXUzZVVKSjloWDlDZ2Y0eFEtcGV6WWpJeF92SUFTVnNtelQ0MW44STJIcnhHS1ZmSEptdlhQZlNnNmZCUQ?oc=5",
+        "date": "2026-12-14T08:58+00:00",
+        "origine": "presse"
+       },
+       {
+        "titre": "Mourinho defends Vinicius after Bernabéu reaction: “It’s time to leave him alone”",
+        "source": "Diario AS",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0F5V2huanNHOG45bkYzWG4tNUxwVTlvNnRaQ19JOGpYeVBBdnBZbXlXWWtfUmJad1hxc3ZCcjdnaFZ5MzczOWl4NVdOLUI3Z2RLeGF5WmRjQUxmbDFrRXhSTDRmVWswVEVuYjk1QmpWTWhLd3dqWDR0anhZaXNfMHV3M2RoWXJYUVV6NVpXcFlSVm5BWnZQQkU0T282d2paNGs0VUtxczJac0Q5QlNzWHJOTdIBxwFBVV95cUxQX1VXVXo4OXp2aWFOY21hODFycG4tc01HTVFlb0lVWHlUSG93Zk93ZS1NMUtxb1E2LUJlTmRwbHhzVUxkbnBDOWhfT2Q4OXdRVTE0WEFtTHdrWkYtS0hQM3B6Tmh0RkhiTzB4bFk4VjdyTlc4Z3RZMHBjUFZ2ZWFQYmY4OHlLOXlkQVlILXE4Wk9MMzFneUZzME1LY1lNYVpJLWg5TTFtMjJPcHZrU0JrVDFTZ2F2NTJXTUVZa0N1cUI3bmlBZHZB?oc=5",
+        "date": "2026-12-14T07:44+00:00",
+        "origine": "presse"
+       }
+      ]
+     }
+    },
+    {
+     "id": "florida-gators",
+     "titre": "Florida Gators",
+     "resume": "Les Gators sont dans la période du transfer portal : plusieurs départs sont signalés, dont un joueur offensif, tandis que le staff poursuit des recrues comme l'offensive lineman Cooper Martenson. Florida a aussi choisi de conserver le quarterback Aaron Philo.",
+     "points": [
+      "Départs au transfer portal signalés.",
+      "Cooper Martenson (OL, 4 étoiles) serait en voie de s'engager."
+     ],
+     "articles": [
+      {
+       "titre": "Florida Gators 2027 outgoing transfer tracker",
+       "source": "247Sports",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
+       "date": "2026-12-14T04:24+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Florida's relentless pursuit of 4-star OL Cooper Martenson is paying off",
+       "source": "On3",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOakhVb0FuX3cwQ3IwbjBGZ1F2Slluck1tRmthbG1fRHRWWW9TVTlwY1pldEVRR2Q3ME1ITEd2cUFIYXJEbndqNWVnSy1mZzFvY0dEV2Y3QlZKc2FDM3dvR2lzTmRNeWpHRk94b2tsNUdiNWhPM2xvVW5pT1BjbW9uYktNeGo0TlR0Um9RVTZEWl9rclFRYWd0M2xncXBEcENuS2lHNlRqZndmb2E1UGFJUlBnN2pqbzh6OGc?oc=5",
+       "date": "2026-12-13T16:40+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Column: Assessing Florida's decision to stick with QB Aaron Philo",
+       "source": "247Sports",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQzV0Zk5CVkJYd0YzeWN2enQtZjFGamF3d0RqVEtiTmRlblBsd0EyaWxEb1BVQ005dm53NWlteWg0c3k3elZIVnRoYWk4a19RUll6ODgxZHZJbVI0cm1xN242anRxT3JiMWVISmg0X3daMWpVQmdnZTJoTTNCQ3hUbkhzaDZXVElmcnFDS3RGanhzUTh2ME54cUotZ2E0OFp5SkF0VDBPMl8xSHFQcjdVd1pVckN5VnhFZHdTd08xdXVPVHhuelpGbzNtUUFDOC1L?oc=5",
+       "date": "2026-12-13T03:57+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Florida Gators To Lose Offensive Playmaker in Transfer Portal",
+       "source": "Yahoo Sports",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZHBGMXlhUW9RMDhqYWU3VFV5WGxkVWp6cjVySW1FeXdUdVE4cGpvTTFxNnQyNVhyRFBFaGs1TEUzaTFGdXBEVWp2OUt6SGhfa1FJS3pqSkpLb3FKVS1DWFJoVGFNbVpZQm9sNi1mMncwcWUyaVRTMlBGY1ZWXzZGbzJvTEJnRWZEdlNrNEpKSzlLMV91TF9PTXNkc3BrbjJjZXM1OWFQQTM?oc=5",
+       "date": "2026-12-13T15:15+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": [
+      {
+       "nom": "Aaron Philo",
+       "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5132812.png",
+       "poste": "Quarterback",
+       "numero": "12",
+       "credit": "ESPN"
+      }
+     ]
+    },
+    {
+     "id": "jaguars",
+     "titre": "Jacksonville Jaguars",
+     "resume": "Jacksonville recevait Pittsburgh lundi soir (semaine 14) à l'EverBank Stadium, avec des orages possibles. Les Jaguars, éprouvés par les blessures, avaient reculé d'une place au classement de l'AFC. Travon Walker est le candidat du club au Walter Payton Man of the Year.",
+     "points": [
+      "Résultat du match non disponible à l'heure de la collecte.",
+      "Statut du running back Bhayshul Tuten en suspens."
+     ],
+     "articles": [
+      {
+       "titre": "Jaguars playoff picture: Jacksonville falls a spot but can move back up with a win",
+       "source": "Big Cat Country",
+       "url": "https://www.bigcatcountry.com/jacksonville-jaguars-nfl-playoffs/92598/jaguars-playoff-picture-afc-north-standings",
+       "date": "2026-12-14T05:29+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "Banged-up Jaguars are reeling, and Steelers are built to expose their flaws",
+       "source": "Yahoo Sports",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFBtOTRUNEp1ZkJhOHJTYmV1VDhUYXBLM09XajJIaTJuY1NIS2ZTQUVueVAxT29meldZZ1JOS2RCeGw1MktGR2JvMFY1REJiQVdWdlFnM3BySVljbWNPUUVrdGo4Vi02Y1hjOTFGQTMzdExUeUlraWJQdzJMc0RGZk5hRDNSVGgzRFdraWZRc0pfUDRB?oc=5",
+       "date": "2026-12-14T03:02+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Jaguars’ Travon Walker named club winner for Walter Payton NFL Man of the Year Award",
+       "source": "Action News Jax",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQWR6UHBLUWp6b3FPTDNKaFR3LU9JaDFLMEVwdVZ5VmZsbUp0SG55dVVqR2gyT016ZWNtY2kzYTdURXM0SndId0NEWnFkbXNsd2I0eHhSWkxiQjlzLVY1Vnh2Qm5uVUpJQ3lmTWhRWHEwQ2NiVVJJdWtweEd4VTRENXFxSEJPRnB2TE9saFN0eVNPT1NaWEVHVDZfR3JpSTZxQ3hObTJXSDRSTzd6ZkdHNXJKR0MxTWpZWWM4TGs1VHcwTEc4ektGT3hRT290cEdBMUxqb08yVkvSAewBQVVfeXFMTzNuZ0hkUGtsSWpoOHRIMnRvVE9BWVN1NUcxSXMxLWhua1pxdTYwMEhZWWdHSUZySC1DODhBMl85N196dTFUdGtnT2N0WDUzbXlpWFJLQTZKOW9wcWVEWGJIMXFVOC1wbHgzYUkyMlF3cGFoUVp5WXVBYjJvUzhqWVNMbUpvMXU1U1c2X3hkV2RTY2FaN0tESjgwSy1Fb2Z3WUx5SE1TY09nR1U5aVd2RVozbDlTNTloZC1mbEUwVHNuRTZWajFWLWZWU3dXeFRzdTRWNTVLdnF1bEVWNDEyT3EyVWwtOWZZZjlocnk?oc=5",
+       "date": "2026-12-14T02:24+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Insider Reveals Jags RB Bhayshul Tuten’s Status for Week 14",
+       "source": "Yahoo Sports",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUpsM1B4SF91amRWY3h5ZDFBVV9BV1U1SFV4V01rejNGZ3VDYWRWblI0QXk3aVBqcTVaOEt0d0p6WS1POFZlNDZfc2lidjZXU0Z3T25CeWNzUVQwelBCZ2htVEs2Yl9DanRsZU5PdWtzbHc0ZlRxMXpzVXZYRzd3bEZjRzFtZTVuT0hJaDRn?oc=5",
+       "date": "2026-12-14T01:09+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "orlando-magic",
+     "titre": "Orlando Magic",
+     "resume": "Orlando a battu Philadelphie 118-100 samedi, mais Franz Wagner s'est de nouveau touché à la cheville ; il sera réévalué la semaine prochaine. Les Magic retrouvaient les 76ers lundi.",
+     "points": [
+      "Victoire 118-100 contre les 76ers (13 décembre).",
+      "Franz Wagner (cheville) réévalué dans une semaine."
+     ],
+     "articles": [
+      {
+       "titre": "Magic vs 76ers: Orlando wins 118-100 as Franz Wagner injury clouds rematch",
+       "source": "finchannel",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNlQ1N3cyZzV5SThQSklGUjFoR1ZVY1ljQmFNQWtrTkRfLWpqVjBOTW9Sek9VVG5KTTJKVmEyZlBSanExazBtc3dhXy00aWhvdlM0ajF5aExkYmVIRVFZTlVWblBXZTFyZ0U5aFh0eDREWmRQV2Q2bE5Ic19TUHg5d1g3dVNuUXNvampVQkVxUTRRUHhRS3lMTmhjQW5iRXRLYW9mUHVHeFU0WDRHaEdjbWViaGVyYUZnSkE?oc=5",
+       "date": "2026-12-14T08:41+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Franz Wagner encore une fois touché à la cheville",
+       "source": "BasketSession.com",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIWUdZcTgzVGtacDM1WHRKXzkwNW5qQWpCRmtfWWJ4aGNMZUx6TFdSNFAwSVhhczJZREh0WU5UTjZBTXA0UjdQaktqRUdaaXhqYXo4ZHlSOEljb1JkV0FyUVk0d3Y1RFhJTjRkTjFSRHF3Y2tPSWFobA?oc=5",
+       "date": "2026-12-14T08:22+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Franz Wagner (ankle) to be re-evaluated next week",
+       "source": "FantasyPros",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGFDcXlRNTVlU1lYMU1lejd6UWFFOURJN3RSLVp4ZWYzcDBGSXdDeVV6VnEtcllwQmF5TVJyLS1TT2p0eE9qRVktbnZJUWlyTHlvcnZZckc2dGRxUmxtRlpHblpwZUJFSlR4QjVkZzhhSG1oTU16a3VERU9KaldwalRINE1Zb1k2dzVaZ29xQldtWU1nTzRLRVdka9IBoAFBVV95cUxOaHFBejlTX0hJMUNhaDRCQ1VTak9VLUxfcjNnOVpuMDB5NVlKdGlxeDIteko3YTZjWmJ0UlBSTFBsRkFadElEeGVaVk5VNURKSjVjcERkWlFTdjhUbm1SMGpJNHJhb0trZ25xRXdzZkU3eXJBTXNIamlnRmRIa3lGM2N3d0V4QTJ3WUo0TEJqRG5kYkhpRW1TeDktSk1tYndM?oc=5",
+       "date": "2026-12-14T08:12+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": [
+      {
+       "nom": "Franz Wagner",
+       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4566434.png",
+       "poste": "Ailier",
+       "numero": "22",
+       "credit": "ESPN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "titre": "IA & tech",
+   "sujets": [
+    {
+     "id": "anthropic",
+     "titre": "Anthropic",
+     "resume": "Wall Street est unanimement haussière : Morgan Stanley initie Anthropic à l'achat avec un objectif de 175 $, et TD Cowen vise le même niveau. Le titre reculait de 4 % en séance nocturne avant l'expiration du lock-up. Dario Amodei répète que l'industrie ne comprend pas encore pleinement le fonctionnement des modèles ; selon Frandroid, le prochain modèle serait repoussé faute d'évaluations fiables.",
+     "points": [
+      "Anthropic ajouté à l'indice Russell 3000.",
+      "Report du prochain modèle rapporté par Frandroid, à confirmer."
+     ],
+     "articles": [
+      {
+       "titre": "Morgan Stanley Initiates Anthropic at Buy With $175 Target as All 33 Wall Street Firms Turn Bullish",
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56bnFjRnkyN1U4UVItWGMyd2RGU0ZudG9zM3dFcVBFV1NWc2t6bzRhbHNrQWZVUVBfSURPV0g3MV83b3hMQjUtaWJTcF9MSnk1TWZoM1huZ1kwN2VlM2EtZFprMFE3SERuVmxNM25MSjY4TnVLWHc?oc=5",
+       "date": "2026-12-14T08:05+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Anthropic Shares Plunge 4% in Overnight Trading Ahead of Lockup Expiry as OpenAI's New Model Adds Pressure",
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tSG9qaVFuX0w5VDRadlViTnBITHdNLVl3ZUhpNXFaVzdUcVhVRm0zMlVfbTFhcXpKVzlwQTQyd3JHSGF1b1F5V3Fpb0RacW1WbV9VSFhUTDNvSkxDbTVQVWU5ZTZrRE51WG9MRFNYOXJiNm1wUlE?oc=5",
+       "date": "2026-12-14T07:55+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Anthropic, PBC(NasdaqGS: ANT) added to Russell 3000 Index",
+       "source": "marketscreener.com",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ195Mk9EYzY1b3BOeEZ3VnkwV0h3Sk1fbS1ubE5VNThFbWVHWGJKTjNmNEZQeENZS1NqZ2hZSTNfR3RWSUdNTGNnUDdWdnF2TjRvUE9EWmtLTWNrU0F6NHlmTl9NLXRLWG1lT0tDSzlaNEpoQ083WFhoYS1pdTRaZDRRdUxLZXhRb3VyMDJTQkswQkphcDFYeDl3UXpGeG9OYWFyT3JJcklYaXM?oc=5",
+       "date": "2026-12-14T07:45+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Anthropic boss says the industry does not know how AI models work",
+       "source": "Proactive financial news",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZDNQMUhxZlJXYjNSNkZjYVVFSVU3eHRibmtIUHE5ZWRpbTdXc0ZSMVhWa2FxMWFraUlqVVpieTdrTnZYUWczTG1KTS0zNFJXLUtCZHJkM1ZkdDNpbmtwRXhwcW1ZU3hyblhXVGhWQjZXNXNBYV8tSW1BQnhwcy1tSlB6b0pqcDdDTlM4SVdzSFZqdGtNTGxFUjh1b2I5Tmsxd2tydWgzeklzWC1DcXpoT1FYV3A5Z3VxcmYtZTI0N19EZHVhUDV5OFRiLUZoRDF6VFE?oc=5",
+       "date": "2026-12-14T08:26+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "big-tech",
+     "titre": "Grands groupes tech",
+     "resume": "Une panne a touché Instagram, Facebook et WhatsApp avant leur rétablissement, après celle du cloud Azure de Microsoft. OpenAI serait en retard sur ses objectifs de chiffre d'affaires du T4, avec 42 % de retard sur les ventes aux entreprises selon Le Monde Informatique.",
+     "points": [
+      "Panne Meta rétablie.",
+      "OpenAI sous ses objectifs de ventes."
+     ],
+     "articles": [
+      {
+       "titre": "Meta outage disrupts Instagram, Facebook and WhatsApp worldwide",
+       "source": "Yahoo Finance UK",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVdjTFZBbml6WG5uNlo4TllJZ1hGUnFSN1dSZHQxOWhqU1N2ZGNJWk9vaGNBMm9JdTN0bkdLSkVTVUxmUm1GT2Faa3M4VXY1ZDJCYXhpQW5XSVpyTDkybmZSRjE2WDNzNVpPbFcxS0lnZGstN3dqc1RudDBDZmJ1b3hFcHVGZ1RXbkt4dkpqLXZfZw?oc=5",
+       "date": "2026-12-14T08:33+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Instagram, Facebook, WhatsApp… après la panne du cloud Microsoft Azure, au tour de Meta d'être perturbé",
+       "source": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGhlOEg2cWp4N3lyOTFpV09YNVZ3YzduUndpejVQQVBROUVIdXpIemtXUVI1NEdYZm5yenRDdWpIOWhNNXZqNUJ4N3R4RDVOLTlZay04ZTdUaU5XWUd0MUdvdGhlUHZFOU5Yb0ZHYVJHVlhpSFZLWm5mLTdRaWNoTncxdzg2dURuT0lRNDFKRWY1dThMR19qWHZVUDFtcHNZM0RHd09Bak5YWkNIcFNjTlRtNHpWd3VmSG9SNzY4VnB6dVY0cTNaMHBlV1lTZGxnNXJyQ0kyelZZMTdkZXFPd2wxSDRaQQ?oc=5",
+       "date": "2026-12-14T08:39+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "OpenAI en deçà de ses objectifs de chiffre d’affaires du T4, l’entreprise espère qu’un nouveau modèle d’IA relancera la croissance",
+       "source": "Zonebourse Suisse",
+       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRlJnalpOUWRsY2FUWE1qWTBlYjZiaXRHS0EtTE4zaERPeG9peWNzS3N0TE9yZXhRTW9nOFlCQUY4V3JsQ3VncEpWNVNDYXY0UE84NHZLbjVXM3J6S0lTd2FIX1N1ejRZWWdZUGZTYlQ3N3hpMmlpeFpOTjRoOHVINWwxajc1WEk0dTNHS2JUWVFMclJORFUwV1JUVlZXMjQ1dlNBOC1wTmVWZ0xtaDlYYWtsMGloUzJwQnFvcE9odzk1WndZMlg3eWZnU3VGMGRva0ZHRU51ZlpRMHlmVEFiQWhWNUhTM2tDV3ZkZA?oc=5",
+       "date": "2026-12-14T08:45+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "OpenAI accuse un retard de 42 % sur ses objectifs de ventes aux entreprises",
+       "source": "Le Monde Informatique",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNFdCdmxmMW5UTEhtTnVYT3REdndKVEF1RzRyQS1lbGVJQUFaY0NmN1FOTUlFWjFVTnFzSUxDcmFjVUhoc3pmMVFJblprcG00dGsyY2dHZEJTalpvZ0lXTUZJTkY3MFZGY3czY3dzNTZqLVltUWdMNEpZcDFBOG1CUE45NC1FcUtpU2NLeTEwRUxhNGZ0SEJMUnFDYjhvMmNORnpjalhMQWFRMmcxbzRYeVo0UmRpWm1pakVv?oc=5",
+       "date": "2026-12-14T08:30+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "ia-monde",
+     "titre": "IA dans le monde",
+     "resume": "Macron demande de garantir financements et débouchés à Mistral AI. L'Europe mise 15 millions d'euros sur la cybersécurité de l'IA, avec Mistral, et Londres envisagerait des régulateurs dans les entreprises.",
+     "points": [
+      "Soutien politique à Mistral AI.",
+      "Sécurité de l'IA : 11 grandes entreprises évaluées, aucune ne dépasse le seuil le plus haut."
+     ],
+     "articles": [
+      {
+       "titre": "École de guerre : Macron demande de garantir financements et débouchés à Mistral AI",
+       "source": "Revue économique de France",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVZWR0xkc3lxWkNRUTRkb3p1YkFyeEdackc5dmtkTU9KY05RLTliVHpmUk9Xd3VWemJiLTl2dGNwbFJ4am5PdUZsUDNyNVBmTWdRTHQzTHM1YTgySHotVEE4M0FEajhPbFkzUUR0MTluVVlMZ2tJVnNJTUhRZnFiX0M5T0JyQ0kwWUNZbl9xTGg0ZGdZUHZKZnNUckRucWtnOVU4Yg?oc=5",
+       "date": "2026-12-14T06:51+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "IA et cybersécurité : l’Europe mise 15 millions d’euros pour réparer les failles, avec Mistral",
+       "source": "WeAreMobians",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEZqeHFGTVhCTzcyblFyQzNCT2tZTm5LcUg3WFFiRm1pX253SkdNNnU1SG1lc0dvMTBPTUcxYjQwYmhRVkZ1WWVxWDk3U2xDLTU0cWdhR3pSNEVCRkNOTjBQTWV2UTdpeGwtRFdBZDZqeG9VZkZrb29YeXUycEVmQTRPTUhRbXVq?oc=5",
+       "date": "2026-12-14T06:15+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "IA : Londres envisagerait des régulateurs dans les entreprises",
+       "source": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZy1LaE54UERFZWRxSkpNZzZyNGhtMVB0VF81aUdUOUdFRVZvNWpTNmk4dmVHMGdGYkhxVVFSWVdWLTJhSktGSDVhUWg3UnNVaU01RVFjdFQ4YmppZkg4WXNvaFc2XzhYOUM0LTJmNF9LbW9vd1dVNVZ2WXJmUEhXd2VKRnVtY3IyQjdfRUFGVGRkOUczdlE?oc=5",
+       "date": "2026-12-13T23:04+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    }
+   ]
+  },
+  {
+   "id": "luxe",
+   "titre": "Luxe",
+   "sujets": [
+    {
+     "id": "maisons",
+     "titre": "Maisons & groupes",
+     "resume": "Luca de Meo, patron de Kering, est élu personnalité de l'année par WWD. Les analystes restent prudents sur LVMH et Hermès (Citi abaisse son objectif sur Hermès, LVMH rétrogradé), tandis que Richemont étudie une participation dans De Beers.",
+     "points": [
+      "Gucci attendu au tournant un an après l'arrivée de Luca de Meo.",
+      "Goyard et Hermès en tête des sacs de seconde main."
+     ],
+     "articles": [
+      {
+       "titre": "Newsmaker of the Year 2026: Luca de Meo, CEO of Kering",
+       "source": "WWD",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXNpMlh2ZGpvOG1CWl85TDFBTnpkR19tVHNKUE9lb0owRTNGcHoxTGF5cG5oaTlaREhkUmxFWU1qV0NKUElSbk5iOHZzTWZyaWxabXJ0S0R2ZHliaTBTTU1rY3AxcnZUZ1EyT012aWE1Tzd0eDRTVlNuZWx6QWZ3dGMwbW5uNUxHbW1CbW5mV1pmSG9nQnN1Wg?oc=5",
+       "date": "2026-12-14T05:04+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Hermès International : Citi maintient sa recommandation neutre et abaisse son objectif de cours de 1 406 EUR à 1 332 EUR.",
+       "source": "Zonebourse Suisse",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNks4WV9FNHpPc253ZW1ZT1hINGRaNkQ5bjVSVzZxNE9FQklEVHVaUHQzQTdrMEsyT3pwQzdFOVVoYXJaMEktbm5Mc0JyeDFTNGp2cno2cHdyUm9NYTYtZEZqbE9jUFZ5M0NPZ2VTOUh0UWJRV2lnRFhybG1lYjNpNUxlcjIzbFRFZHdUZWFacEw5NDI5b0xCSlQwbGlIZ1BfMDhmemVRaTBSQmRtNDl3cGJ4R3hKSnlOdk1QNGNNR0NwMkd3bGxIUnhzOTAteFFJNDNVX3hjWDltOFpPQ3NrQl9kTXlTamdWbTVNVVktOA?oc=5",
+       "date": "2026-12-14T05:30+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Weekly Recap: Richemont weighs De Beers stake and Goldman Sachs keeps buy",
+       "source": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbkZHZ3ZveFBaSVQycGRab1NQTDFhdE82Z1h4TVg0X3htVWNTS3JQS283TWFoNjdSUzFNdWhQVmI4VDFxM3d6TGJmSTFvVGJDWjlRck1iNmoxalE5LXBvTkVrQjVKRGhGWFd5b29ibGZYbWVsT0c4VjV1Nzc1WWRSSkVoLW1RbnFwQ0tYRGdpck5Sbk5sc0ViMWd2d19HZm1HSmRNY2t2cHMwcEZVWTk2ZWotZUl1LWhUTkhheFVucGNkN2s0OER6M3dncFVOdUU?oc=5",
+       "date": "2026-12-14T05:00+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Goyard et Hermès leaders des sacs de luxe de seconde main en 2026",
+       "source": "Journal du Luxe",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQVdLX0pWUmFtbnVWVk85WDFTc2RIZnR4ZzF2SC15c09zNDVuR3ppWkU2a2lzaUJhN2QxQWIzb1dnaU5iWnB5aENnSFBKSEEzMWhBNnV4Y2ZIYW9fbHFCLW42MUlFb01xLTUwSkZSanNWajd6RHBDck9vWXFHYTh5T29iLXRRMjNrZFZFd2pmeUlpYTh2ZThGQUVwdFZyNl80djVMZDJIbFU5YTlE0gGyAUFVX3lxTE15NmRIdXNpSVlEOVBXQ1JpX2YyOVhxYUw5eVFfSlRqRWxtZk9zRjVsS0JuT3ZLbVFQSjdzR0I0TkN6b3RrUTRTV3ZrbkpuZloyOVpyZThwWTNhdHdEMnZWZEpwWVh4VWNlMnBJcXVTRERFRWItWTR3T0ZsRExKOTJNNWFzbk5NZHNKZWI5SzRTMHEwNjBmTHpXYmFSQUI3aHQ2YVhwSzhRSGRKcXlGNHRsX1E?oc=5",
+       "date": "2026-12-14T05:19+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "parfumerie",
+     "titre": "Parfumerie",
+     "resume": "Louis Vuitton confie son flacon de parfum à Baccarat et Marc Newson, cinq pièces par version. Ferragamo mise sur la haute parfumerie avec Interparfums et Symrise, fournisseur de Dior, envisage de nouvelles acquisitions.",
+     "points": [
+      "Louis Vuitton x Baccarat x Marc Newson.",
+      "Ferragamo s'appuie sur Interparfums pour la haute parfumerie."
+     ],
+     "articles": [
+      {
+       "titre": "Louis Vuitton entrusts its perfume bottle to Baccarat and Marc Newson, five pieces per version",
+       "source": "Paris Select Book",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSE45V2hyR1o0S2VPNS15WnBHRDBjcl84b2gzVExENElzc2VSV3hUUVNzMGpuaG1udW1jcDh4WVU3RjAxN01laHVpb3BsbWFkc21JclZRVmtGM1lnbjc0RWdUN2Q0WEFBX1NsMHJsWllQa0N6OVVUVUFkNzFERzhZblN2czlZTGh1ZGQxalJtU0hoYWk0NU82RlRLX2FZVFVmdy0wY0tPSFhUVUd0bkFEalhXNTRMRFZWSmt6X1dTWFRZOHJpN1RlaEV5eGFTVlk4alRfNEhRWQ?oc=5",
+       "date": "2026-12-13T14:18+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Ferragamo mise sur la haute parfumerie avec Interparfums et célèbre 20 ans de présence dans l’horlogerie avec Timex",
+       "source": "FashionNetwork France",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWkY3Y1JEUGlSYXdwLTViODJJR1FJbmNxcEZrSHQ0bF9ESEtNZDVOdUhFcGl3VUdneEwxUi1PeDhmLVljdkVyWTFpeXZkNUhFaGJpXzVzWXowV3FFZkZhT04zdnFVZTdMcXhpRGRiUG5iUGhCY21OenFNME5RSC1FMlpUV3V0S1ZBN3UyVzlEdmp0aGtLQkRDaHhyazkxd3ZwdmFBUFpHQ2RTaDM4VXVwVkRhaV9kd3drZVpJN3A3cU1HMXl6U09kd09tVTJ3T2tBWktrMGx1YUJ5Vkw5cTZHalF3LXlpYTA0U25FdjhyYUpIVngwU3c?oc=5",
+       "date": "2026-12-13T23:13+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Symrise AG, fournisseur de Dior en fragrances, envisage de nouvelles acquisitions dans la parfumerie et le bien-être",
+       "source": "FashionNetwork France",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHBQcWwzcU1NVnNtS0tnYXlmajluY2J3YU9Ka3pQWFhzVVJSLXhGWVkzTVdWZUt2NTlhVXI1WHBOM2hEbU1wLUhJeWtucVl0Y0JXS18tZjRrbW9oeEhzM3BaRXlLNDVRd1hZMHdiNlBUUVdqQzFqYkRTZlFiYVRiTEJYNEloQWk3WksxQWlRT0kwOF83d0p2bmhSX2drN1NPaFJybnE3QWhDRHZnSGlleU9nSGtUZ3BadTBXYjVQcWZkMzdEUFptNHFURkx2RllXVy1DSkx2WS1UZjBVOGNhb21QRDVNVkM1VjJvVTNOUEdSZll3?oc=5",
+       "date": "2026-12-13T23:13+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "mode",
+     "titre": "Mode",
+     "resume": "WWD dresse le bilan 2026 : turbulences douanières, rotation continue des directeurs artistiques et haute joaillerie plus dynamique que la mode. Matthieu Blazy célèbre les cent ans de la petite robe noire de Chanel.",
+     "points": [
+      "Rotation des créateurs toujours intense.",
+      "Joaillerie en tête, mode en retrait."
+     ],
+     "articles": [
+      {
+       "titre": "Fashion’s Designer Churn Shows No Sign of Abating",
+       "source": "WWD",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXRROFo4cE5rRlJSUkR0dnNwbC1rWTRwc0IxeVcxajZvaGJOR0ZJZHpXZVQ3NXdNZnNjVXJabUI4aXlKa1FvRU9WRnJzVmY0WTZDNktuRkRMZU81MnVxRTR5VWdJekJnR01seXlKT1A2MXdEVk1CNnlIMmt0QndQQjBqOXZpYkNhU01hR2lLRHozUG5DUHc?oc=5",
+       "date": "2026-12-14T05:01+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Tariff Turmoil Persisted Throughout 2026",
+       "source": "WWD",
+       "url": "https://wwd.com/sourcing-journal/trade/tariff-turmoil-2026-trump-china-canada-india-duties-trade-government-1239491093/",
+       "date": "2026-12-14T05:05+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "Fine Jewelry Sparkled While Fashion Remained Stuck in Luxury’s Slow Lane in 2026",
+       "source": "WWD",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUxaZ3VLLTRiTzljQjNkYUhUNlN6ZlVXclRTNWN0YzcwT0pBdUFuNFI4SnRuQ0luWlFwdWl1ZjRmcGpRblA1MHNLeFJFYnZmYzZaVzNUUWhUbjNFSWE0by13UzBjTDZjTngzaXpxOXRGYXVUWVBsZGxjWk91Nm5GX1haOXd4Rm1SbUsxZW5Bd0ZMNFFRb1lteERiQVR5SFdlTTRhWmZRWjc3MkJINkVhdVpEYUxUcmZR?oc=5",
+       "date": "2026-12-14T05:04+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Matthieu Blazy célèbre les cent ans de la robe noire de Chanel avec six coupes pour l’hiver 2026",
+       "source": "Paris Select Book",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTjJIQ0dKell6NGZiVDkwb3laX3dkaWYwZGpKM3k4aUNTSHBNM2lrY3ZMRElnSjhVNzhHZjlTaFJ5eGtIbHpiOGhSbTZ3VEV1b2JoYWFab21xRkJZd1dWT2RZNUJVWkVXMEhpS29WTDU1WEFPVUQ3bThja3hVVTl1bU5FVzZRbUl1Wl9odW84dGtibmgtWUFPaHN6OEtxOFF5ZFJoRVNBdUp6Tjk2ZzYzeVhlbFFLQl9PdkppTERXOEQwejFEU0JkQmhnTkUzaUxTOWdfaEd3?oc=5",
+       "date": "2026-12-14T07:47+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "automobile",
+     "titre": "Automobile de luxe",
+     "resume": "Les livraisons de Ferrari reculent de 3 % (TradingView). Bentley fête 80 ans à Crewe avec une Continental GTC unique, et Aston Martin retarde ses modèles électriques pour garder son V12.",
+     "points": [
+      "Bentley ne vend plus 3 fois plus que Rolls-Royce.",
+      "Aston Martin F1 rompt avec Ondas."
+     ],
+     "articles": [
+      {
+       "titre": "Weekly Recap: Ferrari deliveries fall 3% and Bank of America favors stock",
+       "source": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYzFPMWJ0T1BVVkxVSmJna1hDcHBicDlfbUVDbzkzVElzamFZbGIzM2RUeUEyWXl2MmZrTHNGY2RZNzVRbmwwQWVFdXFzZ2VMVVJEUVhUVng0aWt3Tjd0RjhwQ0RzS1Q4WmJvbWlBSmM1LUNjdXhKZkJhQk5BLU9Pd0pkcjR6a0ZITkFNRkt2R2ZfMEV5YzFETE1Cd2IxVFRiYTZhWE90dVp6ZldWZ2g0WkUzN1h3QzR4MDRvQmhyQ1dVRDFDQ3NYbmtkQ1RUdw?oc=5",
+       "date": "2026-12-14T05:00+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Bentley Celebrates 80 Years At Crewe With A One-Off Continental GTC",
+       "source": "Motor1.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2ZtcGs2UExURnFIUGp0OTZxSnlVSGJZVURHcV9Tc2JjN21MaVFoV29lVWFDalhaREFqcGRyVmhtVTNOQkhsaEVkMzJMbndYa1QzX2poY3pwemZlYldDRXFuRXNhazByaEQ0RW5RNGtVb3B6RXQ1bElFazFZcWFkTHBRQQ?oc=5",
+       "date": "2026-12-14T03:11+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Aston Martin Delays EVs To Keep The V12 Alive",
+       "source": "Motor1.com",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yNi1kbXNsd0VoSzM0ZHZZSTJWQUExQW1JZzlnUEZ6TjdYOEpvTGJsNG1XTU1KSDI2MGx4LTRGQ0FhQW8zNEIySWduYjlxaWtYSU41YmYyMkloQXVvbUNSWWh0RnlDSl9lY0lQbGJvMA?oc=5",
+       "date": "2026-12-14T02:25+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    }
+   ]
+  },
+  {
+   "id": "hotellerie",
+   "titre": "Hôtellerie",
+   "sujets": [
+    {
+     "id": "hotellerie-luxe",
+     "titre": "Hôtellerie de luxe",
+     "resume": "Un Fairmont ouvre à Bangkok Sukhumvit, dès 306 € la nuit, et un autre à Hanoï. Cristiano Ronaldo ouvrirait un hôtel de luxe à Paris pour 60 millions d'euros, selon Zamin.uz, source unique à confirmer.",
+     "points": [
+      "Fairmont Bangkok Sukhumvit et Fairmont Hanoï.",
+      "Rumeur : hôtel Ronaldo à Paris."
+     ],
+     "articles": [
+      {
+       "titre": "Fairmont Bangkok Sukhumvit : nouvel hôtel de luxe dès 306 €",
+       "source": "La Revue des Hôtels",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmJDR3NsZzhoSk5TakdIMXdUVnB6VDdJa3RpUURjZUdvOWFfdmNpMkNPMF9kRWltRy0wc1RQa2tmTTlvbkdZWFF2Z1oyVmI0eUZqWnJRMFFaYUZ4Qnpqajc3RWdqN2FKUEZlRFZjd0NIdlIwbkpNYW9zVHRpSkY2eVdR?oc=5",
+       "date": "2026-12-13T21:46+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Fairmont Hanoï : un nouvel hôtel de luxe au cœur de la capitale",
+       "source": "Presse Agence",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTE5V3NYTDd0MGxfSS15aWZWZXJyb1VxakEwSHJJUXNtMG1IQmJqUC1uRnFSSUwwaEVOQ2JiQW15VERwZTY0ZFF3anI1Q0puUEp5VHR4c2tzNjFhMDQ2OHlTTjFpMURkZklfRkw1OHYtemNjSl9oWWJXQUxRZmhIY2RkaVZySmFvYUktNWc1NWIyaW16YWxpVk16WFlQbk9INUtWbkpYNjFkSy1mMVVQcERQT3EzQQ?oc=5",
+       "date": "2026-12-14T00:00+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Cristiano Ronaldo ouvre un hôtel de luxe à Paris pour 60 millions d’euros",
+       "source": "Zamin.uz",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTll4dG4zeVFTRTdfYmI5MHJiLTFGcUMzVnpfemEtRnNpQUpTeEVMRHRZcXJOaVFnVDJmbzZWUzBpT2dXLXduTHZXbFczN3l0VVZfZzZlMGFzSkQweGNqRTlwWVJvTW1BT1puTktvZGc0dDJEU3ZiQmpLNVd6M2dRYzRvU0otaVlwTk9qdVVyZ3hudmNDSjNTYkVpVGF1TU5LTVZfa0IySUdrRnYzVzVj?oc=5",
+       "date": "2026-12-12T21:23+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "industrie-hoteliere",
+     "titre": "Industrie hôtelière",
+     "resume": "Le fonds Parvus conteste le remaniement chez Accor et cible de nouveau Sébastien Bazin. Marriott est en lice pour l'IPO de Prism en Inde, et Expedia Group enchaîne les acquisitions.",
+     "points": [
+      "Accor intègre Meta dans sa distribution directe.",
+      "Orient Express Olympian en essais en mer."
+     ],
+     "articles": [
+      {
+       "titre": "Le fonds Parvus conteste le remaniement chez Accor et cible de nouveau Sébastien Bazin",
+       "source": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRWN1VVlYOUJmX2R6MUt4cFltb2dHX1ZmeXhGczdjV0NJS05TZnVNOXZJY0xqb2pHakVRaFpKYTJlSmJCWjBNYkc4ZXFsSXZocTBNcHlTbkY4QVFackM3WG45UzZhVnZ3ckJnWW1CMmw1MnNwQ2RPMWpjY3NZWUZwVzFENWR1VzRKTmc2dklnbnlqSHZBQzNKenNrLUREWmd4M3RVN3pyY3E2Sjc3dHVadk5HMjViakFINTdybXMwZ3Y3UG5TZWlUOVFLd3pPOFd1TEUyYmFDYnIxaktIaXViN0xqQkVETXVMWlFyMA?oc=5",
+       "date": "2026-12-13T14:11+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Marriott Bids on Prism’s IPO, Its Latest Move in India and Hotel Tech",
+       "source": "Skift",
+       "url": "https://skift.com/2026/12/13/marriott-bids-on-prisms-ipo-its-latest-move-in-india-and-hotel-tech/",
+       "date": "2026-12-13T17:41+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "Acquisitions Expedia Group : Tiqets, CarTrawler, Layla, Kiwi",
+       "source": "La Tribune de l'Hôtellerie",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04Q2hhdVdUd0syeWZMa1dzZlI3QUpSa0VwcGN6UTF0eXYwOHFVaFlkb3NjNzBSQWhoMnNlQzZ4QzRhb0V4NUppZGhwN3h5ZWVMcGhNaWNBTFVhS1F1YU83V0pRZ09jRTJkMzdZRVIwemtNekJUS1E?oc=5",
+       "date": "2026-12-13T21:46+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    }
+   ]
+  },
+  {
+   "id": "marches",
+   "titre": "Marchés",
+   "sujets": [
+    {
+     "id": "bourse",
+     "titre": "Bourse & marchés",
+     "resume": "La Bourse de Paris reste prudente avant la BCE et la Banque du Japon, le CAC 40 gagnant 0,1 % à 8 241,5 points à l'ouverture. Neuf banques de Wall Street voient le S&P 500 au-dessus de 8 500 fin 2027. Le Nikkei termine en hausse de 1,94 %.",
+     "points": [
+      "BCE et BoE attendues dans le sillage de la Fed (WSJ).",
+      "L'or baisse sur les craintes de nouvelles hausses de taux."
+     ],
+     "articles": [
+      {
+       "titre": "Le CAC 40 gagne 0,1%, à 8.241,5 points après l'ouverture",
+       "source": "Zonebourse",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNktGcTY4aTJmVVpyUzR2cGh5SVFYNG8taDJha3ZINUtFNDBidjBmVHVSd3hDX0lEMUhGdWgtNlRreVdqdEhBdzhlTTRFNUhRUkM5NEpDWC1PejI2aElTbzF3d2pMX0tfRURHak1oLXBrVHlQZ3N6SU9QOV9pYzVqZkRreFBlVkpJZW15UjJCSzQyT19DVGVkUDhQb0xhWkd1amtBWWkwelJyMlFmbDhObVQ0UFItUQ?oc=5",
+       "date": "2026-12-14T08:03+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Nine Wall Street Banks See S&P 500 Above 8,500 by End-2027, 20% Higher Than Current Levels",
+       "source": "bloomingbit",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QRllnRXhVejZwNXZTWTBUdkFVYTcyVjJONkcxSzU4OWZjSklkMnFSdmdjRmNKOG5xOS0tNjh5cHRpOXcxMVZpeHRwNE1jcGJWWjJPQw?oc=5",
+       "date": "2026-12-14T08:48+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Le Nikkei finit en hausse de 1,94%",
+       "source": "Investir Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdkE2ZFVIRC12OVdjSDItVGthMWU5eXdMSU0tRVNjVzFYNTZsOUVGNE9zUU5TaldDaHJfM1M2UkZkOWFSSkV3bVh1NDg2dDJvNzd6RE16S2s2cDhsdDBMcVZEdEFueFlESi1xOUk5MWhITzVGR2tSZFVoa2luQ08teXcxZFZFOXdtZzhYX2pVQkdJcXpfRmxUbFFlWEN5SVBBR0drTk1B?oc=5",
+       "date": "2026-12-14T08:15+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance",
+       "source": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNNdWI5ZlVZYTFHLVFkeXF2TUJETkxtWjkwdUdaTEZRX3ozbGZYUHk5aHQ0UlVWdFNEUDNIdnFxQ0VnNGJMaE52eGFRbEU0T2xiSE41d3lkRTJSQlZuZTJuV0h0bjBaN2dtekZuZ21xNVRtSF9CYXU3amF6V2xlTUo3ZzJZX1liVXFtYlpjSFVtMGNGZGplMEVnOWxEajQyYm1VWTF6V213d0RsTnc?oc=5",
+       "date": "2026-12-14T08:43+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "crypto",
+     "titre": "Crypto",
+     "resume": "Les ETF Bitcoin ont attiré 571 M$ sur la semaine, mettant fin à six semaines de sorties, avec le Bitcoin autour de 47 000 $. L'application Bamboo suspend les retraits (18,4 M$ de fonds d'utilisateurs).",
+     "points": [
+      "Indice Fear & Greed à 6/100.",
+      "Strategy affiche 24 Md$ de pertes latentes."
+     ],
+     "articles": [
+      {
+       "titre": "Bitcoin ETFs take in $571 million, ending six weeks of outflows",
+       "source": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWVlvbVk5X1hrNVZ4X3ZlX2w0QUk4cWh4SmlzZTFGYzlxbmNKU1BXcVo0ZHFCTFNNeEc4VEV6X3VZMFBwckp0d3pVaEw2eHdWdVAxcXJfcHotVm9hSFU5SHNIWmxjWC01S1N5dDF6cWNUQVJUVVMtNHFQaHlqa2QycmU4SGdHR1FhVVE?oc=5",
+       "date": "2026-12-14T08:37+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+       "source": "The Block",
+       "url": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+       "date": "2026-12-14T08:18+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+       "source": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVdNaG8tQ1QtQjlRdG9MeEZhdGF3LXFiaW1sMHhlN3FFUURfOENqVHRPdmFRQ3lXY2ttS2tjejlmcGdhMVFHSGxTd29mU2tXTkRRbFJVdUNrNlpwQ1FBRmtmakZkLWdOd0QyT2F6QnVlUklmajZXWmU4by1zS29TOVhscnZncmJUYTRreTRmbUV0STR2Z3lmMDBKTVh2YUViMERfMTdnN1VhUkwxM3p4d2x3elBMUGdBSTBQQ09UZWh6dw?oc=5",
+       "date": "2026-12-14T08:14+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Strategy : 24 milliards $ de pertes, mais Saylor veut encore du bitcoin",
+       "source": "Cointribune",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblN4MHM1elZpc3JTLUZybWNRTmUxMjZ5MmRHQk01Q0VRUHc0TUc1WmVVZ1pPMUl5djFxSl91ZThod0R6bjJhOENGWGNzT0pqSGIyOF9PUlVTQlRSclhZNlI1ZjE3QVR2WjBwVlZETTdYU0FvWkpSa3RaWW45dndhVmFHLUpMYlpUMTlkbURSRGhxMTR5enVVVVRSRQ?oc=5",
+       "date": "2026-12-14T07:00+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    }
+   ]
+  }
+ ],
+ "genere_le": "2026-12-15T06:11+00:00"
+}
