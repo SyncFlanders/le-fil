@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T09:00+00:00",
+ "genere_le": "2026-12-15T08:43+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -256,20 +256,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
    "prochains": [
     {
-     "date": "2026-12-15T01:15Z",
-     "competition": "Regular Season",
-     "adversaire": "Pittsburgh Steelers",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-     "domicile": true,
-     "lieu": "EverBank Stadium",
-     "tv": [
-      "ESPN"
-     ],
-     "termine": false,
-     "id": "401873123",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-20T18:00Z",
      "competition": "Regular Season",
      "adversaire": "Houston Texans",
@@ -296,51 +282,63 @@
      "termine": false,
      "id": "401873154",
      "ligue": ""
+    },
+    {
+     "date": "2027-01-03T05:00Z",
+     "competition": "Regular Season",
+     "adversaire": "Washington Commanders",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+     "domicile": true,
+     "lieu": "EverBank Stadium",
+     "tv": [],
+     "termine": false,
+     "id": "401873160",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-12-06T18:00Z",
+    "date": "2026-12-15T01:15Z",
     "competition": "Regular Season",
-    "adversaire": "Chicago Bears",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-    "domicile": false,
-    "lieu": "Soldier Field",
+    "adversaire": "Pittsburgh Steelers",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+    "domicile": true,
+    "lieu": "EverBank Stadium",
     "tv": [
-     "Fox"
+     "ESPN"
     ],
     "termine": true,
-    "id": "401873100",
+    "id": "401873123",
     "ligue": "",
-    "score": "9-27",
-    "resultat": "D",
+    "score": "27-9",
+    "resultat": "V",
     "tops": [
      {
       "nom": "Trevor Lawrence",
       "poste": "Passes",
       "numero": "16",
       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-      "valeur": "18/38, 149 yds, 3 int."
+      "valeur": "17/28, 175 yds, 1 TD, 1 int."
      },
      {
-      "nom": "Ameer Abdullah",
+      "nom": "Bhayshul Tuten",
       "poste": "Course",
-      "numero": "20",
-      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/2576336.png",
-      "valeur": "12 courses, 51 yds"
+      "numero": "33",
+      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4882093.png",
+      "valeur": "20 courses, 79 yds, 1 TD"
      },
      {
       "nom": "Jakobi Meyers",
       "poste": "Réception",
       "numero": "3",
       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3916433.png",
-      "valeur": "9 réc., 83 yds"
+      "valeur": "9 réc., 88 yds, 1 TD"
      },
      {
-      "nom": "Jessie Bates III",
+      "nom": "Travon Walker",
       "poste": "Sacks",
-      "numero": "0",
-      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3919512.png",
-      "valeur": "1"
+      "numero": "44",
+      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426349.png",
+      "valeur": "2"
      }
     ]
    },
@@ -383,10 +381,10 @@
         "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4608929.png"
        },
        {
-        "nom": "Robert Hainsey",
+        "nom": "Jonah Monheim",
         "poste": "Centre",
-        "numero": "73",
-        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4242391.png"
+        "numero": "60",
+        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4430481.png"
        },
        {
         "nom": "Ezra Cleveland",
@@ -395,10 +393,10 @@
         "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4048231.png"
        },
        {
-        "nom": "Wyatt Milum",
+        "nom": "Daniel Faalele",
         "poste": "Tackle droit",
-        "numero": "64",
-        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4431463.png"
+        "numero": "68",
+        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4360964.png"
        },
        {
         "nom": "Trevor Lawrence",
@@ -506,20 +504,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "prochains": [
     {
-     "date": "2026-12-15T00:00Z",
-     "competition": "Regular Season",
-     "adversaire": "Philadelphia 76ers",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-     "domicile": true,
-     "lieu": "Kia Center",
-     "tv": [
-      "NBCSN"
-     ],
-     "termine": false,
-     "id": "401910106",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-17T00:00Z",
      "competition": "Regular Season",
      "adversaire": "Cleveland Cavaliers",
@@ -546,20 +530,34 @@
      "termine": false,
      "id": "401910137",
      "ligue": ""
+    },
+    {
+     "date": "2026-12-20T00:00Z",
+     "competition": "Regular Season",
+     "adversaire": "Atlanta Hawks",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+     "domicile": false,
+     "lieu": "State Farm Arena",
+     "tv": [],
+     "termine": false,
+     "id": "401910146",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-12-13T00:30Z",
+    "date": "2026-12-15T00:00Z",
     "competition": "Regular Season",
     "adversaire": "Philadelphia 76ers",
     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-    "domicile": false,
-    "lieu": "Xfinity Mobile Arena",
-    "tv": [],
+    "domicile": true,
+    "lieu": "Kia Center",
+    "tv": [
+     "NBCSN"
+    ],
     "termine": true,
-    "id": "401910092",
+    "id": "401910106",
     "ligue": "",
-    "score": "118-100",
+    "score": "133-101",
     "resultat": "V",
     "tops": [
      {
@@ -567,21 +565,21 @@
       "poste": "Points",
       "numero": "4",
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
-      "valeur": "22"
+      "valeur": "26"
      },
      {
-      "nom": "Franz Wagner",
+      "nom": "Anthony Black",
       "poste": "Passes déc.",
-      "numero": "22",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4566434.png",
-      "valeur": "6"
+      "numero": "0",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4712849.png",
+      "valeur": "8"
      },
      {
-      "nom": "Goga Bitadze",
+      "nom": "Jalen Suggs",
       "poste": "Rebonds",
-      "numero": "35",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png",
-      "valeur": "11"
+      "numero": "4",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
+      "valeur": "10"
      }
     ]
    },
@@ -590,17 +588,17 @@
     "titre": "Cinq de départ du dernier match",
     "match": {
      "adversaire": "Philadelphia 76ers",
-     "date": "2026-12-13T00:30Z",
-     "score": "118-100",
+     "date": "2026-12-15T00:00Z",
+     "score": "133-101",
      "resultat": "V",
-     "domicile": false
+     "domicile": true
     },
     "joueurs": [
      {
-      "nom": "Franz Wagner",
+      "nom": "Tristan da Silva",
       "poste": "Ailier",
-      "numero": "22",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4566434.png"
+      "numero": "23",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png"
      },
      {
       "nom": "Wendell Carter Jr.",
@@ -2529,7 +2527,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-14T09:00+00:00",
+  "genere_le": "2026-12-15T08:43+00:00",
   "matchs": [
    {
     "id": "401874403",
@@ -2906,627 +2904,6 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
      "rang": null,
      "bilan": "11-2",
-     "score": null
-    }
-   },
-   {
-    "id": "401874415",
-    "date": "2026-12-24T19:30Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/24 - 2:30 PM EST",
-    "neutre": true,
-    "titre": "Isleta New Mexico Bowl",
-    "dom": {
-     "nom": "Tulane",
-     "surnom": "Green Wave",
-     "abr": "TULN",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    },
-    "ext": {
-     "nom": "Wyoming",
-     "surnom": "Cowboys",
-     "abr": "WYO",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    }
-   },
-   {
-    "id": "401874416",
-    "date": "2026-12-25T00:00Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/24 - 7:00 PM EST",
-    "neutre": true,
-    "titre": "Sheraton Hawaiʻi Bowl",
-    "dom": {
-     "nom": "UNLV",
-     "surnom": "Rebels",
-     "abr": "UNLV",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
-     "rang": null,
-     "bilan": "8-4",
-     "score": null
-    },
-    "ext": {
-     "nom": "San Diego State",
-     "surnom": "Aztecs",
-     "abr": "SDSU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-     "rang": null,
-     "bilan": "6-7",
-     "score": null
-    }
-   },
-   {
-    "id": "401874417",
-    "date": "2026-12-26T17:00Z",
-    "chaine": "ABC",
-    "etat": "pre",
-    "detail": "12/26 - 12:00 PM EST",
-    "neutre": true,
-    "titre": "Bad Boy Mowers Pinstripe Bowl",
-    "dom": {
-     "nom": "Northwestern",
-     "surnom": "Wildcats",
-     "abr": "NU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    },
-    "ext": {
-     "nom": "Virginia",
-     "surnom": "Cavaliers",
-     "abr": "UVA",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    }
-   },
-   {
-    "id": "401874418",
-    "date": "2026-12-26T19:00Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/26 - 2:00 PM EST",
-    "neutre": true,
-    "titre": "Wasabi Fenway Bowl",
-    "dom": {
-     "nom": "Pittsburgh",
-     "surnom": "Panthers",
-     "abr": "PITT",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    },
-    "ext": {
-     "nom": "James Madison",
-     "surnom": "Dukes",
-     "abr": "JMU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
-     "rang": null,
-     "bilan": "9-3",
-     "score": null
-    }
-   },
-   {
-    "id": "401874419",
-    "date": "2026-12-26T20:30Z",
-    "chaine": "ABC",
-    "etat": "pre",
-    "detail": "12/26 - 3:30 PM EST",
-    "neutre": true,
-    "titre": "Duke's Mayo Bowl",
-    "dom": {
-     "nom": "North Carolina",
-     "surnom": "Tar Heels",
-     "abr": "UNC",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    },
-    "ext": {
-     "nom": "Illinois",
-     "surnom": "Fighting Illini",
-     "abr": "ILL",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    }
-   },
-   {
-    "id": "401874420",
-    "date": "2026-12-26T22:30Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/26 - 5:30 PM EST",
-    "neutre": true,
-    "titre": "68 Ventures Bowl",
-    "dom": {
-     "nom": "Central Michigan",
-     "surnom": "Chippewas",
-     "abr": "CMU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    },
-    "ext": {
-     "nom": "Marshall",
-     "surnom": "Thundering Herd",
-     "abr": "MRSH",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    }
-   },
-   {
-    "id": "401874422",
-    "date": "2026-12-27T00:30Z",
-    "chaine": "ABC",
-    "etat": "pre",
-    "detail": "12/26 - 7:30 PM EST",
-    "neutre": true,
-    "titre": "Cactus Bowl",
-    "dom": {
-     "nom": "UCF",
-     "surnom": "Knights",
-     "abr": "UCF",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    },
-    "ext": {
-     "nom": "Minnesota",
-     "surnom": "Golden Gophers",
-     "abr": "MINN",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    }
-   },
-   {
-    "id": "401874423",
-    "date": "2026-12-28T19:00Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/28 - 2:00 PM EST",
-    "neutre": true,
-    "titre": "Freedom Mortgage Military Bowl",
-    "dom": {
-     "nom": "Virginia Tech",
-     "surnom": "Hokies",
-     "abr": "VT",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    },
-    "ext": {
-     "nom": "Army",
-     "surnom": "Black Knights",
-     "abr": "ARMY",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    }
-   },
-   {
-    "id": "401874424",
-    "date": "2026-12-29T19:00Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/29 - 2:00 PM EST",
-    "neutre": true,
-    "titre": "JLab Birmingham Bowl",
-    "dom": {
-     "nom": "South Carolina",
-     "surnom": "Gamecocks",
-     "abr": "SC",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    },
-    "ext": {
-     "nom": "East Carolina",
-     "surnom": "Pirates",
-     "abr": "ECU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    }
-   },
-   {
-    "id": "401874425",
-    "date": "2026-12-29T22:30Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/29 - 5:30 PM EST",
-    "neutre": true,
-    "titre": "Pop-Tarts Bowl",
-    "dom": {
-     "nom": "Clemson",
-     "surnom": "Tigers",
-     "abr": "CLEM",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
-     "rang": null,
-     "bilan": "8-4",
-     "score": null
-    },
-    "ext": {
-     "nom": "Oklahoma State",
-     "surnom": "Cowboys",
-     "abr": "OKST",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
-     "rang": null,
-     "bilan": "8-4",
-     "score": null
-    }
-   },
-   {
-    "id": "401874426",
-    "date": "2026-12-30T02:00Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/29 - 9:00 PM EST",
-    "neutre": true,
-    "titre": "Valero Alamo Bowl",
-    "dom": {
-     "nom": "Oregon",
-     "surnom": "Ducks",
-     "abr": "ORE",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-     "rang": 17,
-     "bilan": "8-4",
-     "score": null
-    },
-    "ext": {
-     "nom": "Houston",
-     "surnom": "Cougars",
-     "abr": "HOU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-     "rang": 18,
-     "bilan": "9-3",
-     "score": null
-    }
-   },
-   {
-    "id": "401874427",
-    "date": "2026-12-30T16:30Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/30 - 11:30 AM EST",
-    "neutre": true,
-    "titre": "TaxSlayer Gator Bowl",
-    "dom": {
-     "nom": "Auburn",
-     "surnom": "Tigers",
-     "abr": "AUB",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-     "rang": 23,
-     "bilan": "8-4",
-     "score": null
-    },
-    "ext": {
-     "nom": "Louisville",
-     "surnom": "Cardinals",
-     "abr": "LOU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-     "rang": null,
-     "bilan": "8-4",
-     "score": null
-    }
-   },
-   {
-    "id": "401874428",
-    "date": "2026-12-30T20:00Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/30 - 3:00 PM EST",
-    "neutre": true,
-    "titre": "Liberty Mutual Music City Bowl",
-    "dom": {
-     "nom": "Kentucky",
-     "surnom": "Wildcats",
-     "abr": "UK",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-     "rang": 24,
-     "bilan": "8-4",
-     "score": null
-    },
-    "ext": {
-     "nom": "Penn State",
-     "surnom": "Nittany Lions",
-     "abr": "PSU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    }
-   },
-   {
-    "id": "401874429",
-    "date": "2026-12-31T17:00Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/31 - 12:00 PM EST",
-    "neutre": true,
-    "titre": "ReliaQuest Bowl",
-    "dom": {
-     "nom": "Nebraska",
-     "surnom": "Cornhuskers",
-     "abr": "NEB",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    },
-    "ext": {
-     "nom": "Florida",
-     "surnom": "Gators",
-     "abr": "FLA",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-     "rang": 19,
-     "bilan": "8-4",
-     "score": null
-    }
-   },
-   {
-    "id": "401874430",
-    "date": "2026-12-31T20:45Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/31 - 3:45 PM EST",
-    "neutre": true,
-    "titre": "Las Vegas Bowl",
-    "dom": {
-     "nom": "Ole Miss",
-     "surnom": "Rebels",
-     "abr": "MISS",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-     "rang": 21,
-     "bilan": "8-4",
-     "score": null
-    },
-    "ext": {
-     "nom": "USC",
-     "surnom": "Trojans",
-     "abr": "USC",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-     "rang": 12,
-     "bilan": "9-3",
-     "score": null
-    }
-   },
-   {
-    "id": "401874431",
-    "date": "2027-01-01T00:30Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/31 - 7:30 PM EST",
-    "neutre": true,
-    "titre": "Kinder's Texas Bowl",
-    "dom": {
-     "nom": "Missouri",
-     "surnom": "Tigers",
-     "abr": "MIZ",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    },
-    "ext": {
-     "nom": "Baylor",
-     "surnom": "Bears",
-     "abr": "BAY",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    }
-   },
-   {
-    "id": "401874342",
-    "date": "2027-01-01T21:00Z",
-    "chaine": "ABC",
-    "etat": "pre",
-    "detail": "1/1 - 4:00 PM EST",
-    "neutre": true,
-    "titre": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
-    "dom": {
-     "nom": "Georgia",
-     "surnom": "Bulldogs",
-     "abr": "UGA",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-     "rang": 1,
-     "bilan": "12-1",
-     "score": null
-    },
-    "ext": {
-     "nom": "TBD",
-     "surnom": "TBD",
-     "abr": "TBD",
-     "logo": "",
-     "rang": null,
-     "bilan": "",
-     "score": null
-    }
-   },
-   {
-    "id": "401874321",
-    "date": "2027-01-02T01:00Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "1/1 - 8:00 PM EST",
-    "neutre": true,
-    "titre": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
-    "dom": {
-     "nom": "Wake Forest",
-     "surnom": "Demon Deacons",
-     "abr": "WAKE",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-     "rang": 4,
-     "bilan": "12-1",
-     "score": null
-    },
-    "ext": {
-     "nom": "TBD",
-     "surnom": "TBD",
-     "abr": "TBD",
-     "logo": "",
-     "rang": null,
-     "bilan": "",
-     "score": null
-    }
-   },
-   {
-    "id": "401874432",
-    "date": "2027-01-02T17:00Z",
-    "chaine": "ABC",
-    "etat": "pre",
-    "detail": "1/2 - 12:00 PM EST",
-    "neutre": true,
-    "titre": "Ethos Citrus Bowl",
-    "dom": {
-     "nom": "Wisconsin",
-     "surnom": "Badgers",
-     "abr": "WIS",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
-     "rang": 25,
-     "bilan": "8-4",
-     "score": null
-    },
-    "ext": {
-     "nom": "Oklahoma",
-     "surnom": "Sooners",
-     "abr": "OU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
-     "rang": 14,
-     "bilan": "8-4",
-     "score": null
-    }
-   },
-   {
-    "id": "401874433",
-    "date": "2027-01-02T20:30Z",
-    "chaine": "ABC",
-    "etat": "pre",
-    "detail": "1/2 - 3:30 PM EST",
-    "neutre": true,
-    "titre": "SERVPRO First Responder Bowl",
-    "dom": {
-     "nom": "Louisiana Tech",
-     "surnom": "Bulldogs",
-     "abr": "LT",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
-     "rang": null,
-     "bilan": "9-4",
-     "score": null
-    },
-    "ext": {
-     "nom": "Memphis",
-     "surnom": "Tigers",
-     "abr": "MEM",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-     "rang": null,
-     "bilan": "8-4",
-     "score": null
-    }
-   },
-   {
-    "id": "401874395",
-    "date": "2027-01-03T00:30Z",
-    "chaine": "ABC",
-    "etat": "pre",
-    "detail": "1/2 - 7:30 PM EST",
-    "neutre": true,
-    "titre": "AutoZone Liberty Bowl",
-    "dom": {
-     "nom": "LSU",
-     "surnom": "Tigers",
-     "abr": "LSU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    },
-    "ext": {
-     "nom": "Iowa State",
-     "surnom": "Cyclones",
-     "abr": "ISU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    }
-   },
-   {
-    "id": "401874301",
-    "date": "2027-01-16T00:30Z",
-    "chaine": "ABC",
-    "etat": "pre",
-    "detail": "1/15 - 7:30 PM EST",
-    "neutre": true,
-    "titre": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
-    "dom": {
-     "nom": "TBD",
-     "surnom": "TBD",
-     "abr": "TBD",
-     "logo": "",
-     "rang": null,
-     "bilan": "",
-     "score": null
-    },
-    "ext": {
-     "nom": "TBD",
-     "surnom": "TBD",
-     "abr": "TBD",
-     "logo": "",
-     "rang": null,
-     "bilan": "",
-     "score": null
-    }
-   },
-   {
-    "id": "401874322",
-    "date": "2027-01-26T00:30Z",
-    "chaine": "ABC",
-    "etat": "pre",
-    "detail": "1/25 - 7:30 PM EST",
-    "neutre": true,
-    "titre": "College Football Playoff National Championship Presented by AT&T",
-    "dom": {
-     "nom": "TBD",
-     "surnom": "TBD",
-     "abr": "TBD",
-     "logo": "",
-     "rang": null,
-     "bilan": "",
-     "score": null
-    },
-    "ext": {
-     "nom": "TBD",
-     "surnom": "TBD",
-     "abr": "TBD",
-     "logo": "",
-     "rang": null,
-     "bilan": "",
      "score": null
     }
    }
