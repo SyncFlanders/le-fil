@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-16T23:27+00:00",
+ "genere_le": "2026-12-17T11:44+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -505,20 +505,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "prochains": [
     {
-     "date": "2026-12-17T00:00Z",
-     "competition": "Regular Season",
-     "adversaire": "Cleveland Cavaliers",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-     "domicile": true,
-     "lieu": "Kia Center",
-     "tv": [
-      "DAZN CLE"
-     ],
-     "termine": false,
-     "id": "401910121",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-19T00:30Z",
      "competition": "Regular Season",
      "adversaire": "Brooklyn Nets",
@@ -543,44 +529,56 @@
      "termine": false,
      "id": "401910146",
      "ligue": ""
+    },
+    {
+     "date": "2026-12-22T00:00Z",
+     "competition": "Regular Season",
+     "adversaire": "Sacramento Kings",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+     "domicile": true,
+     "lieu": "Kia Center",
+     "tv": [],
+     "termine": false,
+     "id": "401910161",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-12-15T00:00Z",
+    "date": "2026-12-17T00:00Z",
     "competition": "Regular Season",
-    "adversaire": "Philadelphia 76ers",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "adversaire": "Cleveland Cavaliers",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
     "domicile": true,
     "lieu": "Kia Center",
     "tv": [
-     "NBCSN"
+     "DAZN CLE"
     ],
     "termine": true,
-    "id": "401910106",
+    "id": "401910121",
     "ligue": "",
-    "score": "133-101",
-    "resultat": "V",
+    "score": "112-130",
+    "resultat": "D",
     "tops": [
      {
-      "nom": "Jalen Suggs",
+      "nom": "Desmond Bane",
       "poste": "Points",
-      "numero": "4",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
-      "valeur": "26"
-     },
-     {
-      "nom": "Anthony Black",
-      "poste": "Passes déc.",
-      "numero": "0",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4712849.png",
-      "valeur": "8"
+      "numero": "3",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
+      "valeur": "22"
      },
      {
       "nom": "Jalen Suggs",
-      "poste": "Rebonds",
+      "poste": "Passes déc.",
       "numero": "4",
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
-      "valeur": "10"
+      "valeur": "7"
+     },
+     {
+      "nom": "Goga Bitadze",
+      "poste": "Rebonds",
+      "numero": "35",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png",
+      "valeur": "9"
      }
     ]
    },
@@ -588,10 +586,10 @@
     "type": "liste",
     "titre": "Cinq de départ du dernier match",
     "match": {
-     "adversaire": "Philadelphia 76ers",
-     "date": "2026-12-15T00:00Z",
-     "score": "133-101",
-     "resultat": "V",
+     "adversaire": "Cleveland Cavaliers",
+     "date": "2026-12-17T00:00Z",
+     "score": "112-130",
+     "resultat": "D",
      "domicile": true
     },
     "joueurs": [
@@ -2528,7 +2526,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-16T23:27+00:00",
+  "genere_le": "2026-12-17T11:44+00:00",
   "matchs": [
    {
     "id": "401874405",
