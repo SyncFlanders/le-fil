@@ -1,0 +1,819 @@
+{
+ "date": "2026-12-18",
+ "note": "Collecte impossible ce matin (réseau bloqué) : l'édition repose sur les dépêches de la veille (23 h 39 UTC). Cours de marché également de la veille.",
+ "a_la_une": [
+  {
+   "sujet": "anthropic",
+   "titre": "Anthropic lance un catalogue de conjectures en biologie",
+   "texte": "Claude a produit des centaines d'hypothèses biologiques non testées, et Anthropic offre jusqu'à 100 millions de dollars de subventions pour les vérifier."
+  },
+  {
+   "sujet": "bourse",
+   "titre": "Wall Street s'envole portée par les puces",
+   "texte": "Le S&P 500 gagne 3,19 % et le Nasdaq 4,14 %, Nvidia bondissant de près de 12 %. Le CAC 40 recule de 0,61 %."
+  },
+  {
+   "sujet": "real-madrid",
+   "titre": "Endrick veut quitter le Real Madrid",
+   "texte": "L'attaquant brésilien, peu utilisé, a déclaré publiquement vouloir partir dès cet hiver, le soir d'une qualification en Coupe du Roi (3-1 à Ávila)."
+  }
+ ],
+ "themes": [
+  {
+   "id": "sport",
+   "titre": "Sport",
+   "sujets": [
+    {
+     "id": "real-madrid",
+     "titre": "Real Madrid",
+     "resume": "Le Real s'est qualifié pour les huitièmes de la Coupe du Roi en battant Real Ávila 3-1, avec une équipe remaniée et sans Mbappé. Mais la soirée a été éclipsée par Endrick, qui a affirmé vouloir quitter le club, lassé de son faible temps de jeu ; Milan et Arsenal sont cités. De son côté, Raúl Asencio rechute et a été opéré d'un tibia.",
+     "points": [
+      "Buteurs à Ávila : Denzel Dumfries (son premier but pour le Real), Carlos Espí et Vinícius Júnior.",
+      "Endrick, titulaire à Ávila, réclame son départ dès cet hiver.",
+      "Raúl Asencio, de nouveau blessé, a été opéré d'un tibia."
+     ],
+     "articles": [
+      {
+       "titre": "Endrick défie publiquement Mourinho : « Je veux quitter le Real Madrid »",
+       "source": "Yahoo Actualités",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObXpycDU0RmlBQ01jNFpabGlJRjhTTWcyWlNJSmZPcWJsU3d5dHZvemx4eEItSVdYZUFPekpaRlFwWHdrb081cG0zdXRrTmlWcmsyNmVYeWJpU19ZY0phQ2Z3OXJmY1U4SjYwbUVTYUxSU2FzWjhvWjFiV29FUDdxTzVvd1JhQTl0dXZweXg1UVB0NVBtemtv?oc=5",
+       "date": "2026-12-17T23:18+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "« Je veux quitter le Real Madrid » : Endrick lâche une bombe sur son avenir",
+       "source": "Foot Mercato",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM3R6b204cU1RTEFGdGhDMEgzck80Sk1EQjZmVVN1NjE4QWcwVXpxLUdDVkROcFFPMGE3LUxuYTYwRWZYOGN3RkpIeGl3VHFrNjFqRWFYdDNCQnB2ektIdmNrMFNsSjIzOEhmM2ktcTNWRDVXRGQ1WEpibEVVa1l0TmI4V0tnZy1HWjJzVmVtRzZ4R1VieW10Z1l0c3c4Y0VWUGkwR3ZuU0J0bVMyQkZ6cjBWV3RXUnlj?oc=5",
+       "date": "2026-12-17T22:30+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "Un Real Madrid remanié assure pour son entrée en lice en Coupe du Roi sur la pelouse d'Avila",
+       "source": "L'Équipe",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNl9uMmEzckg3NVlhUXBuV1JMV1dudklZOHhqbUMwbGZTSFVocllnODlFSC1VRzRXS0l3ZERnRW1jbDFpaHpGMlpOMEVQeXhKZG5URDVnVGRfelhnVzdWV2c2R29oYkZhM0gtRFVnZkpQS21hVE0yN19Ta2hOMGExbThEZXc1bnBJZHpJSGYtaGtYYjZHMnRxLTktU254azdFVEhjb1ZBcXlUNXczUzVyQlFaTWpnSk5DSnh3bU1BU0RNZjNCYUFUQVQxTTA1REpRdlJrdV9fV2RkMXc?oc=5",
+       "date": "2026-12-17T21:58+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "Denzel Dumfries marque son premier but pour le Real Madrid, vainqueur 3-1 du Real Avila en Coupe du Roi grâce à Carlos Espi et Vinicius Jr",
+       "source": "Yahoo Actualités",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVFFZG5ZWmg1VEN5STllZmhNVTBRc1Rvb0RhYi1CWE9ZMTEwY0NEQlJnZmdpeU9MQzhjdTRMTThCbjJNYmQweGFld3ZhWllCMXVWV3UyYUxZYnpFbmtSVDN2ZWlrQ1ZLaDlNMldvS1kwb1RyX3hpUTNnZk92NGV5VGJSRGl0Nzdm?oc=5",
+       "date": "2026-12-17T22:27+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Rechute pour le défenseur du Real Madrid Raul Asencio, opéré d'un tibia",
+       "source": "L'Équipe",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYXB3XzdHSGdCWDlrdllRSGt5VGhYZDJhYmpJZmdwU3lPSWpTcm1nRXp5YXppRUh2ZlNDOWpocHo5elZjMUhBTUZ4eDlmQXJEMW1NV1lqM1VsdWFvSi1jRVl3Q0tWMjZrS3gyNHFEZUE2bmxBVDVlMWVaZEFSX0JTRmtHN2hRQlB2THVidjdaeXVqZWw2enFuenljOWpVWDRzbW03VVJMNmltRGdyYW55Sk5IN19uUFltWFltZ1JR?oc=5",
+       "date": "2026-12-17T15:30+00:00",
+       "origine": "passionnes"
+      }
+     ],
+     "joueurs": [
+      {
+       "nom": "Endrick",
+       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_%28Endrick%29.jpg/330px-Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_%28Endrick%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+       "poste": "Attaquant",
+       "numero": "9",
+       "credit": "Wikimedia Commons"
+      },
+      {
+       "nom": "Vinícius Júnior",
+       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg/330px-Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+       "poste": "Attaquant",
+       "numero": "7",
+       "credit": "Wikimedia Commons"
+      },
+      {
+       "nom": "Denzel Dumfries",
+       "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/213248.png",
+       "poste": "Défenseur",
+       "numero": "24",
+       "credit": "ESPN"
+      },
+      {
+       "nom": "Carlos Espí",
+       "poste": "Attaquant",
+       "numero": "19"
+      }
+     ],
+     "compte_rendu": {
+      "titre": "Ávila n'a pas fait de miracle",
+      "texte": "Pas de conte de fées pour Real Ávila : le Real Madrid, remanié et privé de Mbappé, a fait le job en Coupe du Roi (1-3). Denzel Dumfries a ouvert le score dès la 5e minute pour son premier but madrilène, Carlos Espí a doublé la mise à la 63e, puis Vinícius Júnior a scellé l'affaire à la 74e. Endrick et Thiago Pitarch étaient titulaires, mais c'est le Brésilien qui a volé la vedette après la rencontre, en lâchant qu'il voulait partir.",
+      "sources": [
+       {
+        "titre": "Coupe du Roi : sans Mbappé, le Real Madrid fait le job face à Avila",
+        "source": "Foot Mercato",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHlBeWxETnBvWmh2LVVnbFJSeXZFQkVmTWRZMU0yQ0x1UnNtS1lyZ0VtcVA5emdaOHlxVjRvbHVjXzhTX2g3WmZjX0VZRmNDUHNRcm9KV05pbmt4dVlHVTZCekRDejQyMEp2amFVSmg3SDUyNURqajdEOUhLMG9xNjF5VEhNS2NOWUpiem9hdnNwZWpDcHc4blBWc0ZKb0JEZFM2UkM0TG1PWXRCbWZCcEhpOA?oc=5",
+        "date": "2026-12-17T21:51+00:00",
+        "origine": "passionnes"
+       },
+       {
+        "titre": "Denzel Dumfries nets first Real Madrid goal as Carlos Espi and Vinicius Jr seal 3-1 Copa del Rey win at Real Avila",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXdnVkRyaGtZSlVJbHRuUkZnWE12azhKRVFPazJZd3gwYUg0ci11TDBVZ0Y2d3V5X3h0M0gzSkhJTmJXUHozYkRDTlVsQzA0ck5DV1E1TWtnV2hkSjhGd2JidzV2MFdsd3I4VzJUSzFXdEF1c1djczFqQ1NfZXVuYXM5eURqUQ?oc=5",
+        "date": "2026-12-17T22:20+00:00",
+        "origine": "presse"
+       }
+      ]
+     }
+    },
+    {
+     "id": "florida-gators",
+     "titre": "Florida Gators",
+     "resume": "L'intersaison s'organise autour de la continuité : plusieurs joueurs de défense, dont le tackle Brendan Bett et le linebacker Aaron Chiles Jr., ont annoncé leur retour pour 2027, et Florida a déjà re-signé 13 joueurs selon On3. Jon Sumrall est finaliste du prix du meilleur entraîneur de première année (Steve Spurrier Award), et le running back Jadan Baugh est dans la deuxième équipe All-American de l'AFCA. Le calendrier 2027 est publié, avec LSU et Tennessee deux semaines de suite.",
+     "points": [
+      "Brendan Bett et Aaron Chiles Jr. restent à Florida pour 2027.",
+      "Jon Sumrall finaliste du Steve Spurrier First-Year Coach of the Year.",
+      "Calendrier 2027 : LSU puis Tennessee en semaines consécutives."
+     ],
+     "articles": [
+      {
+       "titre": "Jon Sumrall Named FWAA Steve Spurrier First-Year Coach of the Year Award Finalist",
+       "source": "Florida Gators",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTRtUk40aHFnVWFfRkgxT3I0aW9HOHgwSXVIMlBjZ2ROOG5QUFRHTU5VX21kYUMzd0kxYzN3cHRLZjRqYURpNVdWUy1zRzV4SXZweWtpM2JONjZ2UktzaE1adUs5NWo0bUhSZk9QWEdDSUhlU2wwVHlKaHBmR0oxMkFLdDVBTl9hcHNiNWdQbXRrOE5oY05qREZzZl9UclRpM1RJZjJiS3hoT3hoSGFPMmI5QWozakEzYXYwN3Y3V0c?oc=5",
+       "date": "2026-12-17T19:24+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "DL Brendan Bett re-signs with Florida Gators for 2027 season",
+       "source": "On3",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVE2YnZlekdQdHR0ejBvWDM3X28yY3BBQlY2THU5Y3dPYkF5bEIteU40dmx3OFl5X1FTbUZ1UlN1MFNJLWtHQm9SZkZpMGdzYUF2VDQteHhlMTJTdzRudGlZYnJCdFg5OTg1ZnRyczJjdHZoaVdBaXFkd1ptVGRLeDVaTTlValZfczJpNWNzWnRjM2RUTElhN1FoSVpORjRGNXNDUUFQejVsdG8?oc=5",
+       "date": "2026-12-17T19:25+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Florida has re-signed 13 players in addition to FV announcements",
+       "source": "On3",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjZUYlRqbVpycURzWGRQenZON2tXZmdRMkVzaEx1d3g5eWFkRXg0cmNLeXRaTTlFdTZxejU0Y2REVEFEQ3VHdGNFMmtMTWlWUXQtMHNJd0ozR0pJSWVsd2hxQkNBYkNQTmhVSGk5YmRQMHNKdFJFR3BfMWxQcWlQU3lkY2hYR0FBRmNSRVlFWHRuTFFjSHdWRFNJSi1YdHBhZWFzcjFqWDJNbWVrZGExTUt3?oc=5",
+       "date": "2026-12-17T20:21+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Baugh Named AFCA FBS Coaches Second Team All-American",
+       "source": "Florida Gators",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMThDU082bjNSdmVNSFRTZUhCeXBkYnppTlc3ajFHbFVJSFkwUDBRTTF5VHVWYXdKV2N5LWtkY2haZElyX0hQS3pMNjhVMk5DTXdiSzUxMGsyM0xHMGl3bGtlaFBoYU9ZT0xmRU90NGRpUjUzWl8zZXlVdmVlLV8ta3hMcGg1UGtMcmZ0X2RCTnQ2YmN5ZmV2a19HLWxmc2wtMkVvYmRGNA?oc=5",
+       "date": "2026-12-17T16:15+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Florida announces 2027 football schedule",
+       "source": "GatorCountry.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0JzV0ZsOURUSGV3UEloMGVpY0VreG9mal9OWnFhenc4T1YzOFFWcjExU1AzWkxNUVVObHJrZzRnd2M2bHNXRk1VTWd3S1lRaEtjS012UHBad29aQ0pYOVQ5aHI5eHN5V2ZiRkU2am9mbk1TOHNFYVdLZUdBVG9jUGVvRQ?oc=5",
+       "date": "2026-12-16T20:49+00:00",
+       "origine": "passionnes"
+      }
+     ],
+     "joueurs": [
+      {
+       "nom": "Jadan Baugh",
+       "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5079322.png",
+       "poste": "Running back",
+       "numero": "13",
+       "credit": "ESPN"
+      },
+      {
+       "nom": "Aaron Chiles Jr."
+      },
+      {
+       "nom": "Brendan Bett",
+       "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5086808.png",
+       "poste": "Ligne défensive",
+       "numero": "90",
+       "credit": "ESPN"
+      },
+      {
+       "nom": "Aaron Philo",
+       "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5132812.png",
+       "poste": "Quarterback",
+       "numero": "12",
+       "credit": "ESPN"
+      }
+     ]
+    },
+    {
+     "id": "jaguars",
+     "titre": "Jacksonville Jaguars",
+     "resume": "Trevor Lawrence, en protocole commotion, a manqué un deuxième jour d'entraînement consécutif avant le match de la semaine 15 contre les Texans, et Black and Teal le voit « plutôt absent ». Une victoire donnerait aux Jaguars le titre de l'AFC Sud. Quinn Ewers se prépare donc à un possible départ comme titulaire, selon Jaguars.com.",
+     "points": [
+      "Lawrence : deuxième séance manquée, commotion cérébrale.",
+      "Victoire contre Houston = titre de division AFC Sud.",
+      "Liam Coen risquerait de perdre deux adjoints clés après 2026 (Yahoo Sports)."
+     ],
+     "articles": [
+      {
+       "titre": "Trevor Lawrence remains out of Jaguars practice on Thursday",
+       "source": "NBC Sports",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDEwNXZEeThVRUt0V0NBVVRBQjRWallFOWdIYzBOR2YyeW5hZ09tVXJSTDhZcFBYdFUyX19KZU9kVjZadkhXYV9rM0g4RjdnTkVELWZuRkhSWmotaGRrRTNqSXRMakRtMHNuNkt0S1Q2YXRHZzFPOTV5OVlLS3pLYklsMjFUcGlWejhiVFE1Ym1ndHBLNFpQbm5scVUzT2VDNTJtNWZEUFNRYllTRmFrWHpkVzlYaEpWbVZnRmpB?oc=5",
+       "date": "2026-12-17T18:17+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Jaguars' 2nd injury report: Trevor Lawrence trending toward not playing vs. Texans",
+       "source": "Black and Teal",
+       "url": "https://blackandteal.com/jaguars-2nd-injury-report-trevor-lawrence-trending-toward-not-playing-vs-texans-quinn-ewers?utm_source=RSS",
+       "date": "2026-12-17T22:08+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "Trevor Lawrence and the Jaguars can clinch the AFC South title with a win over division-rival Texans",
+       "source": "Daily Jefferson County Union",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSnhrTHAtZzBLVmFSUDlkVGxmM0JERDdZa3dCUW1PSjZjZGFfZThZZERCMURmSmNfWUhXUXFOVjliS1FhekVTcmhQSTJiY2t5cVgyUzVtdXZpa0loR1d0TWhKUVVlVWFwOW00TlNhX0h2LWpnUzNUcGhIR3JKcUVwcGZRM3V1TF9HRFpoT0RMeTlfVjBYeGVmMVItbV9aUU1wV2NzTnNwd0dWckpBWUI5NXpEOU1Ydk9VWldoLXU0SDlKbVVGSGJIZjZWTWlSWU9UQ1V5Qk56cDNJN1U4TmNfcDZYblZmTDBDM3IwY0NwdFR5Zy16WGhfekN2MkhSY1Fv?oc=5",
+       "date": "2026-12-17T21:55+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "\"The First Thing Is Accuracy …\": Grant Udinski on Quinn Ewers, Prep for Week 15 vs. Texans",
+       "source": "Jaguars.com (officiel)",
+       "url": "https://www.jaguars.com/news/the-first-thing-is-accuracy-grant-udinski-on-quinn-ewers-prep-for-week-15-vs-texans",
+       "date": "2026-12-17T22:49+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "Jaguars HC Liam Coen Faces Threat of Losing Two Key Assistants After 2026",
+       "source": "Yahoo Sports",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDY3Mk03dzkxc2VJWndXZjNQenN3RGw0WXBxXzNEREFoZFJLLWdYUS14X2E3SlkyMDFwcHVPUFQwbFBaWjZuVDFQd1AwNkxhaXNnQm9BbHhDRXdOZnpQRWExVVBuaFFvaGZNZnVQRkNIOGZFdDZIemphSzY0RVVuVmVPN0Z1Zw?oc=5",
+       "date": "2026-12-17T23:00+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": [
+      {
+       "nom": "Trevor Lawrence",
+       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
+       "poste": "Quarterback",
+       "numero": "16",
+       "credit": "ESPN"
+      },
+      {
+       "nom": "Quinn Ewers",
+       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4889929.png",
+       "poste": "Quarterback",
+       "numero": "10",
+       "credit": "ESPN"
+      },
+      {
+       "nom": "Liam Coen"
+      }
+     ],
+     "compte_rendu": {
+      "titre": "Les Jaguars ont mis les Steelers au pas",
+      "texte": "Lundi soir à l'EverBank Stadium, Jacksonville a corrigé Pittsburgh 27-9. Trevor Lawrence a tenu la baraque avec 17 passes réussies sur 28 pour 175 yards et un touchdown (une interception au passage). Bhayshul Tuten a fait le sale boulot au sol, 20 courses pour 79 yards et un touchdown, Jakobi Meyers a attrapé 9 ballons pour 88 yards et un touchdown, et Travon Walker a signé 2 sacks. Le genre de victoire qui met le titre de division à portée de main.",
+      "sources": [
+       {
+        "titre": "Trevor Lawrence and the Jaguars can clinch the AFC South title with a win over division-rival Texans",
+        "source": "Daily Jefferson County Union",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSnhrTHAtZzBLVmFSUDlkVGxmM0JERDdZa3dCUW1PSjZjZGFfZThZZERCMURmSmNfWUhXUXFOVjliS1FhekVTcmhQSTJiY2t5cVgyUzVtdXZpa0loR1d0TWhKUVVlVWFwOW00TlNhX0h2LWpnUzNUcGhIR3JKcUVwcGZRM3V1TF9HRFpoT0RMeTlfVjBYeGVmMVItbV9aUU1wV2NzTnNwd0dWckpBWUI5NXpEOU1Ydk9VWldoLXU0SDlKbVVGSGJIZjZWTWlSWU9UQ1V5Qk56cDNJN1U4TmNfcDZYblZmTDBDM3IwY0NwdFR5Zy16WGhfekN2MkhSY1Fv?oc=5",
+        "date": "2026-12-17T21:55+00:00",
+        "origine": "presse"
+       }
+      ]
+     }
+    },
+    {
+     "id": "orlando-magic",
+     "titre": "Orlando Magic",
+     "resume": "Orlando a lourdement chuté à domicile contre Cleveland (112-130), James Harden signant 26 points pour les Cavaliers. Le Magic se déplace à Brooklyn sans Franz Wagner, blessé, avec l'objectif de se reprendre. Moritz Wagner est annoncé probable.",
+     "points": [
+      "Défaite 112-130 face aux Cavaliers.",
+      "Franz Wagner absent à Brooklyn.",
+      "Desmond Bane a mis 22 points contre Cleveland."
+     ],
+     "articles": [
+      {
+       "titre": "Cavaliers Beat Magic As James Harden Scores 26 Points",
+       "source": "Yardbarker",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2VUUnFScV9EZS1oRndWcUFRRDQwLVFqU2Q3bjNuUHhMaTVsbHFVdU5vc0xIc0NNVkpmdE5RNHVyTlZBeW5PTlh1OGU2dHV0UFh6R3RjZjBjeTJoejBYd3k1cWZ5QVZqZHU4SkNOSEtRNG5BODRYVHU2cHNtbi1iQy1pMldRdFItR2RSRjZ6S2hpbHNweEU5UkM2UFZWTk44RXZPV0l4TjNUNF9NdjROUQ?oc=5",
+       "date": "2026-12-17T17:56+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Magic Announce Franz Wagner Injury Update Before Nets Game",
+       "source": "Athlon Sports",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFh3a1g3OFhTUTIwY3RWV3g2UHV1cDdIRURYbnJMUDRJRlNsUkhfXzRjcHNMcnZ0QTVwaG45MjBYRTFfSlQ4YzNvQkVWdGNKVGNKTGwwcnlLdVBQQmRockNvTi1lQ0NhVVdzSzlyY2RpSmVld3V6VzdIb2xtbGVfajBxWEFRLU1EdEx4Yno1dU9sbzJURTJJM0hNOUwxZw?oc=5",
+       "date": "2026-12-17T21:09+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Magic visit Nets, try to shake off lackluster loss to Cavs: ‘We’ve got to be consistent’",
+       "source": "Orlando Sentinel",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMVo3eUVXN0tZWXh4dEtZbl9STzBUY3o4dVo1MGxZek1DdkpHUC1maVFKZ2tCSkhVX3VOMk1RcEQwLWEzSEFXQnJXMXNwTHNHQlY0c0tUazUtLUNJWEdWeWVJSk9xRlRDWnhmNmo3bWNkdE5HbEw3bUx0d1pOWGR5N3ZuUDV0QUNLYy1zT0R5Z0ZJeVhwOU5IM01DektqdW12MmJyT0pqTFdiWlppcXFGb3dXOXR4c1dwcTVaTmtJM01nbWo2V2pKeVpNWWE2RGxwTUhoVExKZ2JMaVU4TVRQVllwbmpfdjdTVmZTamRPQ0U1dFBnQ0E?oc=5",
+       "date": "2026-12-17T21:39+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Moritz Wagner (knee) probable vs. Orlando",
+       "source": "NBC Sports",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbDhVRzQyR2hXS2JFUXNNOGtEYlc3SHhfdUd1X2I2YzRsMWpuMnF1dTAxanZfYjgzQ3gteWxTay1UVE55YWNzRjZwNlhyMXFPUjlvZzBSMmNWenM2ejl2bDNqZnJHNm13ZkFlaW0zQ3ZKTkNGUnBZclVfSUNKekZCNGVwV2J3aFZwajc3a0UtQkVjUTNITDc3S3hLcW9zTE5HZmtlY0x0OHpGQQ?oc=5",
+       "date": "2026-12-17T22:00+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": [
+      {
+       "nom": "Desmond Bane",
+       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
+       "poste": "Arrière",
+       "numero": "3",
+       "credit": "ESPN"
+      },
+      {
+       "nom": "Franz Wagner",
+       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4566434.png",
+       "poste": "Ailier",
+       "numero": "22",
+       "credit": "ESPN"
+      },
+      {
+       "nom": "Jalen Suggs",
+       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
+       "poste": "Arrière",
+       "numero": "4",
+       "credit": "ESPN"
+      },
+      {
+       "nom": "Goga Bitadze",
+       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png",
+       "poste": "Pivot",
+       "numero": "35",
+       "credit": "ESPN"
+      }
+     ],
+     "compte_rendu": {
+      "titre": "Le Magic prend l'eau face aux Cavs",
+      "texte": "Soirée à oublier au Kia Center : Cleveland a roulé sur Orlando 130-112. James Harden a mené la danse avec 26 points chez les Cavaliers. Côté Magic, Desmond Bane a sauvé l'honneur avec 22 points, Jalen Suggs a distribué 7 passes décisives et Goga Bitadze a pris 9 rebonds. Orlando Magic Daily parle d'une leçon de préparation et de détails : le Magic a désormais une raison de se rattraper à Brooklyn.",
+      "sources": [
+       {
+        "titre": "Cavaliers Beat Magic As James Harden Scores 26 Points",
+        "source": "Yardbarker",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2VUUnFScV9EZS1oRndWcUFRRDQwLVFqU2Q3bjNuUHhMaTVsbHFVdU5vc0xIc0NNVkpmdE5RNHVyTlZBeW5PTlh1OGU2dHV0UFh6R3RjZjBjeTJoejBYd3k1cWZ5QVZqZHU4SkNOSEtRNG5BODRYVHU2cHNtbi1iQy1pMldRdFItR2RSRjZ6S2hpbHNweEU5UkM2UFZWTk44RXZPV0l4TjNUNF9NdjROUQ?oc=5",
+        "date": "2026-12-17T17:56+00:00",
+        "origine": "presse"
+       },
+       {
+        "titre": "Match du 16 décembre 2026 : Orlando Magic vs Cleveland Cavaliers",
+        "source": "TrashTalk",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KcVhNMDBrRnE2QUpXNTlOWU5RWmZXRlhYN3dDYUYyNVVfSUVZT0ZIdFYyZks4T1dXWTBvQWlNdlFCdHZ2c3lqUFc0djRVRm5OQk1Bb1ZuNHpSa2pUYTFYVEZqMDFmQ3Z6bkE?oc=5",
+        "date": "2026-12-16T18:56+00:00",
+        "origine": "passionnes"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "titre": "IA & tech",
+   "sujets": [
+    {
+     "id": "anthropic",
+     "titre": "Anthropic",
+     "resume": "Anthropic lance « Claude Conjectures », un catalogue de centaines d'hypothèses de biologie générées par Claude, assorti de jusqu'à 100 millions de dollars de subventions pour les tester. L'entreprise étend aussi le mode vocal de Claude à 50 langues. Côté finances, Barron's et TIKR évoquent une recherche de 17 milliards de dollars pour financer des puces Nvidia.",
+     "points": [
+      "Claude Conjectures : jusqu'à 100 M$ pour tester les hypothèses.",
+      "Mode vocal de Claude étendu à 50 langues.",
+      "Mercor confirme une deuxième cyberattaque, après la suspension de sa collaboration par Anthropic (Reuters).",
+      "Anthropic souhaiterait en 2027 des lois prévoyant des inspecteurs extérieurs dans les labos d'IA (PPC Land)."
+     ],
+     "articles": [
+      {
+       "titre": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+       "source": "SiliconANGLE",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
+       "date": "2026-12-17T22:29+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Anthropic offers up to $100M to test Claude's biology ideas",
+       "source": "Mashable",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHQ3d0VEM1ViUkoxWkJiYUtpRXkzRFZXaEhRbkVRemhxbGVQZXQxMnhyczU2ZVE3ZHpObGxSRGdsOFhWZG1JZ1VITEJSaWxfVVc4Y1RPOXZZY1dOTUZrZ190N1VhRVRGaVZHeV9ENDg1RTlJMzMwbg?oc=5",
+       "date": "2026-12-17T21:39+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Anthropic étend le mode vocal de Claude à 50 langues",
+       "source": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMGNPY1lMWGpXOHJWUksxaDFrNHhRR3VuaW9EVUZLNHVVQzRrb3NicFhUeTgxRGhoaXVjUFlhOHE2RGZMMW1nbUVxZVJKZHBPRHBNMm8ySnF4Q29aY003RnZ3OVdqSDVVb0o4OVdFbzhnOThXTm9ob3ZoWVFLLTRveTNXbzQzaGNMbS1j?oc=5",
+       "date": "2026-12-17T22:14+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
+       "source": "Barron's",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU09MWFNQZXRjY0RxVTFOakZ0N2dRVEJqeWlLNk55VHoyNXRHd1I1OVhIQjYtMWJ4TGtURkFkYXdfUFoyOEdMMzhkZkllZDBqUnNQNnFtZmlpVzNUdjZMSXhOT2gwdFlyaFBXMkJpNXFjNGxDUUE?oc=5",
+       "date": "2026-12-17T21:23+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
+       "date": "2026-12-17T22:05+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "big-tech",
+     "titre": "Grands groupes tech",
+     "resume": "Le secrétaire au Commerce Howard Lutnick a été interrogé par le Sénat américain sur le scandale Nvidia lié aux puces vers la Chine ; il a renvoyé les responsabilités vers d'autres, au grand dam des sénateurs. À New York, le conseil municipal a adopté une loi qui change les règles de livraison d'Amazon. Block accepte de payer 964 millions de dollars pour clore une enquête du ministère de la Justice sur le blanchiment, et Newsweek attaque OpenAI en action collective.",
+     "points": [
+      "Nvidia : Lutnick sur le grill au Sénat.",
+      "Amazon : nouvelles contraintes de livraison à New York.",
+      "Block : 964 M$ de règlement avec la justice américaine.",
+      "Netflix diffusera la Coupe du monde 2030 et 2034 (The Verge)."
+     ],
+     "articles": [
+      {
+       "titre": "Business - Lutnick grilled in US Senate over Nvidia scandal",
+       "source": "France 24",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeEVXRlgxeER5akU0MjYtcWtxNmlrYlI3ai16X3MwQ2FHRE84QjM3VFIyd2FCS21QZFdvQ1VZN2RwMy1nT1NwSkc5MDNFVWFCNzJ4bEI3RGZ1S0d0cWNfeUpuNk9JbldDYmx3b1BKVnIyVFpuY1Y1YmF1RnBXNURFWmVMS09yS2RKZHBfeWNrWEdJMGw2MURiSDltNzhQMW8zUDM0eEtR?oc=5",
+       "date": "2026-12-17T22:15+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "New York City Council passes Mamdani-backed bill on Amazon’s delivery practices",
+       "source": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrYUFsN0k1UjNsQmlVQ1dLbDZ4ckFmOTNsS3RYZUJ0WHptMDBRYWJQeXZqSHlOQ3ljQ19iTTM4OXBqWThSRnN6OFJKeGtqUFZ4REdpWExUdEFSMUlfNVB3X0ZYWXFrcF82LVdDbzdPdEo?oc=5",
+       "date": "2026-12-17T22:59+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App (Reuters)",
+       "source": "Techmeme",
+       "url": "https://www.techmeme.com/261217/p62#a261217p62",
+       "date": "2026-12-17T22:30+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "Newsweek files class-action suit against OpenAI over scraping of its journalism",
+       "source": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU09PYnBneHhZOXJBUFlqTGFFeWtCYVVjcXMzbTVlWDZWZkpsUkhqdGt6QldlU1Q4Z25VZUpZMHhkdUZlTnFjck1zdmgzMFNybGs4ZTVLSHNhNm1YTkQ3M2R2NWNBVHVhWnBlSjByd01XOFNUb0t2UDlUQUV0TzQ1TWRqTmRQQkJtUEpkM1JLdEkzS2c4bG9LenRmcmE1WnJ5RTVKWkVNSlljamc4bExSODZxVmVOaXNVTERpSUdR?oc=5",
+       "date": "2026-12-17T22:42+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Netflix will stream the World Cup in 2030 and 2034",
+       "source": "The Verge",
+       "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+       "date": "2026-12-17T23:04+00:00",
+       "origine": "passionnes"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "ia-monde",
+     "titre": "IA dans le monde",
+     "resume": "Mistral AI dévoile Mistral 5 Nano et Mistral 5 Flash, deux modèles en poids ouverts développés avec Nvidia, dont les poids (63 Go et 258 Go) sont distribués par BitTorrent. Par ailleurs, la famille d'une victime poursuit xAI en justice pour le rôle de Grok dans des pertes liées au jeu et un suicide.",
+     "points": [
+      "Mistral 5 Nano et Flash : poids ouverts, partenariat avec Nvidia.",
+      "Poursuite contre xAI au sujet de Grok."
+     ],
+     "articles": [
+      {
+       "titre": "Mistral dévoile deux nouveaux modèles d'IA en partenariat avec Nvidia",
+       "source": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHQ0c3NnNTAwSjdBLXF6TUFYZTYzbDNKQ1BZaEpDa3Y3R1hpUEp2MGxOSWVlbXRFY3dRSnJoTGZqV21UZzI0OVp3ZTZTdEtKTlZoUE8zRVF4SVRIV3hmUlp0VzNjNnhDdC1WbW1nR0NJTWpETmZ0bjY2R1E4RkU3ZklzbXdycjJZaVZaSWJaYmdFVUZQVExZdUI1aUh5WXVFRjk2aTZFUm54R2cxQmFFQTBiX0NWdzNvV2FjWjF3?oc=5",
+       "date": "2026-12-17T19:17+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Mistral lance Mistral 5 Nano et Mistral 5 Flash",
+       "source": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkE5ZHlrYWZhUTc4dHAwcWlRLTdIenI4SHU3dGk4N1hUaGdnLXNFMjNSWTA0UEZYUndTa012T01hMnJaV21ZT2pYMzJKeS16Q1BMeV91RlRLRVZVRzFsalpWeFpKejNIcC0yUU01Z0FlcnZCNWNiS0FwOGo2QU4wQ19DNXo?oc=5",
+       "date": "2026-12-17T19:23+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Mistral diffuse par liens torrent les poids de deux nouveaux modèles d'IA, de 63 Go et 258 Go",
+       "source": "lefilia.fr",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHo1TDNrY0xYMFdPS0cta2FMdHZLZzlxZzRDd0pfczdwdHlsbDNhZXZtWXpsSFJub0o3cTl2c29vaDlUeHRpMjVYc3lqb3ZkeFlvYzN1NDl0a2F1ZmJHWHhYLWc4T3JGNmc5M2oxRUtrVF80TUZUcGprdExqTDRadkwxY2lmUFR1emZqVkFRbHVwaGpWX3N4d01lMk5PMVFJa0hMSDlOREg5d1RVZnk1OGEtcWllZVpza2Itb2ZmWVBrclRDRDg5QUNsdw?oc=5",
+       "date": "2026-12-17T17:36+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "La famille poursuit xAI en justice pour le rôle de Grok dans les pertes liées au jeu et le suicide.",
+       "source": "Quartz en Français",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6RjhEcERablExT0k5djVjZWFjbDhtYjVxcjJqY1RUZ2xjSHQzVmZ0NEx3QzZmT1lad0lVSjNfeFhMNHpIQlZ1R1lCMi1adWtRYmNndHNXZGpEZGtLVERVOFBYTkRxQ2pqVGxtRF9qQW95Qk9MRTN0RXhOeEcwdw?oc=5",
+       "date": "2026-12-17T19:11+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    }
+   ]
+  },
+  {
+   "id": "luxe",
+   "titre": "Luxe",
+   "sujets": [
+    {
+     "id": "maisons",
+     "titre": "Maisons & groupes",
+     "resume": "Bernstein dégrade LVMH, Hermès et Kering et attend une année 2027 « mouvementée » pour le luxe en Bourse, avec une baisse attendue pour Kering. Inditex dépasse LVMH en valeur de marché selon Dealbreaker.",
+     "points": [
+      "Bernstein abaisse sa note et son objectif sur Kering (155 euros).",
+      "Inditex passe devant LVMH en capitalisation."
+     ],
+     "articles": [
+      {
+       "titre": "Bernstein se montre plus prudent sur le luxe et dégrade LVMH, Hermès et Kering",
+       "source": "ABC Bourse",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWNoWk81a1JoVjJ4YUdiOXlubEExX2hMdXVCb1ItdUFfN1piMTN1QnVLWmtCQXhxN1o5UkdBUTlWeU43NnZobzF3eFg1MEN6T3NvYTJqbUQtWmExZDRUOUlqa29yOTJjY2hDQVE3LXR4ZXJZMjZYMF8xOU40NmRNSFZNUTFFRFk3ZDV6OHhiT2xIMFlSRXc4TXYzc2hlaTdEQnd0TlRvc0J5czBNaGF6RUVLbllYQ0pxR1E?oc=5",
+       "date": "2026-12-17T16:08+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Kering stock: Bernstein cuts rating and target to EUR 155",
+       "source": "AD HOC NEWS",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdW41QnVnVXJVQlkxTGZwZXlhMFIxWTRkTlZ1cHV5YTBhQUg2eHlzc3liRXpIcG9pTjVySGxMZ012V0lScjRrbVpERk1DdGhia2FEZGk0MkxzcHdYVWRiaDVOSzE0dzBoTTVoSm4wR2NIVjlzaWZOYnl5NVdjemhtRGxvb1ZvWGt4SUllWlhlMXNBbVo2c2pIVnpkaUVxdThrR1Qwei1sM25EdVVwTU01OURKdTI0UklqTko4?oc=5",
+       "date": "2026-12-17T16:25+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Inditex Overtakes LVMH in Market Value",
+       "source": "Dealbreaker",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0WmUySkRDSmNTdmgtTkdScHRlSmY1V29lMkwtVWlGQ1Y2S0llVnh1dUJjLUtURDdBTEsxeVZKRWE2M0xzVWxUZVdXTVNydTUtcXRYWUpGcTZDR192cmRGdDBPZWxKY0I3VGgya1pqazVhSkNSMnlRZk5B?oc=5",
+       "date": "2026-12-17T17:30+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "«Les limbes mais pas l'enfer»… Bernstein attend une année 2027 «mouvementée» pour le luxe en Bourse, voit Kering chuter, et doute qu'Hermès et LVMH rebondissent (les trois actions perdent plus de 44% cette année)",
+       "source": "BFM Bourse",
+       "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOVmlkN0FYSGdvUURwaVY5SlZ0NldURlhkY3JpQkJJaU82OUpCNUFaZFN3QjBLN0xsWlRRM2hMWHllRWZEeWRueGJFbzZkNEQtM001SW9kT1M5U0xRLXpXUVhya1ppcHpDNVVxakphelZLcVM2NktJTDZrSko4OHRzMFFOeEQtRS16LTJDaUdnVk56d20xTFhxb3g0TkdsZzhpR3pKNk1HTTVtWXhwVzl2TVBmZk9UUUc3MHFHR0lOaUFjcnA2SG5TaFQ4a3I0T0puM3Z0ZFVhWE1uSi1GTmQ0YzBUT3R1WmMyT3QyM2lxZXlVallyb29hX3BSNnd2Rm9ncnBZenJyMkF4bmxkWHJLcGVwWnk0QmlFRzc0WXlBX2VpWVFwTHRfbmxlVnRCSjdkODFZdk0yVDNqT0xiVy0ta1d1RFUwaGxVMTd4X2Q4akhLUjBoNlBNZ0JMaTFMMWhEVmFWLVNPUFJablo5Q3F3OWxBT2ZEem1nc0thc1BiY3ZvTEhfVWl1N3V4QQ?oc=5",
+       "date": "2026-12-17T14:07+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "parfumerie",
+     "titre": "Parfumerie",
+     "resume": "L'Oréal entre au capital d'Armani dans le cadre d'une prise de participation stratégique, rapprochant luxe et beauté. Chanel transforme le flacon du N°5 en pièce de joaillerie (4 800 heures de travail, rubis et saphirs), et Guerlain lance La Petite Robe Noire Cherry.",
+     "points": [
+      "L'Oréal prend une participation dans Armani.",
+      "Chanel : flacon N°5 en joaillerie.",
+      "Guerlain : La Petite Robe Noire Cherry."
+     ],
+     "articles": [
+      {
+       "titre": "L'Oréal continue à rapprocher luxe et beauté en entrant dans Armani",
+       "source": "FashionNetwork France",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3FFM0pKMXpacWhKY0RHMll0YklJajBrNllkQXM4NS1YeFZIbldKVkZSMFdnamZCUWd5LUxhNnA4QjZGd0pLU05PUXlMdG8xZkRZYm8xancxQURfN2RYYXI4UTZWUzBYb2Y3c1Vtc0NMUTM3dEVjNmVRVXF3UGZLSm1fMEQ4TVFOWFVxRW5EUHdTbHBobzhNWVlIUjhGaGtxUDlYTWtod2J4QW9Dd1FCejhFdkRMdw?oc=5",
+       "date": "2026-12-17T22:21+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "L’Oréal deepens luxury push and strengthens Armani ties with strategic stake",
+       "source": "Premium Beauty News",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55RTlkMWtzcXE2SEZLa3VLbkxuNjNqOFVIbmE4NFRDR3dtTDJUN1BlbVRjek55NTRtYzYxWGt6bXI0cnhVa296aGp0QUJqaU1ZRFY5SUdybFFDQ1l5YmY4S1VmM2FYWVFDLVhCYVZZcWRnR0M4NTJxNFZhZ2t2b0U?oc=5",
+       "date": "2026-12-17T18:16+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Chanel Turns Its No. 5 Perfume Bottle Into a Jewelry Masterpiece: 4,800 Hours of Work, Rubies, Sapphires and a Hidden Fragrance Compartment",
+       "source": "NEWS.am STYLE",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQclVUVmFVNEdPdGVhaV9YYlJtZzZLZEozeVoxempDWjFsTi15MXNJVDBHMmM0UHd0b1VhM2lVWU1ObXZVR0I4U0JiZGo?oc=5",
+       "date": "2026-12-17T17:18+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Guerlain La Petite Robe Noire Cherry ~ new fragrance",
+       "source": "Now Smell This",
+       "url": "https://nstperfume.com/2026/12/17/guerlain-la-petite-robe-noire-cherry-new-fragrance/",
+       "date": "2026-12-17T20:25+00:00",
+       "origine": "passionnes"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "mode",
+     "titre": "Mode",
+     "resume": "Journée calme côté mode de luxe : Madame Figaro revient sur le défilé Chanel Prêt-à-porter Pre-Fall 27-28, et L'Officiel retrace les 80 ans de Dior à travers ses couvertures d'archives. Aucune nomination de directeur artistique n'apparaît dans les dépêches du jour.",
+     "points": [
+      "Chanel : défilé Pre-Fall 27-28.",
+      "Dior : 80 ans d'histoire en couvertures d'archives."
+     ],
+     "articles": [
+      {
+       "titre": "Défilé - Chanel - Prêt à porter Pre-Fall 27-28",
+       "source": "Madame Figaro",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUkhRVGozSjdTdXpsTjRPTVNsZldrZm5WeHlscjNmYU9CZnZ1N0Q5b3JDaGZzRUM1SVIyMzJLc2ZGQktqMDJMNzVHQV9LS25VNV85T2ZNSGNJMk4xR1RGSE9COTBJVWViemFJcVI2RFloVXNUMHhHMU5MRlRZaDU4RFI3WjRmUnZxVzFrZUN1WWwtV2wxNWRzeF9Pb0pDRmE5cTE2UDNyOFFmeWx0SFdqcXAxVU9XTTQwcGhhYnZNMA?oc=5",
+       "date": "2026-12-17T16:44+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Dior 80 ans, l'histoire en couvertures d'archives de L'OFFICIEL",
+       "source": "L'Officiel FRANCE",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT201ZlgtVDZERExNZEV2ckVrVzB5cEx0Z1N4LTEyWkt1dWNPNDNxLTFZYkNwSDljR1Y2b3pLVzl1RWpaN0JPVzdlWVdKbGdoRmVhMldCMEtoa3V0TWRkWTZLem5kWGdGWVNsVldRb2VxN3JHNk5zYTlnbWFMa2xBXzRMV1d2RHZIa0F2d3piUElzZHY0enlTRWhR?oc=5",
+       "date": "2026-12-17T16:54+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "automobile",
+     "titre": "Automobile de luxe",
+     "resume": "Motor1 présente une Rolls-Royce à 30 millions de dollars comme la voiture neuve la plus chère du monde. Bentley dévoile une plateforme numérique pour la personnalisation de ses voitures, et Ferrari poursuit son programme de rachat d'actions (17 millions d'euros à Milan, plus de 7 millions de dollars à New York).",
+     "points": [
+      "Rolls-Royce : une voiture neuve à 30 M$.",
+      "Bentley : personnalisation numérique.",
+      "Ferrari : rachats d'actions."
+     ],
+     "articles": [
+      {
+       "titre": "The World's Most Expensive New Car Is This $30-Million Rolls-Royce",
+       "source": "Motor1.com",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdU1WdUE4anJqZ3ZaZlZDWm9XVFF2clJNaUFaVWcxSC11NngzVHNyWklSdG9RN3czbmNWQV8td3d4czFDamN1My0wMUNPalIwZ2ZtTzF4cTlyY3VpN21td0tjYmVQQUlVSXBrVHRQam9TYWZnbHdrSExnQ2FMNk1ubzFKSzZVM2RaeXNfMUdrYkJjb2VU?oc=5",
+       "date": "2026-12-17T22:26+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Bentley Unveils Digital Platform To Transform Luxury Car Personalisation",
+       "source": "BW Auto World",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdU0xQUdsSktpa215MTA5U29EU25ON1IwRkxSTmFQQ2hSWjQ1SXRGS1VxYVhLdU9mYVVySWtDY1JkdDdTTmxaYjRWMENhZlJqaFYzZGNzZUtpNkQ5NVBlZmstbTRfRjRNZzZaOWNVZWlGTmNOZDlwWl9XejRvb253NHl2ZjN3MGhRSXphTm80cVc4cFhoREZEN0VGcjJvQ3FlQUpHcU1JZjZRQ2ctQnRONw?oc=5",
+       "date": "2026-12-17T20:15+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Ferrari, €17m buyback in Milan and more than $7m on NYSE",
+       "source": "marketscreener.com",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZFdNb01HZFVHNk9QcUJ0V0Fkbms1aEIwZzF6S3dtRXFtWW43X001cEJMdE9tTFNHYzlhMzVKZU9QRDFBR21CMWxDLTF4UV9uQlg4RjBQQWNJSVhmMm5IQ0dzRWFwcGJkMWF3bFFMaGFjNDRFZlVlaEF4UjR6eENHVTNta1BJNDRYbHhSSlh6UmVISzcxVXNRb1IzaHFXWFotWWtTalJIQUdxMTE0aGt3?oc=5",
+       "date": "2026-12-17T19:00+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    }
+   ]
+  },
+  {
+   "id": "hotellerie",
+   "titre": "Hôtellerie",
+   "sujets": [
+    {
+     "id": "hotellerie-luxe",
+     "titre": "Hôtellerie de luxe",
+     "resume": "Rome va avoir son propre Aman, selon WWD. En Californie, une falaise s'est effondrée sous un Ritz-Carlton du comté d'Orange, provoquant des fermetures de plage. Hyatt ouvre sa première enseigne Unbound Collection au Brésil avec le Pulso Hotel Faria Lima.",
+     "points": [
+      "Un Aman à Rome.",
+      "Falaise effondrée sous le Ritz-Carlton d'Orange County."
+     ],
+     "articles": [
+      {
+       "titre": "In the Throes of a Major Tourism Boom, Rome Is Getting Its Own Aman",
+       "source": "WWD",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5weDNnOU9OX19zRUhEdDdJdU5PVGNCSlJXRjZRSkJmNDFGWlYyNTY2dTNhX1NIY0Ywakh3Yy1QcnVydExKbGs0ZlE5UmJzVFdPaEJTeHgtY3VqRlM5RV9YMUFPd1BBWXJxbHV1ZjF1RE9aeXZuYnp5U2R3TW4?oc=5",
+       "date": "2026-12-17T17:51+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Huge cliff beneath ritzy California hotel comes crashing down — weeks after ominous crack found",
+       "source": "New York Post",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjFkSU9rNHM4QTNVNWdNbWNjN0xOcTQ2M0VYc3AtLUw3c2JQWXU1clZsWUhTRU5LX3pZd0RNWXdQMzQyVUE4eWFwZ0RwU0RXMlBtSmtZZmVOVXMwZmE2NDdrZ1ZfY3VlbW5Yb1lHTm5Sc0VEeUh4b3RVYldSZjBkQlgwSFdyZ2VVZzQ4ZGVUM1htR19vOXZvRy1VeUFtVVFPTXloYm9vRQ?oc=5",
+       "date": "2026-12-17T17:39+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Brazil Set to Welcome First Hyatt Luxury Hotel with Pulso Hotel Faria Lima as Part of The Unbound Collection by Hyatt",
+       "source": "Hotel News Resource",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FM1dIV2dib1UtcTdFOFlpbFBTTUNUM2dTT3lBYTFVMDBOa0ZjY0ZFTXFDRDhxcGdHV3VLMllzb3JVUU9hOG1VaDVTWWMtRG1kYWVYbVhhYnVOU2VFeEI4SjJn?oc=5",
+       "date": "2026-12-17T16:27+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "industrie-hoteliere",
+     "titre": "Industrie hôtelière",
+     "resume": "Grand Hyatt ouvre son troisième complexe tout compris, à Los Cabos, sa première en tout-inclus pour la marque. Newbond devient le premier propriétaire d'hôtels de San Francisco avec un achat de 235 millions de dollars dans le quartier SoMa. IHG signe un Hotel Indigo à Lisbonne.",
+     "points": [
+      "Grand Hyatt Los Cabos : ouverture.",
+      "Newbond : 235 M$ à San Francisco.",
+      "IHG : Hotel Indigo à Lisbonne."
+     ],
+     "articles": [
+      {
+       "titre": "Grand Hyatt Opens Its First All-Inclusive in Los Cabos",
+       "source": "Luxury Travel Advisor",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFYwVFAxTjVkeXdIUngzMFlGQjRjRmlNa0lTNWJvYUZkaHh0azdTcm1sam9XVndrV2QzOUZoTkxsaVQtMzZMUmVld3R2cXVqbDJRNkFyeVMtbUl5LTZHNFZCc0NaZldzX1Q4TW1tVEVqT3VkMWZvUms1bVhPMmdXaVlvX3M1SHp2S2pDX1JYdVp0VldBU1d4MFV3?oc=5",
+       "date": "2026-12-17T19:04+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Newbond becomes SF’s largest hotel owner with $235M SoMa buy",
+       "source": "The Real Deal",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSGNsTFdMMDNLbXhRSzhYNDdyY3hZX2xuV0ZUYVpia2NIckgyVE9MRVJ3VXdiM2pKcWt4clBQOUp6S0t5M0VYMXd3aHBDdWlHZnp4TGdXZXVQeEt6eF9kYzBLLUszTjZRNWI4M0dIRll6QnRLbHdycFVseGh1QVBJX0Q0cjRUb1N4RjBiQnNlbXlyZW1TQ2luWE9xRkJ5VUE?oc=5",
+       "date": "2026-12-17T23:30+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "IHG Hotels & Resorts signs Hotel Indigo in Lisbon, continuing its Luxury & Lifestyle growth across Portugal",
+       "source": "WebWire",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qcWJxLUtsUGNxcnJXOEdTRFV6bFM5VHo2eUJtZnNsNENYcEtRb2NsYzFwM290S3VyZXlZM0cxUERTNTR2RGNhY1BZWDUtRmk0Y3hVbFFtYkVORDNFVng4bQ?oc=5",
+       "date": "2026-12-17T22:25+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    }
+   ]
+  },
+  {
+   "id": "marches",
+   "titre": "Marchés",
+   "sujets": [
+    {
+     "id": "bourse",
+     "titre": "Bourse & marchés",
+     "resume": "Wall Street a fortement rebondi jeudi : le S&P 500 gagne 3,19 % et le Nasdaq 4,14 %, Nvidia s'envolant de près de 12 % et les semi-conducteurs signant leur plus forte hausse sur deux jours depuis 2002. Le CAC 40 a fini en baisse de 0,61 %, l'Euro Stoxx 50 en hausse de 0,72 %. Le rendement du T-Note à 10 ans atteint 4,97 %. La BCE a relevé ses taux, selon RFI.",
+     "points": [
+      "S&P 500 : +3,19 % ; Nasdaq : +4,14 %.",
+      "CAC 40 : -0,61 %.",
+      "JPMorgan revoit son objectif 2027 pour le S&P 500."
+     ],
+     "articles": [
+      {
+       "titre": "S&P 500 jumps 3.19% as Nasdaq surges 4.14% and chipmakers rally",
+       "source": "CEO Economy",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sZGVYVENkcWVaZEcySTJXR3V5OEdOX01RMzRfOVJuVEZ6cGl0aDRTYnJLZm5PbTc2UVpoUDRISFdkWXBPOU9YbG9wcW0tUVZYbmp0NHNqNkZLQzVNQk1wSDVrQmJmbmIwWi1v?oc=5",
+       "date": "2026-12-17T22:30+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
+       "source": "Nasdaq",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
+       "date": "2026-12-17T22:54+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Hausse des taux de la BCE: en France, le marché immobilier reste bloqué",
+       "source": "RFI",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY1I0Sm1TcWxGeUZfRWJfejJzUU1FS0RLRVFkd01pM0lFTUJXdWEtN3NaSEFLSlhSR21xbWgxZW9rRzVZdVlYeVp0dzc5NGlsYUF4bU44dWRnb1Y4cTctTHhJRVVfRnhhMFpSVU1NWmFva24zZXA2dk9zblN0ZFpMbVVHM0N0Q3VWQUFFMi1FejhqOHVfOENkN1FoUS12eDdMNGMtby1qRW1pSjlRd1h1eWZoMGZDaVp1VV9QN1VzVVgwQQ?oc=5",
+       "date": "2026-12-17T23:27+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "JPMorgan revamps S&P 500 target for 2027 in a rare flip",
+       "source": "TheStreet",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa25WX1lxeExfVFU3d1JmMzVIcjJ2cUVOYjFrNFg3cXpMZ29MUGZZUE9IeC1Nd1pTaFR0QVc1WVdsQnVGemNnTUo1SFlyTU5uWk1SeEptVFJVUzNZTDg0VWVFRlp0amhUMWNCOC1KalVxN2o5MVFaWjJOc1Q4UER1ZEpCcnNnVlQyN2lR?oc=5",
+       "date": "2026-12-17T23:17+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    },
+    {
+     "id": "crypto",
+     "titre": "Crypto",
+     "resume": "Le Bitcoin a bondi d'environ 4,5 % et l'Ethereum de près de 10 % après une avancée de la SEC sur la DeFi : ses services ont précisé les règles applicables aux pools de prêt on-chain. Block paie 964 M$ à la justice américaine, et CleanSpark vend 7 442 bitcoins pour 372 M$. Le marché reste marqué par la crainte de la menace quantique.",
+     "points": [
+      "SEC : clarification sur les pools de prêt on-chain.",
+      "CleanSpark vend 7 442 bitcoins.",
+      "Mercado Bitcoin rouvre les retraits 45 jours après son piratage."
+     ],
+     "articles": [
+      {
+       "titre": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
+       "source": "Nasdaq",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR2VlQndSRko5Ym12SEY1cU0zak1Jd1JVZ19ISUtNaUhXaGZSc2RZb1J2b0RqWWJKV0tJcmdWQjI0NTJoWHZJYlNmUnVXU2VwS3Z6a0FDMlRvMGtOZHB0MUVMUFRRc01EdmZLcFdBYkZTQXV5WElLQjhTYXplZm9QVHNWbWwzX3IzT0ZqNVRzVmxQUFdSWjhvYTZoVDdYeDR2bEh3OWNyQ1ZRZTdZWF92TlpLM1l6a0U?oc=5",
+       "date": "2026-12-17T23:04+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain",
+       "source": "Bitcoin News",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVVWUm9sUFdjSVJEcFJCd0FBTExGZDAyRDJMcVhjY0VIMV9yZVY4cUxjT3U5TEZjRklsRExtYnRIVHFnb2FqSkdMX3hiR3gyQ2NVYlVfWWdQTEkwZEZqX0hvZVVQWWZLN2tkT2JxSDVVTHdiMm9pMUYyS2R6ekQyaWZYeGdLb3ZtVEk4UWl5VzZSWnBGUHB4MW1wYnJjUUJuQUFqeUJVMnNONVdrR0xzaDRWZnYtaWZWb1ZfV3dSTkhyUQ?oc=5",
+       "date": "2026-12-17T23:00+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Cleanspark vend 7 442 bitcoins pour 372 M$; projets au Texas avancent",
+       "source": "Bitcoin News",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1UzcWpRa1o1d2tQanZrMWhURzRYTUE0MkZnd0R2Nmd5SlVQYUZwVTJJbGhXTnhtVDNXellQUHprbDV1cFdxWUNRaFZLU3kxRmFzRndRZTRhVG1XVXBnOEVPbmtqdGJ6ODJ1Yy14ZDY1QW9CQlFudHEtMVBCaVkwQ1QxRmRyS0pYRXZ6bHdsT2ZHNGF2ZXhlVHkweFRuZWNaUEh2MVd3?oc=5",
+       "date": "2026-12-17T21:25+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Mercado Bitcoin reopens crypto withdrawals 45 days after November hack",
+       "source": "Cryptonews.net",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xeHZsV3ZfX3dfOFVOZ3ZMUlZFTmhYb1gyQ3JENE9waGNkZ0FoTWVXS2tJU0VHZlpueDBXWGkwYUhWUkFQWi1TaEVwckx4LW1JdUp4N3AyUm1aZw?oc=5",
+       "date": "2026-12-17T22:18+00:00",
+       "origine": "presse"
+      }
+     ],
+     "joueurs": []
+    }
+   ]
+  }
+ ],
+ "genere_le": "2026-12-18T06:07+00:00"
+}
