@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-18T18:59+00:00",
+ "genere_le": "2026-12-18T23:45+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -500,6 +500,7 @@
      "domicile": false,
      "lieu": "Barclays Center",
      "tv": [
+      "NBA League Pass",
       "DAZN (YES)"
      ],
      "termine": false,
@@ -513,7 +514,9 @@
      "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
      "domicile": false,
      "lieu": "State Farm Arena",
-     "tv": [],
+     "tv": [
+      "NBA League Pass"
+     ],
      "termine": false,
      "id": "401910146",
      "ligue": ""
@@ -525,7 +528,9 @@
      "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
      "domicile": true,
      "lieu": "Kia Center",
-     "tv": [],
+     "tv": [
+      "NBA League Pass"
+     ],
      "termine": false,
      "id": "401910161",
      "ligue": ""
@@ -621,7 +626,7 @@
    "equipe": "real-madrid",
    "poste": "Gardien",
    "numero": "31",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "thibaut courtois": {
    "nom": "Thibaut Courtois",
@@ -644,14 +649,14 @@
    "equipe": "real-madrid",
    "poste": "Gardien",
    "numero": "26",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "illia voloshyn": {
    "nom": "Illia Voloshyn",
    "equipe": "real-madrid",
    "poste": "Gardien",
    "numero": "39",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "antonio rudiger": {
    "nom": "Antonio Rüdiger",
@@ -722,7 +727,7 @@
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "33",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "dean huijsen": {
    "nom": "Dean Huijsen",
@@ -744,21 +749,21 @@
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "2",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "joan martinez": {
    "nom": "Joan Martínez",
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "30",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "jesus fortea": {
    "nom": "Jesús Fortea",
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "28",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "bernardo silva": {
    "nom": "Bernardo Silva",
@@ -821,21 +826,21 @@
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "27",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "sergio martinez": {
    "nom": "Sergio Martínez",
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "38",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "jorge cestero": {
    "nom": "Jorge Cestero",
    "equipe": "real-madrid",
    "poste": "Milieu",
    "numero": "29",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "kylian mbappe": {
    "nom": "Kylian Mbappé",
@@ -874,14 +879,14 @@
    "equipe": "real-madrid",
    "poste": "Attaquant",
    "numero": "35",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "carlos espi": {
    "nom": "Carlos Espí",
    "equipe": "real-madrid",
    "poste": "Attaquant",
    "numero": "19",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "yan diomande": {
    "nom": "Yan Diomande",
@@ -903,7 +908,7 @@
    "equipe": "real-madrid",
    "poste": "Attaquant",
    "numero": "36",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "tj abrams": {
    "nom": "TJ Abrams",
@@ -1382,7 +1387,7 @@
    "equipe": "florida-gators",
    "poste": "Linebacker",
    "numero": "14",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "myles graham": {
    "nom": "Myles Graham",
@@ -1501,7 +1506,7 @@
    "equipe": "florida-gators",
    "poste": "Ligne défensive",
    "numero": "56",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "onis konanbanny": {
    "nom": "Onis Konanbanny",
@@ -1580,7 +1585,7 @@
    "equipe": "florida-gators",
    "poste": "Linebacker",
    "numero": "50",
-   "essai_wiki": "2026-12-11T22:01+00:00"
+   "essai_wiki": "2026-12-18T23:45+00:00"
   },
   "elijah owens": {
    "nom": "Elijah Owens",
@@ -2528,14 +2533,14 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-18T18:59+00:00",
+  "genere_le": "2026-12-18T23:45+00:00",
   "matchs": [
    {
     "id": "401874405",
     "date": "2026-12-18T16:00Z",
-    "chaine": "ESPN",
-    "etat": "in",
-    "detail": "11:18 - 4th",
+    "chaine": "ESPNU",
+    "etat": "post",
+    "detail": "Final",
     "neutre": false,
     "titre": "CURE Auto Insurance Boca Raton Bowl",
     "dom": {
@@ -2544,8 +2549,8 @@
      "abr": "FAU",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
      "rang": null,
-     "bilan": "8-4",
-     "score": "7"
+     "bilan": "8-5",
+     "score": "17"
     },
     "ext": {
      "nom": "UConn",
@@ -2553,16 +2558,16 @@
      "abr": "CONN",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
      "rang": null,
-     "bilan": "7-5",
-     "score": "35"
+     "bilan": "8-5",
+     "score": "42"
     }
    },
    {
     "id": "401874406",
     "date": "2026-12-18T19:30Z",
     "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/18 - 2:30 PM EST",
+    "etat": "post",
+    "detail": "Final",
     "neutre": true,
     "titre": "Union Home Mortgage Gasparilla Bowl",
     "dom": {
@@ -2571,8 +2576,8 @@
      "abr": "ALA",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
      "rang": 13,
-     "bilan": "9-3",
-     "score": null
+     "bilan": "10-3",
+     "score": "37"
     },
     "ext": {
      "nom": "Cincinnati",
@@ -2580,8 +2585,8 @@
      "abr": "CIN",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
      "rang": null,
-     "bilan": "6-6",
-     "score": null
+     "bilan": "6-7",
+     "score": "27"
     }
    },
    {
