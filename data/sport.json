@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-17T23:40+00:00",
+ "genere_le": "2026-12-18T11:24+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -54,7 +54,7 @@
     "date": "2026-12-17T20:00Z",
     "competition": "Spanish Copa del Rey",
     "adversaire": "Real Ávila",
-    "logo_adversaire": "https://a.espncdn.com/guid/181b12e8-1cad-3b77-82d2-2820f9e97375/logos/default.png",
+    "logo_adversaire": "https://a.espncdn.com/guid/181b12e8-1cad-3b77-82d2-2820f9e97375/logos/default-dark.png",
     "domicile": false,
     "lieu": "Municipal Adolfo Suárez",
     "tv": [
@@ -209,12 +209,12 @@
      },
      {
       "nom": "Ángel Carvajal",
-      "poste": "",
+      "poste": "Attaquant",
       "numero": "41"
      },
      {
       "nom": "Oscar Naasei Oppong",
-      "poste": "",
+      "poste": "Défenseur",
       "numero": "40"
      }
     ]
@@ -734,6 +734,13 @@
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dean_Huijsen_2024.jpg/330px-Dean_Huijsen_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "credit": "Wikimedia Commons"
   },
+  "oscar naasei oppong": {
+   "nom": "Oscar Naasei Oppong",
+   "equipe": "real-madrid",
+   "poste": "Défenseur",
+   "numero": "",
+   "essai_wiki": "2026-12-18T11:24+00:00"
+  },
   "raul asencio": {
    "nom": "Raúl Asencio",
    "equipe": "real-madrid",
@@ -885,6 +892,13 @@
    "numero": "25",
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_%28cropped%29.jpg/330px-Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "credit": "Wikimedia Commons"
+  },
+  "angel carvajal": {
+   "nom": "Ángel Carvajal",
+   "equipe": "real-madrid",
+   "poste": "Attaquant",
+   "numero": "",
+   "essai_wiki": "2026-12-18T11:24+00:00"
   },
   "alexis ciria": {
    "nom": "Alexis Ciria",
@@ -2516,7 +2530,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-17T23:40+00:00",
+  "genere_le": "2026-12-18T11:24+00:00",
   "matchs": [
    {
     "id": "401874405",
@@ -2893,6 +2907,141 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
      "rang": null,
      "bilan": "6-7",
+     "score": null
+    }
+   },
+   {
+    "id": "401874417",
+    "date": "2026-12-26T17:00Z",
+    "chaine": "ABC",
+    "etat": "pre",
+    "detail": "12/26 - 12:00 PM EST",
+    "neutre": true,
+    "titre": "Bad Boy Mowers Pinstripe Bowl",
+    "dom": {
+     "nom": "Northwestern",
+     "surnom": "Wildcats",
+     "abr": "NU",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+     "rang": null,
+     "bilan": "7-5",
+     "score": null
+    },
+    "ext": {
+     "nom": "Virginia",
+     "surnom": "Cavaliers",
+     "abr": "UVA",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+     "rang": null,
+     "bilan": "7-5",
+     "score": null
+    }
+   },
+   {
+    "id": "401874418",
+    "date": "2026-12-26T19:00Z",
+    "chaine": "ESPN",
+    "etat": "pre",
+    "detail": "12/26 - 2:00 PM EST",
+    "neutre": true,
+    "titre": "Wasabi Fenway Bowl",
+    "dom": {
+     "nom": "Pittsburgh",
+     "surnom": "Panthers",
+     "abr": "PITT",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+     "rang": null,
+     "bilan": "6-6",
+     "score": null
+    },
+    "ext": {
+     "nom": "James Madison",
+     "surnom": "Dukes",
+     "abr": "JMU",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+     "rang": null,
+     "bilan": "9-3",
+     "score": null
+    }
+   },
+   {
+    "id": "401874419",
+    "date": "2026-12-26T20:30Z",
+    "chaine": "ABC",
+    "etat": "pre",
+    "detail": "12/26 - 3:30 PM EST",
+    "neutre": true,
+    "titre": "Duke's Mayo Bowl",
+    "dom": {
+     "nom": "North Carolina",
+     "surnom": "Tar Heels",
+     "abr": "UNC",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+     "rang": null,
+     "bilan": "6-6",
+     "score": null
+    },
+    "ext": {
+     "nom": "Illinois",
+     "surnom": "Fighting Illini",
+     "abr": "ILL",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+     "rang": null,
+     "bilan": "6-6",
+     "score": null
+    }
+   },
+   {
+    "id": "401874420",
+    "date": "2026-12-26T22:30Z",
+    "chaine": "ESPN",
+    "etat": "pre",
+    "detail": "12/26 - 5:30 PM EST",
+    "neutre": true,
+    "titre": "68 Ventures Bowl",
+    "dom": {
+     "nom": "Central Michigan",
+     "surnom": "Chippewas",
+     "abr": "CMU",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+     "rang": null,
+     "bilan": "6-6",
+     "score": null
+    },
+    "ext": {
+     "nom": "Marshall",
+     "surnom": "Thundering Herd",
+     "abr": "MRSH",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+     "rang": null,
+     "bilan": "7-5",
+     "score": null
+    }
+   },
+   {
+    "id": "401874422",
+    "date": "2026-12-27T00:30Z",
+    "chaine": "ABC",
+    "etat": "pre",
+    "detail": "12/26 - 7:30 PM EST",
+    "neutre": true,
+    "titre": "Cactus Bowl",
+    "dom": {
+     "nom": "UCF",
+     "surnom": "Knights",
+     "abr": "UCF",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+     "rang": null,
+     "bilan": "6-6",
+     "score": null
+    },
+    "ext": {
+     "nom": "Minnesota",
+     "surnom": "Golden Gophers",
+     "abr": "MINN",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+     "rang": null,
+     "bilan": "6-6",
      "score": null
     }
    }
