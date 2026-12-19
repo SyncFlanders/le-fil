@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-19T15:56+00:00",
+ "genere_le": "2026-12-19T20:18+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -2533,14 +2533,14 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-19T15:56+00:00",
+  "genere_le": "2026-12-19T20:18+00:00",
   "matchs": [
    {
     "id": "401874296",
     "date": "2026-12-19T17:00Z",
     "chaine": "ABC",
-    "etat": "pre",
-    "detail": "12/19 - 12:00 PM EST",
+    "etat": "in",
+    "detail": "7:28 - 4th",
     "neutre": false,
     "titre": "College Football Playoff First Round Game",
     "dom": {
@@ -2550,7 +2550,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
      "rang": 6,
      "bilan": "10-2",
-     "score": null
+     "score": "24"
     },
     "ext": {
      "nom": "Iowa",
@@ -2559,7 +2559,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
      "rang": 11,
      "bilan": "10-2",
-     "score": null
+     "score": "19"
     }
    },
    {
