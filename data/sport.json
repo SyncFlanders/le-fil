@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-18T23:45+00:00",
+ "genere_le": "2026-12-19T10:49+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -493,21 +493,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "prochains": [
     {
-     "date": "2026-12-19T00:30Z",
-     "competition": "Regular Season",
-     "adversaire": "Brooklyn Nets",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-     "domicile": false,
-     "lieu": "Barclays Center",
-     "tv": [
-      "NBA League Pass",
-      "DAZN (YES)"
-     ],
-     "termine": false,
-     "id": "401910137",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-20T00:00Z",
      "competition": "Regular Season",
      "adversaire": "Atlanta Hawks",
@@ -534,30 +519,45 @@
      "termine": false,
      "id": "401910161",
      "ligue": ""
+    },
+    {
+     "date": "2026-12-24T00:00Z",
+     "competition": "Regular Season",
+     "adversaire": "Charlotte Hornets",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+     "domicile": true,
+     "lieu": "Kia Center",
+     "tv": [
+      "NBA League Pass"
+     ],
+     "termine": false,
+     "id": "401910173",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-12-17T00:00Z",
+    "date": "2026-12-19T00:30Z",
     "competition": "Regular Season",
-    "adversaire": "Cleveland Cavaliers",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-    "domicile": true,
-    "lieu": "Kia Center",
+    "adversaire": "Brooklyn Nets",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+    "domicile": false,
+    "lieu": "Barclays Center",
     "tv": [
-     "DAZN CLE"
+     "NBA League Pass",
+     "DAZN (YES)"
     ],
     "termine": true,
-    "id": "401910121",
+    "id": "401910137",
     "ligue": "",
-    "score": "112-130",
-    "resultat": "D",
+    "score": "101-97",
+    "resultat": "V",
     "tops": [
      {
-      "nom": "Desmond Bane",
+      "nom": "Jalen Suggs",
       "poste": "Points",
-      "numero": "3",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
-      "valeur": "22"
+      "numero": "4",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
+      "valeur": "45"
      },
      {
       "nom": "Jalen Suggs",
@@ -571,7 +571,7 @@
       "poste": "Rebonds",
       "numero": "35",
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png",
-      "valeur": "9"
+      "valeur": "12"
      }
     ]
    },
@@ -579,11 +579,11 @@
     "type": "liste",
     "titre": "Cinq de départ du dernier match",
     "match": {
-     "adversaire": "Cleveland Cavaliers",
-     "date": "2026-12-17T00:00Z",
-     "score": "112-130",
-     "resultat": "D",
-     "domicile": true
+     "adversaire": "Brooklyn Nets",
+     "date": "2026-12-19T00:30Z",
+     "score": "101-97",
+     "resultat": "V",
+     "domicile": false
     },
     "joueurs": [
      {
@@ -593,10 +593,10 @@
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png"
      },
      {
-      "nom": "Wendell Carter Jr.",
+      "nom": "Nikola Vucevic",
       "poste": "Pivot",
-      "numero": "34",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png"
+      "numero": "9",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/6478.png"
      },
      {
       "nom": "Goga Bitadze",
@@ -2533,89 +2533,8 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-18T23:45+00:00",
+  "genere_le": "2026-12-19T10:49+00:00",
   "matchs": [
-   {
-    "id": "401874405",
-    "date": "2026-12-18T16:00Z",
-    "chaine": "ESPNU",
-    "etat": "post",
-    "detail": "Final",
-    "neutre": false,
-    "titre": "CURE Auto Insurance Boca Raton Bowl",
-    "dom": {
-     "nom": "Florida Atlantic",
-     "surnom": "Owls",
-     "abr": "FAU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
-     "rang": null,
-     "bilan": "8-5",
-     "score": "17"
-    },
-    "ext": {
-     "nom": "UConn",
-     "surnom": "Huskies",
-     "abr": "CONN",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-     "rang": null,
-     "bilan": "8-5",
-     "score": "42"
-    }
-   },
-   {
-    "id": "401874406",
-    "date": "2026-12-18T19:30Z",
-    "chaine": "ESPN",
-    "etat": "post",
-    "detail": "Final",
-    "neutre": true,
-    "titre": "Union Home Mortgage Gasparilla Bowl",
-    "dom": {
-     "nom": "Alabama",
-     "surnom": "Crimson Tide",
-     "abr": "ALA",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-     "rang": 13,
-     "bilan": "10-3",
-     "score": "37"
-    },
-    "ext": {
-     "nom": "Cincinnati",
-     "surnom": "Bearcats",
-     "abr": "CIN",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
-     "rang": null,
-     "bilan": "6-7",
-     "score": "27"
-    }
-   },
-   {
-    "id": "401874295",
-    "date": "2026-12-19T01:00Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/18 - 8:00 PM EST",
-    "neutre": false,
-    "titre": "College Football Playoff First Round Game",
-    "dom": {
-     "nom": "BYU",
-     "surnom": "Cougars",
-     "abr": "BYU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-     "rang": 8,
-     "bilan": "10-2",
-     "score": null
-    },
-    "ext": {
-     "nom": "Indiana",
-     "surnom": "Hoosiers",
-     "abr": "IU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-     "rang": 9,
-     "bilan": "11-2",
-     "score": null
-    }
-   },
    {
     "id": "401874296",
     "date": "2026-12-19T17:00Z",

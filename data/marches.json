@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-18T23:45+00:00",
+ "genere_le": "2026-12-19T10:49+00:00",
  "cours": [
   {
    "id": "^FCHI",
@@ -7,7 +7,7 @@
    "nom": "CAC 40",
    "valeur": 8154.31,
    "unite": "pts",
-   "variation": 1.76,
+   "variation": 0.99,
    "maj": "2026-12-18T17:05+00:00"
   },
   {
@@ -16,7 +16,7 @@
    "nom": "Euro Stoxx 50",
    "valeur": 6120.59,
    "unite": "pts",
-   "variation": 2.89,
+   "variation": 1.15,
    "maj": "2026-12-18T17:00+00:00"
   },
   {
@@ -51,58 +51,58 @@
    "id": "EURUSD=X",
    "sujet": "bourse",
    "nom": "Euro / dollar",
-   "valeur": 1.0671,
+   "valeur": 1.0669,
    "unite": "$",
-   "variation": -0.01,
-   "maj": "2026-12-18T22:29+00:00"
+   "variation": -0.57,
+   "maj": "2026-12-19T05:34+00:00"
   },
   {
    "id": "BZ=F",
    "sujet": "bourse",
    "nom": "Pétrole Brent",
-   "valeur": 88.23,
+   "valeur": 87.8,
    "unite": "$",
-   "variation": -1.59,
+   "variation": -2.07,
    "maj": "2026-12-18T21:59+00:00"
   },
   {
    "id": "GC=F",
    "sujet": "bourse",
    "nom": "Or (once)",
-   "valeur": 3675.1,
+   "valeur": 3677.9,
    "unite": "$",
-   "variation": -1.59,
+   "variation": -1.52,
    "maj": "2026-12-18T21:59+00:00"
   },
   {
    "id": "bitcoin",
    "sujet": "crypto",
    "nom": "Bitcoin",
-   "valeur": 42897,
+   "valeur": 44028,
    "unite": "€",
-   "variation": 2.97,
+   "variation": 5.93,
    "sur": "24 h",
-   "maj": "2026-12-18T23:44+00:00"
+   "maj": "2026-12-19T10:49+00:00"
   },
   {
    "id": "ethereum",
    "sujet": "crypto",
    "nom": "Ethereum",
-   "valeur": 1421.48,
+   "valeur": 1466.1,
    "unite": "€",
-   "variation": 6.4,
+   "variation": 9.39,
    "sur": "24 h",
-   "maj": "2026-12-18T23:44+00:00"
+   "maj": "2026-12-19T10:49+00:00"
   },
   {
    "id": "solana",
    "sujet": "crypto",
    "nom": "Solana",
-   "valeur": 54.11,
+   "valeur": 56.18,
    "unite": "€",
-   "variation": 3.79,
+   "variation": 8.98,
    "sur": "24 h",
-   "maj": "2026-12-18T23:44+00:00"
+   "maj": "2026-12-19T10:49+00:00"
   }
  ]
 }
