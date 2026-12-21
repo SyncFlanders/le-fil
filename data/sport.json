@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T13:04+00:00",
+ "genere_le": "2026-12-21T22:07+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -347,16 +347,16 @@
         "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3916433.png"
        },
        {
-        "nom": "Josh Cameron",
+        "nom": "Brian Thomas Jr.",
         "poste": "Receveur",
-        "numero": "19",
-        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4879194.png"
+        "numero": "7",
+        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4432773.png"
        },
        {
-        "nom": "Cole Van Lanen",
+        "nom": "Wyatt Milum",
         "poste": "Tackle gauche",
-        "numero": "70",
-        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4035791.png"
+        "numero": "64",
+        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4431463.png"
        },
        {
         "nom": "Emmanuel Pregnon",
@@ -2527,14 +2527,14 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-21T13:04+00:00",
+  "genere_le": "2026-12-21T22:07+00:00",
   "matchs": [
    {
     "id": "401874407",
     "date": "2026-12-21T16:00Z",
     "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/21 - 11:00 AM EST",
+    "etat": "post",
+    "detail": "Final",
     "neutre": true,
     "titre": "Myrtle Beach Bowl",
     "dom": {
@@ -2543,8 +2543,8 @@
      "abr": "MTSU",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
      "rang": null,
-     "bilan": "7-5",
-     "score": null
+     "bilan": "7-6",
+     "score": "10"
     },
     "ext": {
      "nom": "App State",
@@ -2552,16 +2552,16 @@
      "abr": "APP",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
      "rang": null,
-     "bilan": "7-5",
-     "score": null
+     "bilan": "8-5",
+     "score": "45"
     }
    },
    {
     "id": "401874408",
     "date": "2026-12-21T19:30Z",
     "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/21 - 2:30 PM EST",
+    "etat": "in",
+    "detail": "6:55 - 3rd",
     "neutre": true,
     "titre": "Famous Idaho Potato Bowl",
     "dom": {
@@ -2571,7 +2571,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
      "rang": null,
      "bilan": "7-5",
-     "score": null
+     "score": "37"
     },
     "ext": {
      "nom": "Western Michigan",
@@ -2580,7 +2580,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
      "rang": null,
      "bilan": "8-4",
-     "score": null
+     "score": "10"
     }
    },
    {
