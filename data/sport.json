@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T22:07+00:00",
+ "genere_le": "2026-12-22T12:45+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -27,7 +27,9 @@
      "logo_adversaire": null,
      "domicile": false,
      "lieu": "Camp Municipal de Futbol Nou Sardenya",
-     "tv": [],
+     "tv": [
+      "ESPN+"
+     ],
      "termine": false,
      "id": "401945482",
      "ligue": "esp.copa_del_rey"
@@ -488,20 +490,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "prochains": [
     {
-     "date": "2026-12-22T00:00Z",
-     "competition": "Regular Season",
-     "adversaire": "Sacramento Kings",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
-     "domicile": true,
-     "lieu": "Kia Center",
-     "tv": [
-      "NBA League Pass"
-     ],
-     "termine": false,
-     "id": "401910161",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-24T00:00Z",
      "competition": "Regular Season",
      "adversaire": "Charlotte Hornets",
@@ -528,44 +516,59 @@
      "termine": false,
      "id": "401910191",
      "ligue": ""
+    },
+    {
+     "date": "2026-12-27T23:00Z",
+     "competition": "Regular Season",
+     "adversaire": "Milwaukee Bucks",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+     "domicile": true,
+     "lieu": "Kia Center",
+     "tv": [
+      "NBA League Pass",
+      "MyMi"
+     ],
+     "termine": false,
+     "id": "401910199",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-12-20T00:00Z",
+    "date": "2026-12-22T00:00Z",
     "competition": "Regular Season",
-    "adversaire": "Atlanta Hawks",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-    "domicile": false,
-    "lieu": "State Farm Arena",
+    "adversaire": "Sacramento Kings",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+    "domicile": true,
+    "lieu": "Kia Center",
     "tv": [
      "NBA League Pass"
     ],
     "termine": true,
-    "id": "401910146",
+    "id": "401910161",
     "ligue": "",
-    "score": "91-99",
-    "resultat": "D",
+    "score": "136-103",
+    "resultat": "V",
     "tops": [
      {
       "nom": "Desmond Bane",
       "poste": "Points",
       "numero": "3",
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
-      "valeur": "22"
+      "valeur": "30"
+     },
+     {
+      "nom": "Jalen Suggs",
+      "poste": "Passes déc.",
+      "numero": "4",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
+      "valeur": "11"
      },
      {
       "nom": "Nikola Vucevic",
-      "poste": "Passes déc.",
+      "poste": "Rebonds",
       "numero": "9",
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/6478.png",
-      "valeur": "6"
-     },
-     {
-      "nom": "Goga Bitadze",
-      "poste": "Rebonds",
-      "numero": "35",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png",
-      "valeur": "12"
+      "valeur": "7"
      }
     ]
    },
@@ -573,11 +576,11 @@
     "type": "liste",
     "titre": "Cinq de départ du dernier match",
     "match": {
-     "adversaire": "Atlanta Hawks",
-     "date": "2026-12-20T00:00Z",
-     "score": "91-99",
-     "resultat": "D",
-     "domicile": false
+     "adversaire": "Sacramento Kings",
+     "date": "2026-12-22T00:00Z",
+     "score": "136-103",
+     "resultat": "V",
+     "domicile": true
     },
     "joueurs": [
      {
@@ -587,16 +590,16 @@
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png"
      },
      {
+      "nom": "Nikola Vucevic",
+      "poste": "Pivot",
+      "numero": "9",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/6478.png"
+     },
+     {
       "nom": "Wendell Carter Jr.",
       "poste": "Pivot",
       "numero": "34",
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png"
-     },
-     {
-      "nom": "Goga Bitadze",
-      "poste": "Pivot",
-      "numero": "35",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png"
      },
      {
       "nom": "Desmond Bane",
@@ -1725,14 +1728,6 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4686248.png",
    "credit": "ESPN"
   },
-  "carter bradley": {
-   "nom": "Carter Bradley",
-   "equipe": "jaguars",
-   "poste": "Quarterback",
-   "numero": "10",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4362260.png",
-   "credit": "ESPN"
-  },
   "josh cameron": {
    "nom": "Josh Cameron",
    "equipe": "jaguars",
@@ -2109,14 +2104,6 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3124587.png",
    "credit": "ESPN"
   },
-  "keith taylor": {
-   "nom": "Keith Taylor",
-   "equipe": "jaguars",
-   "poste": "Cornerback",
-   "numero": "32",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4243332.png",
-   "credit": "ESPN"
-  },
   "bryan thomas jr": {
    "nom": "Bryan Thomas Jr.",
    "equipe": "jaguars",
@@ -2293,6 +2280,14 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4431162.png",
    "credit": "ESPN"
   },
+  "carter bradley": {
+   "nom": "Carter Bradley",
+   "equipe": "jaguars",
+   "poste": "Quarterback",
+   "numero": "10",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4362260.png",
+   "credit": "ESPN"
+  },
   "cody ford": {
    "nom": "Cody Ford",
    "equipe": "jaguars",
@@ -2355,6 +2350,14 @@
    "poste": "Running back",
    "numero": "30",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4713118.png",
+   "credit": "ESPN"
+  },
+  "keith taylor": {
+   "nom": "Keith Taylor",
+   "equipe": "jaguars",
+   "poste": "Cornerback",
+   "numero": "32",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4243332.png",
    "credit": "ESPN"
   },
   "austin trammell": {
@@ -2527,62 +2530,8 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-21T22:07+00:00",
+  "genere_le": "2026-12-22T12:45+00:00",
   "matchs": [
-   {
-    "id": "401874407",
-    "date": "2026-12-21T16:00Z",
-    "chaine": "ESPN",
-    "etat": "post",
-    "detail": "Final",
-    "neutre": true,
-    "titre": "Myrtle Beach Bowl",
-    "dom": {
-     "nom": "Middle Tennessee",
-     "surnom": "Blue Raiders",
-     "abr": "MTSU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
-     "rang": null,
-     "bilan": "7-6",
-     "score": "10"
-    },
-    "ext": {
-     "nom": "App State",
-     "surnom": "Mountaineers",
-     "abr": "APP",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
-     "rang": null,
-     "bilan": "8-5",
-     "score": "45"
-    }
-   },
-   {
-    "id": "401874408",
-    "date": "2026-12-21T19:30Z",
-    "chaine": "ESPN",
-    "etat": "in",
-    "detail": "6:55 - 3rd",
-    "neutre": true,
-    "titre": "Famous Idaho Potato Bowl",
-    "dom": {
-     "nom": "Texas State",
-     "surnom": "Bobcats",
-     "abr": "TXST",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": "37"
-    },
-    "ext": {
-     "nom": "Western Michigan",
-     "surnom": "Broncos",
-     "abr": "WMU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
-     "rang": null,
-     "bilan": "8-4",
-     "score": "10"
-    }
-   },
    {
     "id": "401874409",
     "date": "2026-12-22T18:30Z",
@@ -3039,6 +2988,60 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
      "rang": 18,
      "bilan": "9-3",
+     "score": null
+    }
+   },
+   {
+    "id": "401874427",
+    "date": "2026-12-30T16:30Z",
+    "chaine": "ESPN",
+    "etat": "pre",
+    "detail": "12/30 - 11:30 AM EST",
+    "neutre": true,
+    "titre": "TaxSlayer Gator Bowl",
+    "dom": {
+     "nom": "Auburn",
+     "surnom": "Tigers",
+     "abr": "AUB",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+     "rang": 23,
+     "bilan": "8-4",
+     "score": null
+    },
+    "ext": {
+     "nom": "Louisville",
+     "surnom": "Cardinals",
+     "abr": "LOU",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+     "rang": null,
+     "bilan": "8-4",
+     "score": null
+    }
+   },
+   {
+    "id": "401874428",
+    "date": "2026-12-30T20:00Z",
+    "chaine": "ESPN",
+    "etat": "pre",
+    "detail": "12/30 - 3:00 PM EST",
+    "neutre": true,
+    "titre": "Liberty Mutual Music City Bowl",
+    "dom": {
+     "nom": "Kentucky",
+     "surnom": "Wildcats",
+     "abr": "UK",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+     "rang": 24,
+     "bilan": "8-4",
+     "score": null
+    },
+    "ext": {
+     "nom": "Penn State",
+     "surnom": "Nittany Lions",
+     "abr": "PSU",
+     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+     "rang": null,
+     "bilan": "7-5",
      "score": null
     }
    }
