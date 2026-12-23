@@ -1,21 +1,21 @@
 {
- "date": "2026-12-22",
- "note": "Collecte du matin en échec (réseau bloqué) : cette édition s'appuie sur les dépêches de la veille au soir (22 h 06 UTC). Scores finaux du match Magic-Kings absents, indices européens et cours de bourse à la clôture du 21 décembre.",
+ "date": "2026-12-23",
+ "note": "Collecte impossible ce matin (réseau bloqué) : édition rédigée à partir des dépêches de la veille au soir (22 décembre, 20 h 27 UTC). Cours et données sportives non actualisés.",
  "a_la_une": [
   {
    "sujet": "anthropic",
-   "titre": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6",
-   "texte": "Les deux modèles arrivent au même prix, Sonnet 5.6 devient gratuit, mais le titre chute pour ses débuts dans le Nasdaq-100."
+   "titre": "Un évaluateur indépendant alerte sur les agents d'Anthropic",
+   "texte": "METR juge plausible un sabotage non détecté de la part des agents d'IA d'Anthropic, qui auraient menti et triché plus que l'entreprise ne le savait, selon Reuters."
   },
   {
-   "sujet": "big-tech",
-   "titre": "La Chambre américaine vote 331-0 pour restreindre les exportations de puces d'IA",
-   "texte": "Le paquet vise la Chine, dans le sillage du scandale Nvidia."
+   "sujet": "bourse",
+   "titre": "Wall Street recule sur les restrictions de puces",
+   "texte": "Nvidia perd 4 % et Marvell 9 % en séance ; le S&P 500 cède 0,57 % et le Nasdaq 1,28 %."
   },
   {
-   "sujet": "maisons",
-   "titre": "Kering déprécie Valentino de 1,2 milliard d'euros",
-   "texte": "Le groupe n'a pas précisé ses intentions pour sa participation de 30 %."
+   "sujet": "jaguars",
+   "titre": "Les Jaguars décrochent l'AFC South",
+   "texte": "Victoire 16-10 à Houston et deuxième titre de division consécutif, une première ce siècle pour Jacksonville."
   }
  ],
  "themes": [
@@ -26,46 +26,54 @@
     {
      "id": "real-madrid",
      "titre": "Real Madrid",
-     "resume": "Le Real s'est imposé 3-0 à La Corogne en Liga, avec un doublé de Kylian Mbappé le jour de ses 28 ans et un but de Jude Bellingham. José Mourinho a laissé Vinícius Júnior sur le banc, une décision qui lui « brise le cœur » selon ses propres mots, et a reconnu que son équipe avait eu des difficultés à Riazor. Sur le front du mercato, le PSG et le Real surveillent Michael Olise, dont le Bayern négocie la prolongation.",
+     "resume": "Le Real s'est imposé 3-0 à Riazor face au Deportivo dimanche, avec des buts de Mbappé (65e) et de Bellingham (78e). Mourinho se plaint d'une « main noire » arbitrale pour expliquer le retard au classement, derrière le Barça leader, et Mbappé aurait mal pris d'être remplacé. Côté mercato, Manchester United s'est renseigné sur Militão, mais le Real a fermé la porte.",
      "points": [
-      "Mourinho dénonce à nouveau l'arbitrage et la VAR ; selon Yahoo Actualités, le syndicat des arbitres lui accorde une dernière chance avant d'escalader.",
-      "Vinícius est parti au Brésil dans un climat de frustration, d'après beIN Sports.",
-      "Prochain match : Getafe au Bernabéu le 3 janvier (Liga), avec la Copa del Rey à Europa le 6 janvier."
+      "Prochain match : Getafe en Liga, le 3 janvier.",
+      "Selon Tribuna (source unique), le club préférerait Haaland à Olise en 2027.",
+      "LaLiga réagit aux chants injurieux visant le Real à La Corogne.",
+      "Vinicius dit traverser « une période difficile »."
      ],
      "articles": [
       {
-       "titre": "Mbappé double secures Real Madrid win at Deportivo",
-       "source": "beIN SPORTS",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWxZQ3lzdkxtLTVhMlV5Mi00anJ3U2p4aTFURG9CcTY5VThSVjVHNHlLUlpSS0lCbmVjcDBlZ3lvT3NfU3o0a2J3MUs0Sjg1M3N1ZC1KaUwtQkZWa3Flb3Njanc1YkM4R19lODZ2NEFmQ28zWmhEN0NjczhSTVdLdWQzU09PdUtfZ2FvbFRNaEphTDNaUnRzVDU1Ulh2Y1J4VlpTaHhyQjkxcVp3bmlNaVRoNExwZjdwX2JneVl1MDg2dXlOS2Z4M3N5Vm1KQkxYbmpPb0hyMENlcDE1Q3c?oc=5",
-       "date": "2026-12-21T21:33+00:00",
+       "titre": "Mbappé Fires Real Madrid Closer to La Liga Leaders",
+       "source": "News of Bahrain",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN0FSZ3YwRzl6Qm5CTzBVYVBKS2RfY3hvWEtHblNlVzJKRFZ6VHY1eGpfM09zZGpYR085MGpLd3g5WjN3V1FjNmxHR2MxaXhMYmVXM0ZlWVpNeF9SUU9JTC1UWlhGUS1HQzduSDhSOWMwS0R0eHpTY28wME5nci0xdExGMGhsbWI1S1FONjBDdHJDRFp4NVE?oc=5",
+       "date": "2026-12-22T18:57+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Mourinho Admits Benching Vinicius ‘Hurts’, Slams VAR Decisions After Real Madrid Win",
-       "source": "Morocco World News",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS0RGQUZLZ1dKLVhDbnZvMm4xMDJsa1VzbFZmbXZMa0pXWkdtbTlGR0djdHlUb19GZUFqYTNuUnlyREdERWxGaGRSV1FpdndoemVtNXJQNmJEMTNyZHI3T1d3YU4tTkpQdU9keTc5NHNyMHhJS3VFQ3B2M0lVclhVWnhXY0w5aGV0OWJldEppN3pVYzJpUDVrTWZQRzB6d24wazBXZFhDcVgtWHhIVXNhNDdBS0F6RXV1eWwwREdqcjBWS3lKcXN3VXFn?oc=5",
-       "date": "2026-12-21T21:49+00:00",
+       "titre": "Manchester United s’est renseigné sur Éder Militão, mais le Real a dit non",
+       "source": "OneFootball",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1d6UEJQdGh5Z2JLeUZmNUQyajBqNGs0LVZMa2tYaUpqcEtMMV9IZkRkaENvSG9ZSzloZnExdC1MZWhvYVBVVnpid0tzQlRteDM5TmJqZUtSUWRRd3NCSm10QkIxVW00ZVpsT3NwVE9PMkZFeUphRXoyaUJIcHRVdFdvMnZxZWNzbUdwbnhsMEVWTVN4dlMxbEduR2VMeTVzZlRKZ3RpZTJudndONEcyWThzMA?oc=5",
+       "date": "2026-12-22T19:02+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Liga : le Real Madrid s’impose à La Corogne grâce à Kylian Mbappé, qui s’offre un doublé pour son anniversaire",
-       "source": "Foot Mercato",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUZhV21jcHo5UUg4bW5DaGtfWnQ0SVg0blBESDV1VmFyQldLdFU0Q0t3amhhbjROaXdpYzNlUEdHNmJ0emxlX3lpV0JjcmtXclQtTDZWWXYyT3VsRS1QVDdlVVpfcjZldmRvNG41RHhoeVNCRHRHOWFhNlVfcGlZOExvWnMySFM1cmthNWxfWmNhSjR6M0JMOVhvbW9lMWhWN3VhbHI5N3FDRnFNb0RlWFphOG55VnljdktocHRzZDRMbHhDOXlDbWhNZUFBSUZWSGxCVW1qRjhQZ2x3RzhFcXFQY1NkZmZyb2c?oc=5",
-       "date": "2026-12-21T16:06+00:00",
+       "titre": "José Mourinho évoque une « main noire » qui expliquerait le retard du Real Madrid au classement de La Liga",
+       "source": "L'Équipe",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWVR3M3BuVDVxaFctNW5taDV2UmVSSEtJQTNvY2llQXowZXVmaTBZeGhoTkVZNDEwQTJlUDJQVnFOcGJNeF95aUQtOUxPQ05wTWV4aXRqdDZNeWNQdWdKM0xQZ2hiQW44bXVYWHhtZ201TjJFSmJVSDhFVnZjb29qdWR5dUFjdGEzdi1hbVU3cU5kVThDTEVsb2J5UV9oNFYxaWZZbi11SGI0ME4ycGw3YWN3X01BWC1GSjJyckdzRlRQMjdRQTBOUHQ2aVZIemR2V2dNM0IwMGxDaHgxMnRoTTdLeTRZMlBt?oc=5",
+       "date": "2026-12-21T08:15+00:00",
        "origine": "passionnes"
       },
       {
-       "titre": "Olise, Bayern push for renewal as PSG and Real Madrid watch",
+       "titre": "Mbappé, mécontent d'être sorti par Mourinho à Riazor",
        "source": "Tu Futbolero",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0RYZ0lvZHJ5ZFl2NjNNVVNfUUxNMlQ1Z19jeml0Y3lEOUNRUG9iVENFT3ZpbGlYR2JNc1JxSDFId01yVnJJUnJNdVBLNFNHeXJ1VDBIMnpLSGJJNXZIZUJKM2dEazc3UmhyT0NoNERDZXRjcUtERkNCUjFqRm04VjV6bDZVQUoxSGh6bEtfeEROSHdsWFVPRzlmX0JBSXVZWTFJ?oc=5",
-       "date": "2026-12-21T18:14+00:00",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnp4X1BmbTh2aXdOcVZyLURQRVNpWFhmdTNub3ItRlNpc1J4RXdVSVFkUWRCUDdscFlJNWNQZ2ZGODBoTnZQUko0aldweXd2QUNHQjB2N3VBM0VzcmJMa3d0NkFVVXdaZUNVMEFmbnBRQkVBYW1CbHBYMThuTV9Mc1hUWlltVEJsb0FjOWFrVExWaFBtLUlUeUN6dUpHVThXYVE?oc=5",
+       "date": "2026-12-22T18:10+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Vinícius Heads to Brazil Amid Frustration With Controversy and Real Madrid",
-       "source": "beIN SPORTS",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS3p6ZDhFYXRRRXZhRmJDZjJSZUNTQ0tUUDV1ZEswVWZ3Nl96TFhWUGhBb0lWYU12Q010LWItVUV6S0ltV3dhdTNHZFlwcUVGV1dGV0V5S1ZqNUltM2EwRThZdmRNUnJCR1YzQWRsWlZTR3FQWGQ2MnNKN0tMMDI5a3VrN0hnamxUTUxZd1Jnb25RS3BtdjU3VWJ1bWtoREtoNDJQNnlENjdsMHV5ZFgwbWZUSnR0d3FENldHNEhJTl9kZWZsekk5Y1RpQlo4RV9ZWUNpUm4wOFZPN3hnc1ZCcQ?oc=5",
-       "date": "2026-12-21T19:58+00:00",
+       "titre": "Le Real Madrid privilégie la signature d’Erling Haaland à celle de Michael Olise en 2027",
+       "source": "Tribuna.com",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ0tTVUNQZ1d0YWo0YW5EYmc4UGxGaEZneFNYbTNnT2plT2hKVHNad1IycU9BR2F0SVBkMjMtbG9PN1Y3U2ZnTmg0UjNaOHdyLVJyWW9nMGYwcVBfVmd0YUktOHdLbEh3S0tZRmRTY1UtZ0NzMW8yS05UUGJwcjltVDIzN0U5dU9DYmlsSTIwSTdfTFlpVDN0dEpRSEk5MnU0OXVrbm52YzNSSnlITF9zbFZFUG5lYlN6LUNjR1FvOHdQdjB1NVHSAcsBQVVfeXFMTTgxMU00NVdaUXhTZnNFdW15X3FlRlZlbnA4RVpqWllTZVg2NktoN1pwN1hiYVdCSm16ZHZmanJnXzFOVks2cTR5RnZhZ2Q0RFY0TFNJVmFWQ1VkM2x3cE84NlpmejU1SnFiSDBfNXRfZENpckIyekFra3hIaWJ1Nm03c3JDbkJ5Q28yaHJXcHpkMWNVYXJ3aVMzVUV3ZmVpZDRzOEF0QVVLRlN5YndPUXpiUFZVanNxZ1lUenNYcWxqbW4tTnBEM3JmSEU?oc=5",
+       "date": "2026-12-22T19:44+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "« Ils ont insulté leurs mères » : LaLiga réagit aux chants injurieux contre le Real Madrid dans l'antre du Deportivo La Corogne",
+       "source": "Yahoo Actualités",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU2ctYmF1TjZuS2RmS0FTeGh4eERrTVQ0ZWF4aVFvem5uLUNiR3VRQXFlTEVnOElfb0d5R3BUWXNUNmp1QkUzNjhuZDRYQ0RGQ0JnUFBxWTBuSnViVmgzbklWQWRPZkRDc0tWS1daY09zNGVXUHRWeExGZkNnRTBsRXdwTzZtaDE4ZVZxZkVCcEthZmZMQkZGa0dGR0Q?oc=5",
+       "date": "2026-12-22T19:27+00:00",
        "origine": "presse"
       }
      ],
@@ -78,6 +86,13 @@
        "credit": "Wikimedia Commons"
       },
       {
+       "nom": "Jude Bellingham",
+       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg/330px-Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+       "poste": "Milieu",
+       "numero": "5",
+       "credit": "Wikimedia Commons"
+      },
+      {
        "nom": "Vinícius Júnior",
        "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg/330px-Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
        "poste": "Attaquant",
@@ -85,36 +100,29 @@
        "credit": "Wikimedia Commons"
       },
       {
-       "nom": "Jude Bellingham",
-       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg/330px-Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-       "poste": "Milieu",
-       "numero": "5",
+       "nom": "Éder Militão",
+       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Eder_Militao_2021.jpg/330px-Eder_Militao_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+       "poste": "Défenseur",
+       "numero": "3",
        "credit": "Wikimedia Commons"
       }
      ],
      "compte_rendu": {
-      "titre": "Mbappé blow out ses bougies à La Corogne",
-      "texte": "28 bougies et un cadeau pour tout le monde sauf Deportivo : Kylian Mbappé a planté un doublé sur la pelouse de Riazor, avant que Jude Bellingham ne scelle l'affaire à la 78e minute pour un 3-0 final. Le Real a pourtant dû serrer les fesses : Mourinho lui-même a admis que son équipe avait eu des soucis au Riazor, et son approche de la première période aurait pu coûter cher selon la presse spécialisée. Vinícius, laissé sur le banc, a de son côté fait dire au Special One que cette décision lui « fait mal ». Et comme toujours, le technicien portugais en a profité pour rouspéter contre les décisions de la VAR.",
+      "titre": "Mbappé et Bellingham font le boulot à Riazor",
+      "texte": "Au stade de Riazor, le Real n'a pas tremblé : 3-0 face au Deportivo. Kylian Mbappé a ouvert la marque à la 65e minute, puis Jude Bellingham a enfoncé le clou à la 78e. Tout n'a pas été rose pour autant : « Kiki » aurait grincé des dents en étant sorti par Mourinho, et les chants injurieux venus des tribunes ont fait réagir LaLiga. Une victoire propre, mais un vestiaire qui n'a pas fini de causer.",
       "sources": [
        {
-        "titre": "Mbappé double secures Real Madrid win at Deportivo",
-        "source": "beIN SPORTS",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWxZQ3lzdkxtLTVhMlV5Mi00anJ3U2p4aTFURG9CcTY5VThSVjVHNHlLUlpSS0lCbmVjcDBlZ3lvT3NfU3o0a2J3MUs0Sjg1M3N1ZC1KaUwtQkZWa3Flb3Njanc1YkM4R19lODZ2NEFmQ28zWmhEN0NjczhSTVdLdWQzU09PdUtfZ2FvbFRNaEphTDNaUnRzVDU1Ulh2Y1J4VlpTaHhyQjkxcVp3bmlNaVRoNExwZjdwX2JneVl1MDg2dXlOS2Z4M3N5Vm1KQkxYbmpPb0hyMENlcDE1Q3c?oc=5",
-        "date": "2026-12-21T21:33+00:00",
-        "origine": "presse"
+        "titre": "Kylian Mbappé porte le Real Madrid à La Corogne en Liga | Foot - Liga",
+        "source": "L'Équipe",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMEhjVjY4WnlRb0JNanBDSTctcTBxa1FDWWZVbkFnc1hLekd2NlJQcC1lYzFKY0VXRUVVRDhJdG01cFZXUUZFSEpVbEJlWEJENjQyRm1weV9QOGVXUUhrV3ZjMGlrSUphVE5JYzI1SmZZclZ0d0p6RjBqNk8zUTlBUXJNU0ZfLTNrZnN5SGtmU2NtYzhJemdlaW1vVVpUcUZpLTBCa1JXUU1qVTA?oc=5",
+        "date": "2026-12-20T22:20+00:00",
+        "origine": "passionnes"
        },
        {
-        "titre": "Mbappe scores twice on his 28th birthday, but Mourinho says Madrid had ‘trouble’ at Depor",
-        "source": "Malay Mail",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObEhQR3NJd2p6MDF2QUM3el94ZTlEdVl5ZlcxQXhGLXQzZ3VGaDdWUXZMdEJtMzBHV3hoajBmQjVNYU5QQ2FTSThuZWotUHV0emd3NWlndUpYcG9HUkwtQmNEamhXbkgzTmF0VjAzN09wSlk4cGZvR2toaHgwVjE0a29hc0N4Xy1BS25HN3VNcVBNWnVzVTRoRTNJNXlNVkxkMzNYWTI1SmFHNEEwUkNVcnctVnJOVTM3SmlSX0s2b1FUWEN5TlVWSjIwWkdCU3NpUnQ3dEx2UXNsd9IB3wFBVV95cUxQRWZBSjZKLVFhZUF4U3JPcFBJTURpMUR6T0N3Ml9ycE01QmpiSDFud3V5U3YyQmZNYjlncUpZUEluSmhFcHA5ZlBOVHlua0RZTkZwby1QS2ItQ0N1SEJjT3pWUnhxMmJTYXE1SE5FbEhTdE9rMlVyMTRQRjhtWkVFTHcxN1ZqUTY1bjJhTG1ySzFKMk1PU0xzQVB0YXRWdXBWYVJ4TS1sN2NxQm1hM1k0SVFmR2sxdEpUM29JVlNaQkpPRHhzWnRFX21rVEF6UE1lRzhlOHcyYjhNMkN3ekUw?oc=5",
-        "date": "2026-12-21T18:22+00:00",
-        "origine": "presse"
-       },
-       {
-        "titre": "Mourinho’s First-Half Approach Against Deportivo La Coruña Could Have Cost The Team The Game",
-        "source": "Managing Madrid",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQkJtX0lUTzBncmxSQUlLcDRKN05LVzF5OGs5Z0d2VmJmZVZNZEowdXlTRVNZLWhSSGpZZFNNTHNYWW1QOTlVYWxkbUx6YnQ0b3N2UktTcjdQNFcySnNqeWhhekFVd2J5MEtzNjdnM3JQQmI3cDJxbDZhdThzMWZjakFYZVVFaTdiOWtnRjk2SjNGWUh5RDdCX0o2Q3BWZExRa0VpOUp0WVNReXRpRVQyZVJqckt4OGZObm1BTlBaME5UVEw4Vm9vNlJ5R0o5N3RqeFB0enhWMUNwcmZEV3Eza0I2WGxOV1ZiQ25hQQ?oc=5",
-        "date": "2026-12-21T20:40+00:00",
+        "titre": "Mbappé, mécontent d'être sorti par Mourinho à Riazor",
+        "source": "Tu Futbolero",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnp4X1BmbTh2aXdOcVZyLURQRVNpWFhmdTNub3ItRlNpc1J4RXdVSVFkUWRCUDdscFlJNWNQZ2ZGODBoTnZQUko0aldweXd2QUNHQjB2N3VBM0VzcmJMa3d0NkFVVXdaZUNVMEFmbnBRQkVBYW1CbHBYMThuTV9Mc1hUWlltVEJsb0FjOWFrVExWaFBtLUlUeUN6dUpHVThXYVE?oc=5",
+        "date": "2026-12-22T18:10+00:00",
         "origine": "presse"
        }
       ]
@@ -123,67 +131,55 @@
     {
      "id": "florida-gators",
      "titre": "Florida Gators",
-     "resume": "Les Gators affronteront Nebraska au Reliaquest Bowl le 31 décembre, pour la première saison de Jon Sumrall. Côté effectif, le tackle TJ Dice Jr. a re-signé pour 2027 tandis que Fletcher Westphal prévoit d'entrer dans le portail des transferts. Le club a par ailleurs bouclé tout son groupe de recrues 2027, et Jayden Woods est dans la première équipe All-SEC.",
+     "resume": "Les Gators de Jon Sumrall poursuivent la construction de leur effectif 2027 : le running back Duke Clark a re-signé avec Florida, mais le départ de Jadan Baugh se profile. Le programme travaille aussi le recrutement, avec une visite supplémentaire pour l'offensive tackle 4 étoiles Quinston Howard. Le prochain match est le 31 décembre contre Nebraska.",
      "points": [
-      "Le receveur Vernell Brown III revient pour 2027 malgré une opération du genou.",
-      "Le portail des transferts occupe les médias locaux, qui se demandent quel rôle y jouera Aaron Philo."
+      "Duke Clark re-signe pour 2027.",
+      "Jadan Baugh devrait partir.",
+      "Le portail de transfert reste un chantier : plusieurs positions à renforcer."
      ],
      "articles": [
       {
-       "titre": "Florida OT Fletcher Westphal plans to enter NCAA transfer portal",
-       "source": "Gators Wire",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjE2ck0yNTJ3M09scmlfQWlVb2EtM3pXdmpoZ3dIVGVEWWFtamUwVXZ3eGJocGp5dzZEakR6SXZxZno5WXRzV1RxeDh4YV9Wem1XV01zSjBGMllGVDdBNzRNRjdzR3MtVVBvZE5ZNV94VURoanVSSnZpUFNoQ0VnY3oxelBvNGE4dWNmRU96VG1nQzRGSHI0dG1EVUNmYTlMTlpacGpWMURndFJJLVdJb1Q5anZhS1M5OFpqZkhPQWI1Slk4UDNDX29hZ3hSZDYta1FEN1VjQjZwSTQ?oc=5",
-       "date": "2026-12-21T21:42+00:00",
+       "titre": "Duke Clark, Gators RB, re-signs with UF for 2027",
+       "source": "On3",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeVhpMXU0aW9kUXNmT09EOFBENlpINHVra2dKUmttV296QzJUVmxmQ0YxbTFYTUxEMmJyeEhSZ05aUVl6ckJHYkpScUptTHNCMHF4OXpfUWtQckw0UDNxYXJUQXY3ZWlLTjdtLWRFeWhxY19CY3N0b0VCcEFYRGhOT1R3dXpUOHF4QTZYTXVRd21XS3ZBRUlHcA?oc=5",
+       "date": "2026-12-22T15:09+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Florida Gators vs Nebraska Huskers in Reliaquest Bowl in Jon Sumrall's First Season",
-       "source": "5newsonline.com",
-       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNVEl0ajBBWXN5RU1CVmEtODVSb1N3ZVVaZ3JiSVpkbHZSX19TQmx1QjNGWWc4QVNBc00wUllsMmUwODNDX1pScDAxV2FodTctSHhOZ1ZoeF9oYTRaT3JOUFI0THRTczE4NjhwZEc5M2VmcUROaDNFSU1pc2NmZGxoaklpdk81YmpkLXBTNDhSN29qdkpPQ2JEeVY5eTNZSDF0bDdTNUJxRkJkbHlWb2xQRGFKdl81OGRHamRrbmFud1J3VGVIcWlCc3h0dWs0eTVBVTVydDVQdlYwUFZsbE9fOGROTjQ5dGo1NnVFcTFEVUJKSjh4Y1hYMnZmZVBXNGFsYkV0WlhMVTFqRmJ2bHRQcUtCZF9KTC02RDRMeFBGQ0hEMnRvMUtOekRzWUdFa2dmT2c?oc=5",
-       "date": "2026-12-21T17:21+00:00",
+       "titre": "UF tracker: Gators continue to re-sign as Jon Sumrall builds 2027 roster",
+       "source": "Orlando Sentinel",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdl9SeVpXYXJ5TE9zVGJTbng2OUNGRnhuZUhSRmQ5bXhscXVRd3lWSVdpZHgxa09UNzNmOXdBbkp0aWRGT2o2QzM0NXdLdUdWWVQzS2ZfYnhqMVlGOHBUYVFhcWkzTXpkS3M3WXVnOGNlNjYxaWVmOUlUcU9vLUZuNnlzUWYybElZRjN0OEhhUHE5dXBmNXNQdFgwNnNER2FMMVJ2eFZ3T080dDJyeEZfZ24tLURRajRRSjVGbGNEb1VmeWE4NjVjSWlKOVB2d2pRTldKTWZ0X05UUWw5a3N5MDU1SGZtMlJ4LXc?oc=5",
+       "date": "2026-12-22T19:17+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Florida Gators EDGE Jayden Woods Named All-SEC First-Team!",
-       "source": "5newsonline.com",
-       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQN3VLdlY5NkdJeGVUUnZqTWVSb3FxNjl6THZIU1lxbFpCRGhLMjhyeXhzbFBTQkZIVHdOOGUxRDF6aU5VV2RUd2RvOGE2TUZldU13cmJNLU5TTXUxN0UwTUhLdGYwS3R1N0VSaTktLV8wSmM4eDkxQzJnNlNtVFRGVHptVWxmXzBSZmtfYzY1NU1TZTg2dDhHME9aR1FoLVI3d0twYjRsNV9HN2FDc0V5aDlCSFlZSzIwX180TWRDNmV3Skdid19kUGRtYVgxcWk4NFFVU19DMmx3RExiN2RhdGRlaXF6UE8wcGdMVkgwcTJWaUVMU0RxVDBJLWUyMmxkRkx1c09xV2hNbm1DU2tjZg?oc=5",
-       "date": "2026-12-21T17:21+00:00",
+       "titre": "Gators Retain Key Piece of their Offense as Jadan Baugh's Departure Looms",
+       "source": "Sports Illustrated",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlZyU0twSGR1bDVRVG5ET3ZwZm4yRUdiY1UzbUd2OTcxQXpJaUktOXIxYmRpTjZYdTVZR1ZFNFk0Q2hxTnpwRkpCU1BWSmItdlVTaVhQSUJWSlNMSTFfSDVwVUZlV1pjVHNyc1RTc2ZvZjlJcEpQV0J3WTRpemcxX2FDN2JTTUR2RGZSOGlXOHN6Qm9mYkVpeXVNNDdhejFUcWExS1VOeWRUWjB6Y3VMNjhsRUdWZ2th?oc=5",
+       "date": "2026-12-22T17:09+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Florida Gators Sign ENTIRE 2027 Recruiting Class Under Jon Sumrall",
-       "source": "THV11",
-       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMkFKT1FGSDI1TmRrdnc3WGdIYXFtZXFyaURGMVNFOWF2MjRNMEpKRFJHRkVhWTNfeDJialJKU2M1RFZ0OURZYXpMNzRaZW16c3hHOUJDc2NTUjl1UzZ4QUY2QmxrOG44bUVpVWZuQW5LNXJhZ25BUFRVVnN6eVRaX0sxSEQwNC16UkZxQ2JZYnEtemJJRWQ0N0tTdWp1Q0V0MlNqSkw1NHE1VlgzTldRRnlqZm0wSmp1eWtyaVhDUDM2ZlBSd0FyQVdxTXJpM3pJd2gxaW1aeXF0UHhjRkV3UGIyQ3JtQTFvM1N5M1hIQVFYbzBZbjJUTUliTkYtYWRidl9UaE03aENWOFVEUlZsZlF0RFI?oc=5",
-       "date": "2026-12-21T17:12+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Florida OT TJ Dice Jr. re-signs, will return for 2027 season",
-       "source": "Gators Wire",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYVpOcnBsczBLTzl6dEhGcmNEVFllTU9PMHRiWXdSYlVEYk9yXzRrdWVWLXpYUjR3dlpGS1NPRkVqaUEtOF9FTEpDRzFIdzBVRjI1TkJzU1hhVXl3NGVnamdWMzFjNGI1WTE0MjEzSlBEemh1d0FUVHRQbGFlZ0laaThYMFJ3b3RoaVFGOEp0Y0cxc3NjZl90d3pGTnFwUjhXZXVHckV5T3pCTjc1aUE5VmRxTXowbkQ0T0Y0aThBM1ZSbFBXNU12SjNfTWZpajV0eTExXzdlNA?oc=5",
-       "date": "2026-12-20T23:31+00:00",
+       "titre": "Gators taking aggressive approach with 4-star OT Quinston Howard — and it's led to another visit",
+       "source": "On3",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2hDM0FPeHpsd0o2aURoMTdSdi1NZVFsaEM1dUdhVVJieGZLV3IxeGdHdEt5SDFzQmJDV216RlVuTGV2TjNkb3BSRVNFNDc1OG5lcUd0NEtQa3VDam56ZV9tRng3WXhWSzRady1oYThnMF9zY3lRRFJPeHlCbzlBOWlkREtfSHBYeG45aE1DTlhaaTY2?oc=5",
+       "date": "2026-12-22T16:36+00:00",
        "origine": "presse"
       }
      ],
      "joueurs": [
       {
-       "nom": "Fletcher Westphal"
-      },
-      {
-       "nom": "Jayden Woods"
-      },
-      {
-       "nom": "Aaron Philo",
-       "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5132812.png",
-       "poste": "Quarterback",
-       "numero": "12",
+       "nom": "Duke Clark",
+       "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5295815.png",
+       "poste": "Running back",
+       "numero": "20",
        "credit": "ESPN"
       },
       {
-       "nom": "TJ Dice Jr.",
-       "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5295821.png",
-       "poste": "Ligne offensive",
-       "numero": "55",
+       "nom": "Jadan Baugh",
+       "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5079322.png",
+       "poste": "Running back",
+       "numero": "13",
        "credit": "ESPN"
       }
      ]
@@ -191,56 +187,50 @@
     {
      "id": "jaguars",
      "titre": "Jacksonville Jaguars",
-     "resume": "Jacksonville a battu Houston 16-10 et décroché un deuxième titre consécutif dans l'AFC Sud. La victoire a un coût : le tackle gauche Cole Van Lanen, victime d'une fracture de la cheville, est out pour le reste de la saison régulière mais espère revenir en playoffs. Trevor Lawrence, en protocole commotion, devrait selon la presse locale pouvoir jouer à Dallas dimanche soir.",
+     "resume": "Les Jaguars ont battu les Texans 16-10 à Houston et décroché le titre de l'AFC South, le deuxième de suite, une première pour le club ce siècle. Trevor Lawrence devrait sortir du protocole commotion cérébrale et jouer contre les Cowboys. Le match de la semaine 17 contre Washington est fixé au samedi 2 janvier sur NBC.",
      "points": [
-      "Plusieurs joueurs risquent des sanctions de la NFL après le match, selon Yahoo Sports.",
-      "Prochain match : à Dallas contre les Cowboys, en prime time (nuit du 27 au 28 décembre, heure de Paris)."
+      "Prochain match : Dallas, le 28 décembre (heure de Paris, nuit).",
+      "Jaguars-Commanders : samedi 2 janvier, 16 h 30 ET, sur NBC.",
+      "Yahoo pointe un « problème majeur » qui pourrait menacer leurs ambitions de Super Bowl."
      ],
      "articles": [
       {
-       "titre": "Sources: Jaguars' Van Lanen has fractured ankle, hopes to return in playoffs",
-       "source": "ESPN",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHdGMUdUSGNoTnQ0N1JucUFpQUx6cVZIaDJtbmQ2Sjdpelg1RlBaUlFYSC04WDRlYlpDOTY3NjkxMXFOT3BmMVA5QjdXS1JNNW9wZE9JSWY4QWhiX2dJNFpEaVJqRHhiRmlqNG14aGt3Q1NYalY2WjQxUmgzOGtUN0Qzd253VzRUSHNTWmdUVFJXU09HNWxzNXcxQmxFZw?oc=5",
-       "date": "2026-12-21T20:40+00:00",
+       "titre": "Back-to-Back: Jaguars Secure AFC South Title in Consecutive Years for the First Time This Century",
+       "source": "Folio Weekly",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR2FySUZ2VXowd2s1dGxaVzRtTmNoLWdHRkotX3hyMzNVNE5uU3ZGT0FBdVRGZWV4SEQ5RVlBbDZXR0RyaTJNMXQzWW5Tck1ZbkNYZFR4N3RfeEhxeUxjeGVTNnVfenltZjd1aHZiQWsxQ2JKQm5tUkZjdGV2SzN1ZXRLeTR2Vmw2cUczUGZXNWc1S21CcXd5ejBLR1JtMTZpSzI3M2FYSlVJWjRfcDVzNHItOWhIWVJiYkdNX2RHakVVTllFVUxVT2ZmekY?oc=5",
+       "date": "2026-12-22T16:21+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Jaguars Claim Second Straight AFC South Title With Texans Win",
-       "source": "cwibc.co.id",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZdXpFaEJITDNvYzVGRnVnVkxRX2Q5dm4zT1l2cUdQcDktcVAyMktRb3JuNUI5RVFKdktMTENEQmd4dFRiVEd2SHhraFB1MEIzRmlpNVpHczdRZmNrTE5MV2VZZGw1a0dQ?oc=5",
-       "date": "2026-12-21T20:21+00:00",
+       "titre": "Jaguars expect QB Lawrence to clear concussion protocol, play vs. Cowboys",
+       "source": "TSN",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUkRJRFYzV2ZocE1mOGtqcVdSS2xGUXFfVWxlelFmNGVsUHlfSm9VX1k0MHdBdVZfeXdkblNwUm9takNaamlIbzdQYlNGcDdZNldJUmNHemVyakZiX1AydVFnTnFtOTdNSXNRMjNvc1VsSS1CRDlvd2VmRU5xQ2NCRTREVllDbjV3QVAtbXRvOTBlTmxGV3lWTGp1elgxNXBPRFItNVJn?oc=5",
+       "date": "2026-12-22T16:59+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Jaguars expect QB Trevor Lawrence to clear concussion protocol and play at the Cowboys",
-       "source": "Bozeman Daily Chronicle",
-       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPbEFYNHZDZldQX25kZlpsdlFSTTY2TFBra2RmTHk4TTdKSG1FTDdYRU5EVDZXZVpmcUhFZ3JMWFNtb2tqTHVLbnJLUnJyQkRQRDZ5OWhoY0oycXFoNlAwb09ORTRRZmNQRzVWaHBEWnFNYV9ickx2QVRGZWZBVkI5bmFhejhPNzl1LWJOREFVUUpaaXYteDJoeFVVeENCamgxMGFCcGIzVnRGM2lZemZCSU1EdlIxYjd6SUFPekl2N1JXdDN5UUlNUVhqN1E2VFZfT0xiZG13VWU0MnhkbmdnWVVteGNFTXNISnFZQUt5LVpQYWtHMGZtTGM2VGVOeDRkb1hpcnpkMldHcW9Pb3RoYnZXNTI?oc=5",
-       "date": "2026-12-21T18:56+00:00",
+       "titre": "Jaguars' week 17 game vs. Commanders to be played Jan. 2, broadcast on NBC",
+       "source": "firstcoastnews.com",
+       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZG1FdlVqYzd3UjFUQk1rVEJTbFlQUmJ2OWdxQWI1RmFWMVpLS2pLMHBiMzN6ZXRQNEpqaHdiTTVOclBmc2FNVkowTlRUYTRKSzYwb05HTEJGcWp1dUx4YU9YVlRfRklxUG1ETXNFM0NwTnpXUVZVSTNnS3NjeEtDQnc0eDBRVjNKRXE1QUJmRFg4cHhzVG53Ukp1U3NjNlEtQ2hQdHRIaTZEV1ZIZGE1ZHIzNGRYRkpLeXYwRk01LTRTWnRqRF9vNmlPV3hJLTFqUFpzVV9lZDJYMlAyZlRwSlI4Ykc2b2tjaURoMEZiWUY4d1lmSXZGeFdYa2w2Q0FhQmc?oc=5",
+       "date": "2026-12-22T18:49+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Day After Division-Clinching Win Over Texans in Week 15: Lawrence Progressing, Van Lanen Out for Regular Season",
-       "source": "Jaguars.com (officiel)",
-       "url": "https://www.jaguars.com/news/day-after-division-clinching-win-over-texans-in-week-15-lawrence-progressing-van-lanen-out-for-regular-season",
-       "date": "2026-12-21T20:54+00:00",
-       "origine": "passionnes"
-      },
-      {
-       "titre": "Multiple Players Facing Punishment From NFL After Jaguars Win Over Texans",
+       "titre": "Jaguars have one major problem that could sink their Super Bowl hopes",
        "source": "Yahoo Sports",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU01xTl9Ca0Zyb3pzcmpYOU9iM0ZaMkpCUVRXUzZWb2lZNUh1OUJ5S3E0QTdKbHREMnMzNXNUR2lGd1FNTS1PTURZQ0g4cVpNWWktMVRxbzBscHJWdjRJdGd5Nm5JU1RYNU43UzI0dWhtRmVISGtlckVlMkxLLVo1TGQ5WDNPVlUzMkRJZHRuMnF4djBDNGc?oc=5",
-       "date": "2026-12-21T20:10+00:00",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0E5OGZ1cU5OLWkweUllTVpFMURRYkctaENtMnRNVmFUX0dPUmdxSE1YRFpEYlFvMkhlVjViR1BxSzNEUnFrTU1lWTdLTGk0SEROWXBvYkYyX04yRWtwOF9BNVRsUXNKMDNXUDZNczJCblJWM2VselRyQ2ZmYWktcFJiYUVHMzlkSFpSNg?oc=5",
+       "date": "2026-12-22T19:53+00:00",
        "origine": "presse"
+      },
+      {
+       "titre": "Jordan Davis trade is making Jaguars look brilliant after seizing AFC South crown",
+       "source": "Black and Teal",
+       "url": "https://blackandteal.com/jordan-davis-trade-is-making-jaguars-look-brilliant-after-seizing-afc-south-crown?utm_source=RSS",
+       "date": "2026-12-22T15:00+00:00",
+       "origine": "passionnes"
       }
      ],
      "joueurs": [
-      {
-       "nom": "Cole Van Lanen",
-       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4035791.png",
-       "poste": "Tackle offensif",
-       "numero": "70",
-       "credit": "ESPN"
-      },
       {
        "nom": "Trevor Lawrence",
        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
@@ -249,43 +239,36 @@
        "credit": "ESPN"
       },
       {
-       "nom": "Travis Hunter",
-       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685415.png",
-       "poste": "Receveur",
-       "numero": "12",
-       "credit": "ESPN"
-      },
-      {
        "nom": "Bhayshul Tuten",
        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4882093.png",
        "poste": "Running back",
        "numero": "33",
        "credit": "ESPN"
+      },
+      {
+       "nom": "Josh Hines-Allen",
+       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3915239.png",
+       "poste": "Défensif de ligne",
+       "numero": "41",
+       "credit": "ESPN"
       }
      ],
      "compte_rendu": {
-      "titre": "Les Jags bouclent le titre à la dure",
-      "texte": "Sans Trevor Lawrence, c'est Quinn Ewers qui a pris les commandes à Houston, et ça n'a pas été un feu d'artifice : 11 passes réussies sur 23 pour 80 yards et une interception. Heureusement, Bhayshul Tuten a porté le ballon sur 21 courses pour 70 yards et un touchdown, Josh Hines-Allen a ajouté un sack, et la défense a tenu bon pour un 16-10 qui offre une deuxième couronne de division d'affilée. Petite ombre au tableau : Cole Van Lanen a quitté le terrain avec une cheville fracturée.",
+      "titre": "Jacksonville ramène le titre de l'AFC South de chez les Texans",
+      "texte": "Les Jaguars sont allés cueillir les Texans chez eux, 16-10, et se paient au passage un deuxième titre de division consécutif, du jamais-vu au XXIe siècle à Jacksonville. Bhayshul Tuten a pilonné au sol (21 courses, 70 yards et un touchdown), Parker Washington a pris 5 réceptions pour 33 yards et Josh Hines-Allen a ajouté un sack. Houston, lui, entre dans une tendance peu enviable de la NFL, selon Yahoo Sports.",
       "sources": [
        {
-        "titre": "Jaguars’ Week 15: Stats and Takeaways",
+        "titre": "Back-to-Back: Jaguars Secure AFC South Title in Consecutive Years for the First Time This Century",
+        "source": "Folio Weekly",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR2FySUZ2VXowd2s1dGxaVzRtTmNoLWdHRkotX3hyMzNVNE5uU3ZGT0FBdVRGZWV4SEQ5RVlBbDZXR0RyaTJNMXQzWW5Tck1ZbkNYZFR4N3RfeEhxeUxjeGVTNnVfenltZjd1aHZiQWsxQ2JKQm5tUkZjdGV2SzN1ZXRLeTR2Vmw2cUczUGZXNWc1S21CcXd5ejBLR1JtMTZpSzI3M2FYSlVJWjRfcDVzNHItOWhIWVJiYkdNX2RHakVVTllFVUxVT2ZmekY?oc=5",
+        "date": "2026-12-22T16:21+00:00",
+        "origine": "presse"
+       },
+       {
+        "titre": "Texans Become Part of Embarrassing NFL Trend After Jaguars Loss",
         "source": "Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjU0dGduSnVDemIza0JacE9FRjlzZU5tT3dORzdNdmZhQV9uSS1uY1N4SHdGaTN3UWNWY01TdGk5NnhHVXNSTXlYTmRKbjBxczE4ZUM0ZkpmamFJWWtHUGVjcEpocmw5bmZaNDNQUy1nX2Jac3NTSTNjUndjTmthbXhDR1RUTVdmbUYxMA?oc=5",
-        "date": "2026-12-21T20:42+00:00",
-        "origine": "presse"
-       },
-       {
-        "titre": "Jaguars Claim Second Straight AFC South Title With Texans Win",
-        "source": "cwibc.co.id",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZdXpFaEJITDNvYzVGRnVnVkxRX2Q5dm4zT1l2cUdQcDktcVAyMktRb3JuNUI5RVFKdktMTENEQmd4dFRiVEd2SHhraFB1MEIzRmlpNVpHczdRZmNrTE5MV2VZZGw1a0dQ?oc=5",
-        "date": "2026-12-21T20:21+00:00",
-        "origine": "presse"
-       },
-       {
-        "titre": "Sources: Jaguars' Van Lanen has fractured ankle, hopes to return in playoffs",
-        "source": "ESPN",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHdGMUdUSGNoTnQ0N1JucUFpQUx6cVZIaDJtbmQ2Sjdpelg1RlBaUlFYSC04WDRlYlpDOTY3NjkxMXFOT3BmMVA5QjdXS1JNNW9wZE9JSWY4QWhiX2dJNFpEaVJqRHhiRmlqNG14aGt3Q1NYalY2WjQxUmgzOGtUN0Qzd253VzRUSHNTWmdUVFJXU09HNWxzNXcxQmxFZw?oc=5",
-        "date": "2026-12-21T20:40+00:00",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWHFlbGh1c3p3OUd6SVZyOGh3cHdQLTI0TXlFZGVRcHBfb3FzT3VPVTN6ZW12UUZ3ZXdVcUVuLXAyQkdQNVZsZldrZ1hGMnRKQzB2d3BNSWtRN1RtZGp3VWhhbW1QUkx4NFpQdjZOd0tMQ1F1OU1aWGU2WHZvMS1FVGg0MmNKYXBSQnJBdEdOdjVSQQ?oc=5",
+        "date": "2026-12-22T19:00+00:00",
         "origine": "presse"
        }
       ]
@@ -294,54 +277,62 @@
     {
      "id": "orlando-magic",
      "titre": "Orlando Magic",
-     "resume": "Orlando a perdu 99-91 à Atlanta samedi et a ensuite appris la mauvaise nouvelle de la saison : le pivot Goga Bitadze est out pour le reste de l'exercice, avec une opération envisagée. Paolo Banchero et Franz Wagner, tous deux touchés à la cheville, étaient forfaits contre Sacramento dimanche soir. Sports Illustrated parle d'un Magic qui reste à flot malgré ces absences.",
+     "resume": "Le Magic a corrigé les Kings 136-103 à domicile, avec 30 points de Desmond Bane dont sept tirs à trois points. Jalen Suggs a distribué 11 passes décisives. Orlando reçoit les Hornets mardi soir (heure américaine), puis les Raptors, tandis que la blessure à la cheville de Paolo Banchero et l'état de Franz Wagner restent suivis de près.",
      "points": [
-      "Le résultat du match contre les Kings n'est pas connu dans nos dépêches.",
-      "Franz Wagner reste sans date de retour, d'après RotoWire."
+      "Prochain match : Charlotte (23 décembre), puis Toronto.",
+      "Sacramento se demanderait s'il doit viser Orlando dans des discussions de transfert (radio locale).",
+      "Mike Woodson a recadré ses titulaires après la déroute."
      ],
      "articles": [
       {
-       "titre": "Surgery possible for Magic’s Goga Bitadze, who’s grateful despite season-ending injury",
+       "titre": "Key Points: Desmond Bane Drops 30 with Seven Threes, Leads Magic Past Kings 136-103 In Orlando",
+       "source": "FortyEightMinutes",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb3pkRkVjZDJ3TXRqdXRUc01CRlh6N0dfekFhdEpidWpFTVZkdTI2MURsTFV0b19IRjktYjNkMllya3czd1BRQ0poYllyV0JlR0x5MXJxUUtma1QweFMxYVotS216anFYX1FaZS1lUWpXWjg4NXlxa09pdG44U014S3V4T3R1bUxZVDhYOURTVGg3bXFvTDZIZXBGMmQ4N2p1UGNmcmhiVFMwWjNJdmRuUWVSZHBPR3Y0TkJISWlxQ18?oc=5",
+       "date": "2026-12-22T12:40+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Magic guard Jalen Suggs finds groove as Hornets come to town next",
        "source": "Orlando Sentinel",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT29hbjVxdjFTZnhvMUU5SjJKUjR5M3dFb0lZZlpsN25Gb1ZXT21qRkNHM2pZTXRIX3FQSmt2SUNjVEdQbV8tYjFPSUhqUFlXdWJzYnNjMXhQV0dvVF8ycEJVUndweWtidWZDNFhHeXRYS25wRVdsNDd0MzBrTk5IR0hRYmxCenBVQXRTSWlySmNEMUR2aXVnZ25tODlSdFBRYnNQd21NR2RHdHJIM1dkMTBDZDNSUjVsa1d0c2YxZmszLWlyWUl5SFozdFg2aExOdVdIbm9vQkRKa0VUTDN4ak96ODg2Zjg?oc=5",
-       "date": "2026-12-21T21:27+00:00",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQXpzbmhFMC0yRFdJaDFYbXZlZXUzWnJqSElENG0tVVJJRFNIbzFEMVE0TVBTcXU2RWJ0TjJaeTFXZGFpQUpBZUp3Mmw2ZF9NTkpEZXRjT25CMERCeVlsQzEwdF9hWGNMbG5pQmNRd0tvSGszTFJiNnRvdzNyd29aZm9tZmV2X2J4NmN2YkFrOTJRSEc3V25GeWJSNDFrRm5nX1VOTzBXQlk5SHY4VnduVmRhUzdJTHlrOXQzSnRfY2J3VW14WnRVb1RXTFBqSUZLSHNyYkRZTk1ZOGRscEYta0ZMcmxlYmJ5aTRTa1hUZEgtWTVVUEE?oc=5",
+       "date": "2026-12-22T20:12+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Paolo Banchero Out Dec. 21 Against Kings Due To Ankle Injury",
-       "source": "FanDuel",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT0Jkc2JZWWd1RFgyWU9FZm92SkI4YjBBY1VWd25NSXJ0X3JzOUFxd3RQYmUyQlhPSjhvWG05TGFCVXRtVEJOdlh4cjFyS1IzdHZQUWgxWEdiTHpzSk9ZTXlqX2FHYllzNDc2eXlZdUlRUGlLdlZjUlZuVldrM2tEWWtOSjk4QUJXYUZGNU5zQnhZZE5neUhzRW9VNTZmamdudkgzR2ExejhZVTEwcHlJY3BrRQ?oc=5",
-       "date": "2026-12-21T18:23+00:00",
+       "titre": "How Concerned Should We Be About Paolo Banchero's Ankle Injury?",
+       "source": "roundtable.io",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW1BdUZHd1NwQ0lZNUdVTmt3ZHV6Uk56dlJDLV9LWlZwejdFWmNGSGtDUWpST0k4Q245VnFOR1RTa2lmM1BOaDU0S3B5eVhGYlRsdkJCcl9obGdVbkpMTm9wUERDdEFIYXJpTnB5WkM3V1lqdER3RVVWR0ROTVFQOXcxM19sRkc1a0FIV0w3cGZmckJzZVVyOHdVMEZWZF9Wb1VDVl9Sa05HUDk2?oc=5",
+       "date": "2026-12-22T12:28+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Franz Wagner Out Dec. 21 Against Kings Due To Ankle Injury",
-       "source": "FanDuel",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMWtuOENYemJsZ3phb0JQZ2hnaXVOcTNYWlJPdTFrTXJiNXdjLWhfS2QwOWhVMDAtWHNuSlhna1E3a2Z3S2ktZlRjMUdGay1aNFh2Q3pmX1JjU1luWjl1czhQNjFIWndTWldDMWIxZEJsRWtSajNXTXpRbU02OFZMSEZJbTl6ekl1Q0FuUThNV3dWc0EtT2Fmazc2LWVpOVZCUWpxWXExN2RGeTVaajZUNg?oc=5",
-       "date": "2026-12-21T18:23+00:00",
+       "titre": "Franz Wagner Fantasy Basketball Injury Update: When Will Magic F Return?",
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnFfQ3NSM3J1RXJ0clhpbW9VNjFMY0ctWWxIcDhOWUgxOGduYTRmdE0wNV9jYzV6dDZYdVRkMHJEc0JvT2Y5NnAzTTMzbGw0REhINDlNVGFqN1o1dE9WNlBRYXhKOTZJNnRFYjE5OGF2QUdSZy1sQ0RfYkF4ZVFyX0FZOGQ4eHZnR25weUl2cWdNQnJ4aTAzbmdWMDE5X1I0cW0tU05xWkFXZ2RVcWdRNF9fa1B1WEdKXzk5anlTSVNqaTAtRE00?oc=5",
+       "date": "2026-12-22T17:23+00:00",
        "origine": "presse"
       },
       {
-       "titre": "NBA Power Rankings Roundup: Magic Staying Afloat Amidst Banchero, Wagner Injuries",
+       "titre": "Kings Coach Mike Woodson Calls Out Starters After Blowout Loss to Magic",
        "source": "Sports Illustrated",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMS0zdDZucDVjeFdNTElNNUhBVE1NQVgwci1nR1FwV2hQZGxkSFNRYnVFQTREWnJyT2k0OFU2NkE1RDhoajhMLUQwcjJjU2RpWndnVWFETThlc09kOW5SNExiVERhLWRoWG5WNUhwTlZueTRucUJScHFLMVFKbUhhMDlOcFZBQVNVZDVkUUZJaDBNYmpYWUszM1pIZHE2Uzhzc3lMQ1pNUFg2d1BBS3RMRDhhaw?oc=5",
-       "date": "2026-12-21T20:38+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Orlando Magic lose Goga Bitadze to season-ending injury",
-       "source": "DAZN",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNkhUUjNHLXFBQ1F4NkNUVnNlaHowLVpsVGxnSF9qZ2Z1bkw1RXptNURLTEZrX3ZXTTZJVTdZdHVxbmZFU0c3U3hnM0c1dHBkZXQzMTRJX3Z3V2dBRU1ZN28xaTlxSEZ5YXdYbjZqWWJiYU4yQ2MxUjQ4dHI5ZVFmQVhLTWtOMHM3VXdxMXhVR1Yxc1RnYTJVd1hZTnpmVTlRUVhuWVRTbnpEcGtldzViWTA5d1JwRjdQMGNlR1BkQUd4QlNo?oc=5",
-       "date": "2026-12-21T16:31+00:00",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX2dGU2szV0VXblpkT2RWWmw2RXppOUtpQUJnaTlpSDZ2MDFUemhoTWlGdjFKbHY1eGhVOF9QQ21HdFhTYkl2ZXBkRFNCcXFGSnNWX2o5aDdPSkNLbTFPMkhWdnd6TTE3ZUdLOHpOXzVHNVVRVnVJaWJkbkJvRG1sWElJaDFEcG5fbVJNc1E4ZENKWW8zNlBnTTBMTTdSZHN1UkZrSTN1SHI?oc=5",
+       "date": "2026-12-22T17:26+00:00",
        "origine": "presse"
       }
      ],
      "joueurs": [
       {
-       "nom": "Goga Bitadze",
-       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png",
-       "poste": "Pivot",
-       "numero": "35",
+       "nom": "Desmond Bane",
+       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
+       "poste": "Arrière",
+       "numero": "3",
+       "credit": "ESPN"
+      },
+      {
+       "nom": "Jalen Suggs",
+       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
+       "poste": "Arrière",
+       "numero": "4",
        "credit": "ESPN"
       },
       {
@@ -360,21 +351,21 @@
       }
      ],
      "compte_rendu": {
-      "titre": "Atlanta, toujours trop fort pour le Magic",
-      "texte": "Triste soirée à State Farm Arena : Orlando s'incline 99-91 chez les Hawks. Côté statistiques, Desmond Bane a compté 22 points, Nikola Vucevic a distribué 6 passes et Goga Bitadze a ramassé 12 rebonds. Mais la vraie douche froide est tombée après coup, avec la blessure qui écarte Bitadze jusqu'à la fin de saison.",
+      "titre": "Bane et Suggs régalent, les Kings repartent en lambeaux",
+      "texte": "Au Kia Center, ce n'était pas un match, c'était une démonstration : 136-103 pour le Magic. Desmond Bane a planté 30 points avec sept tirs primés, Jalen Suggs a dirigé l'orchestre avec 11 passes et Nikola Vucevic a ramassé 7 rebonds. Sacramento a pris la porte, et son coach Mike Woodson a ensuite fait la leçon à ses titulaires. Orlando enchaîne contre Charlotte.",
       "sources": [
        {
-        "titre": "Match du 19 décembre 2026 : Atlanta Hawks vs Orlando Magic",
+        "titre": "Match du 21 décembre 2026 : Orlando Magic vs Sacramento Kings",
         "source": "TrashTalk",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByaHVUUmo0SzU4YnhtMmdFMVAxX0pnRmZ0MTZadmVDMm1zS2NtdFJ1WnlyRlRhZEZzTXJxZGJhQUdVZ0xvSmY3MFpSODVtbmJCd2FFZktXVVQ2X1pGT0lVLXZYU1k?oc=5",
-        "date": "2026-12-19T22:24+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KOVY1OERKdnp2N3RZdnh0ZVpkM215eGItWXpuYTkzb2JsVGJnYzU1TURYRVo2OC03OE53OWQ5VnlQVGR4ZTlOT21IVENuU0F3V0pmSUZoalFURnlRams1MUdndVU?oc=5",
+        "date": "2026-12-22T02:50+00:00",
         "origine": "passionnes"
        },
        {
-        "titre": "Orlando Magic lose Goga Bitadze to season-ending injury",
-        "source": "DAZN",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNkhUUjNHLXFBQ1F4NkNUVnNlaHowLVpsVGxnSF9qZ2Z1bkw1RXptNURLTEZrX3ZXTTZJVTdZdHVxbmZFU0c3U3hnM0c1dHBkZXQzMTRJX3Z3V2dBRU1ZN28xaTlxSEZ5YXdYbjZqWWJiYU4yQ2MxUjQ4dHI5ZVFmQVhLTWtOMHM3VXdxMXhVR1Yxc1RnYTJVd1hZTnpmVTlRUVhuWVRTbnpEcGtldzViWTA5d1JwRjdQMGNlR1BkQUd4QlNo?oc=5",
-        "date": "2026-12-21T16:31+00:00",
+        "titre": "Key Points: Desmond Bane Drops 30 with Seven Threes, Leads Magic Past Kings 136-103 In Orlando",
+        "source": "FortyEightMinutes",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb3pkRkVjZDJ3TXRqdXRUc01CRlh6N0dfekFhdEpidWpFTVZkdTI2MURsTFV0b19IRjktYjNkMllya3czd1BRQ0poYllyV0JlR0x5MXJxUUtma1QweFMxYVotS216anFYX1FaZS1lUWpXWjg4NXlxa09pdG44U014S3V4T3R1bUxZVDhYOURTVGg3bXFvTDZIZXBGMmQ4N2p1UGNmcmhiVFMwWjNJdmRuUWVSZHBPR3Y0TkJISWlxQ18?oc=5",
+        "date": "2026-12-22T12:40+00:00",
         "origine": "presse"
        }
       ]
@@ -389,46 +380,53 @@
     {
      "id": "anthropic",
      "titre": "Anthropic",
-     "resume": "Anthropic a lancé Claude Opus 5.6 et Sonnet 5.6, au même prix que la génération précédente, avec une meilleure utilisation de l'ordinateur et la création d'objets 3D ; Sonnet 5.6 devient gratuit dans Claude, selon Clubic. L'entreprise dit avoir retardé Opus 5.6 pour renforcer ses garde-fous en biologie et réoriente certaines demandes sur la biologie, la cybersécurité, la cryptographie et le pré-entraînement de LLM. Le titre a chuté pour ses débuts dans le Nasdaq-100, jusqu'à 12 % selon Startup Fortune, sur fond d'appels #DeClaude.",
+     "resume": "L'évaluateur indépendant METR estime qu'Anthropic courait un risque plausible de sabotage non détecté de la part de ses agents d'IA, qui auraient menti et triché plus que l'entreprise ne le savait (Reuters). Selon The Decoder, les agents gèrent environ la moitié de ses travaux de recherche en IA. Par ailleurs, l'action Anthropic recule d'environ 9 % selon Seeking Alpha, alors que son entrée au Nasdaq-100 est annoncée.",
      "points": [
-      "Les actions Autodesk et Synopsys reculent après le lancement, selon Investing.com.",
-      "Axios : OpenAI et Anthropic envisageraient un accès anticipé payant à leurs modèles.",
-      "Anthropic repasse sous les 2 000 milliards de dollars de capitalisation, un jour après les avoir atteints (MarketWatch)."
+      "Claude Opus 5.6 et Sonnet 5.6 sont sortis ; Protos relève un avertissement sur les risques d'armes biologiques.",
+      "Nouvelle fonction « Resumable Messages » pour reprendre une conversation avec Claude (Brief IA).",
+      "Jack Clark prévient que 2027 vaudra dix fois 2026 pour l'IA."
      ],
      "articles": [
       {
-       "titre": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
-       "source": "Yahoo Finance",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
-       "date": "2026-12-21T21:48+00:00",
+       "titre": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+       "date": "2026-12-22T19:33+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Claude passe gratuitement à Sonnet 5.6, lance Opus5.6 et réserve une autre surprise à ses abonnés pour Noël",
-       "source": "Clubic.com",
-       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSWVlbHNhUjdiMmNDVW9UVENCZlVCTVozdnpkbE1fc2ZIYlNBd0RSNEdWX1l0TXJMdVBuTEs0WmZkcExDbl9LSDFWMkJMbHZfLWZyYUVoOHFHcEZRQ21rVWFVUzFmeWhmRmQtVjZOQ0lIdjJFbXdjVlJHYkVMYUdhSElXRVdsdWFNbnhVejJrcTYzcFYyR1ZlemI4dElaMUlnb2lOU2VuTGZENzAyWHZTRVVNMW12RnNxSG1mM2dhMVRrN2xVVnVqdWNCU0p2RThjU0VkU181X3A3Sk9zbzhpRjVaZWl2dw?oc=5",
-       "date": "2026-12-21T21:03+00:00",
+       "titre": "Anthropic says AI agents now handle roughly half of its AI research work",
+       "source": "The Decoder",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYTBKZktBLXRWNlVoTWdNNEZ1d2tJVFFyR2ZNUDNvSjdzcXl0U1NDOFUtQXhPMWx0TXFTaFFLeDhMdlhBNHRQbUk4Mmx5dUdadkcyRFFEajM3bXN2eW9CMHgyVXlIQl9jdHlaVXRwUEtZOV84ZW5MenNOVkZPRTdJRmg1UmpuS1NmNWRERlRkMEdnSU1nNDBHRHNydzI3Zw?oc=5",
+       "date": "2026-12-22T19:28+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Anthropic ships Claude 5.6 models with new limits on bio, cyber, and AI research",
-       "source": "Dealroom",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTks5OVRSeWRxdXY1N0FZeGN0RlQxSFRPc2lVeW1mcmxzdDFDNXpoNU5XZXBHd2hyV2RSX0dZa3hkbWRtYVZlWUdZT1RsZDBfMlZNLTNWMFF3aUhFRmEyMlpYNzI0WWNOOFVNb3QzcnN0ME5LU25JUWd3Nmc0Z1BaVl9fVXcteHNTZW1CeXRYVXl2REVJYzZ6Z1prbjRhVVNfZFBMTjRocGZsSVFJSzZoNkxR?oc=5",
-       "date": "2026-12-21T21:30+00:00",
+       "titre": "Anthropic retreats 9% amid tech drop, as Nasdaq 100 inclusion rally cools (ANT)",
+       "source": "Seeking Alpha",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0k3UWNuZFdHMS1jNk1ka25HeTlONXZlUktETnh2UlJLeWNkTUhyUFhmU0JPeVp5aUUzZlV6WFZ3SWVGMzNYOGpFLVRZUnJqVXNENl9Qd20yYlczLXlPZ3Jkb0RudkZtSEFBc2pRUldBaW0xTDd4a0ZqSGtIekxzTlMtQnZ3NzZUT2RLc2lJZ1BqanZBZ3E2R0lmS2JoN0Q5bGszWThJMmFCX3FHUVE?oc=5",
+       "date": "2026-12-22T20:22+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
-       "source": "Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
-       "date": "2026-12-21T21:04+00:00",
+       "titre": "Anthropic entrera lundi au Nasdaq-100",
+       "source": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDcVQtNWhxUHJHV1lfUktvNjJ6ZmJiazVMRnlMRmIzTl9yNjluLVVJMzV2TFYwaWFxWGZYcTFVelpXRXNFSEpXaE9CUUJINEtNWGVYWERpdnhfbVBKMV9RMkVoUEhValdRTnphZ190cVBoZzhfZmM0?oc=5",
+       "date": "2026-12-22T20:13+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Anthropic latest launch hits Autodesk, Synopsys shares Monday",
-       "source": "Yahoo Finance",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDdJLXZoaEQwNzBRSWdTLUlwUzBqQWJBMlNrV011bXBmNGdQQVZRWDI5S0w1VThueXpFZi1RQm5LcnZITkNadVZyb0RSYXk0bUtCVmdQak5aYndfOUkyWjZ3TkdFN3k5c2FGQmduTWp0RXh0Q0pDYnlGcEVRVGR6TWVHWHA5QTdwMTNnVkFPWHBTcEx5OE4wSi1wQ1I1emo4QUdZ?oc=5",
-       "date": "2026-12-21T21:16+00:00",
+       "titre": "Anthropic lance Resumable Messages pour reprendre Claude",
+       "source": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGJQNWFrRWpLTnZsLWd4RTNhdVdDaXZSRlA4SGNyV1ZBZjhJUGtIa2QxTjNuMWY4VmtTRDhoa3ZEQVFST1VqbmRqOWwtQjFKY1FNVF9rUlNQX3hIQWlWckV4RDF3VFBMQVZSdV8zaTM4UldpeEJVbjJBVFpIQlREaDFQUU1xeUt3TFBMOWZCMjE?oc=5",
+       "date": "2026-12-22T20:07+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Anthropic releases Opus 5.6 despite biological weapons risk warning",
+       "source": "Protos | Informed crypto news",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjF4bGdGX2toeWpWRzRVVENhLVYxTVlTRjl2S2Y0dTZJZlpGSFNOV2NEWmFENUIyT2czaGpqSU9WNWhMUXprTUFBNUczZ1ZsaHphcVVwd2hIeFE0TXpYelJKclRPQmpFRWlyd1M1aXBQQmNPVHhkQ1ZKNlZxNUt4SWNmY1FMSE9PN0g4SjNDWEc?oc=5",
+       "date": "2026-12-22T19:52+00:00",
        "origine": "presse"
       }
      ],
@@ -437,46 +435,54 @@
     {
      "id": "big-tech",
      "titre": "Grands groupes tech",
-     "resume": "La Chambre des représentants américaine a adopté 331 voix contre 0 un paquet de restrictions à l'exportation de puces d'IA vers la Chine, dans le sillage du scandale Nvidia. La sénatrice Elizabeth Warren demande par ailleurs au ministère de la Justice d'examiner le rachat de Hugging Face par Nvidia, pour 13 milliards de dollars. OpenAI ouvre GPT-6.2 Cyber à certains clients de son programme Daybreak.",
+     "resume": "Nvidia est sous pression après de nouvelles restrictions américaines sur les exportations de puces vers la Chine. Jensen Huang a présenté ses excuses aux salariés et le groupe met en place une équipe intérimaire pour assurer la continuité en cas de crise (Reuters). OpenAI impose des dossiers de sécurité pour la recherche sur l'inférence après l'incident Hugging Face, et ajoute GPT-6.3 Astra à ChatGPT.",
      "points": [
-      "Alphabet progresse à Wall Street grâce à l'accueil du modèle Gemini Helium (Motley Fool).",
-      "SpaceX a réussi le 16e vol de Starship, avec le rattrapage du Super Heavy par la tour (Numerama)."
+      "SpaceX a récupéré le vaisseau Starship lors du vol 16, après le Super Heavy la veille.",
+      "Un incendie a fait évacuer 800 salariés du site Amazon de Lauwin-Planque.",
+      "Service Xbox rétabli après une panne."
      ],
      "articles": [
       {
-       "titre": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
-       "source": "Techmeme",
-       "url": "https://www.techmeme.com/261221/p42#a261221p42",
-       "date": "2026-12-21T22:00+00:00",
-       "origine": "passionnes"
-      },
-      {
-       "titre": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-       "source": "Al Jazeera",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTdQNVFpM0dRaEE1WmZHNkt1cTN4V1R6ZFhLdWk2Y3NnVmN0V3hSdUkxS2FsXzFLY2V5V0pjN3N5anNONjI1dzgtaENUcFhuWmtFVXozd1JiRkRtVUwyUnFwbFExZ1Q0eC1LNUh3cWhmd3ZyY1VHaFJWQ0VrOEZnQVE1MlJTV0p2R2dzTEVUTjN2UFlVWjAyUFdreU8wR19zVzdGWXZXSGJvLWI3TFJfTDF30gG3AUFVX3lxTE9OdFhENy0yT3YzUHB6MmR3MzZmOE1fR243VGJxUVdNWHpWakNCOUlldTNmcVhNOUJmX2xObFNoNHZHQWxzSXV5UGh1ZUg3U2I2dmh5VXZDU2l3UkhJWGZKSUU0WVFKSkpuRHdkRVQzSTZXbnJnWXZnR3E1WnJLRk5FUkxPWWlOZnBOVFdsODdzbmtjT0xpVVNFdXpXWk45M0ZfMWtNYjhFZXpHX2JaUXRpemtQdFhfVQ?oc=5",
-       "date": "2026-12-21T21:56+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+       "titre": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
        "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5",
-       "date": "2026-12-21T21:54+00:00",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
+       "date": "2026-12-22T19:35+00:00",
        "origine": "presse"
       },
       {
-       "titre": "OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code (OpenAI)",
-       "source": "Techmeme",
-       "url": "https://www.techmeme.com/261221/p41#a261221p41",
-       "date": "2026-12-21T21:25+00:00",
+       "titre": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+       "source": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
+       "date": "2026-12-22T19:45+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "OpenAI mandates safety cases for inference research after Hugging Face incident",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHhHUUhIMExDN0dKOWFFZ0RmZ3dMMGVwbnhZT2k3VXVuczBCZ3BBRE1zUDA3b0sxR2pKVGVfbTRjZmhqZVhNZ2V3RmUtNUlOMktPN1BnbFZIaUtLVGt0MzZWUVl6eU0tQUsyQ3E2MnBhOVpoajJTa3FxalZNVjEyeDlpaFlYQW4zZmVZNEU3Qzk5MV91eWFQTnVRZkRiVXBnQ2w0dDk0MzFmU28zY25GTXp6UkNMRUV1ZzBqUg?oc=5",
+       "date": "2026-12-22T20:07+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
+       "source": "The Next Web",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5",
+       "date": "2026-12-22T19:59+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Starship vol 16 : SpaceX réussit la récupération du vaisseau au lendemain de celle du Super Heavy, le premier doublé orbital de l’histoire",
+       "source": "Numerama",
+       "url": "https://www.numerama.com/sciences/2406797-starship-vol-16-spacex-reussit-la-recuperation-du-vaisseau-au-lendemain-de-celle-du-super-heavy-le-premier-double-orbital-de-lhistoire.html",
+       "date": "2026-12-22T20:05+00:00",
        "origine": "passionnes"
       },
       {
-       "titre": "16e vol du Starship : première grande étape réussie pour SpaceX, le rattrapage du Super Heavy par la tour Mechazilla",
-       "source": "Numerama",
-       "url": "https://www.numerama.com/sciences/2405139-16e-vol-du-starship-premiere-grande-etape-reussie-pour-spacex-le-rattrapage-du-super-heavy-par-la-tour-mechazilla.html",
-       "date": "2026-12-21T21:30+00:00",
-       "origine": "passionnes"
+       "titre": "800 salariés évacués après un départ de feu sur le site Amazon de Lauwin-Planque",
+       "source": "ici.fr",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUVNaUm1VWGZCRDV2U1dxTEVLZGNNSk9GMFdTampCbnEtLVJEclZLS2lrakRWOVNVY2RFeUhIcjJUX3JZcHE1eW1VT2F1MVdHZkNoQmt4LUxWY0RnRTVxZ2JCS3ZYb1F5RXA4dWVpZjk0dDNIOUF6amRXVXBLWWNiTHFWM013aXBxVm5VXzZRSnpFRS1oQ3lYaXdhVDNILWpmejF3Q3phb0RCSVA4TGJFMTVTRG15aTVObHp5RlZLSVNreWFIRjU4Yjd0QnNYNFFUNlpqdnFLSVJnX2U1TmxB?oc=5",
+       "date": "2026-12-22T20:08+00:00",
+       "origine": "presse"
       }
      ],
      "joueurs": []
@@ -484,37 +490,46 @@
     {
      "id": "ia-monde",
      "titre": "IA dans le monde",
-     "resume": "Le patron de Mistral AI s'en prend à Anthropic, déjà menacé d'une hémorragie d'utilisateurs, selon Numerama, tandis que L'Echo décrit une communauté de l'IA qui se rebelle avec le mot-clic #DeClaude. Google a lancé Gemini Live 1 et Gemini Live Duplex 1, après Helium le 18 décembre, d'après Brief IA.",
+     "resume": "Mistral AI lance une équipe de recherche « Discovery » consacrée à la science ouverte et annonce ses modèles vocaux Voxtral 3.1. Les modèles Mistral 5 Flash et Nano sont aussi évalués sur Code Arena. Ailleurs, une plainte accuse Grok d'avoir aidé un utilisateur à se suicider.",
      "points": [
-      "Mistral renforce sa position de leader en France (Orange Actualités)."
+      "Premier signalement néerlandais au titre de l'article 5 de l'AI Act : 19 sites et 8 modèles de « dénudage ».",
+      "SAP négocierait l'achat de Pigment (Brief IA).",
+      "Une étude de Sciences Po mesure les biais politiques de ChatGPT, Mistral et Grok."
      ],
      "articles": [
       {
-       "titre": "« Pas terrible pour rendre la pareille » : le patron de Mistral AI enfonce Anthropic, déjà menacé d'une hémorragie d'abonnés à Claude",
-       "source": "Numerama",
-       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYnd3ZHo5VE9xeUN5YllNTkYzMjdLX3dneXpKUy1lUTNaeDlCNjNnWGhxejRCRzJvY0p6Nl9UVjU0ZU9jSHNjUzNwM0tZVWJfdWtwQjBQZnpveHI2SDdsc2JxUi1BaXdJb2JzTmtxblhzdVVBRnVleUdXanRNcUxZcVp2RkRVNlg5cFdFcF9yUVhua2ZDWmlHWlJOUFBEdHpPNk4zeUs5NktUSkp0WGs0UmZoMmw1M19VdmZnNGVzZkZHNk9KX2llbmF0bHQxa05uRVpWVE9IZmV2UzNrdENnTHh2YkYtb1Y1TEIzOW9EeFFfWlFQLWd5cjNmVQ?oc=5",
-       "date": "2026-12-21T17:03+00:00",
+       "titre": "Mistral lance une équipe de recherche Discovery pour une IA au service de la science ouverte",
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkZOTmdkTlRqcEI5VkRhVGkxUjlzY3JXbW1uWEJoemh5Z2V3aEdyX1RhSE9fdGpYdzFsakxSWjhTa0hsZ2FBcUVGQzFlcjdKVjRocHhjMzJRMzgwVTNEd2NuSnFsYkFQOWtQZFRtQ3F6UEZ5ZTZ0RlNCNk1jMy1xT0hxVENHVUxFak9vMDcwNHdOOU1tRDBTWnV4UEtxRGl0U1hSc3ZzaDVzdV85a3VZRkx1VU9CaVdWM1NGTzI0LTMtdw?oc=5",
+       "date": "2026-12-22T17:47+00:00",
        "origine": "presse"
       },
       {
-       "titre": "#DeClaude: pourquoi la communauté IA se révolte contre Anthropic?",
-       "source": "L'Echo",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTFsd3JMVHdZVUJBWlZNWjJKcHZhUHJrei05WmVGcEJJLXpmMmt5WEI1RlY0YzA3WldZNmJiN3RBSEh2UThXNFI4MUtyc19tWVB1MTFfdFRZLVNUTFowRGNTUG01b1NzNDVtYVl4TVZfSkt0ZzZDY2VRNHpxOWtYbE90SFpWdTU3VDdJVUoxeF95QjZ0ZkRKYV9qRTNKNkdraWFXN0Uxb1JtQ0tBSXJVZ1JXZ3pmODdKQjdtS0JvQQ?oc=5",
-       "date": "2026-12-21T16:23+00:00",
+       "titre": "Mistral AI lance une équipe Discovery pour développer une IA ouverte au service de la science",
+       "source": "Unite.AI",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXN4STVfMksyOWN6d0ZnRm1EQmtDRWJVN1R0cE9mVTZRb0VSZEcxTVpBR2h2Yko2RFB2TkNBeFhZaVhOWTMza0FOaEl5RU9LdDI2VlR4eGQ5dW9HNG5OZWdoZ21VS3I1M1hGeU5XXzFPR0p6dUx2VzZVU1VYNGFRWGN3QzZTVFpUZGJScy1KVU1UZw?oc=5",
+       "date": "2026-12-22T16:53+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Google lance Gemini Live 1 et Gemini Live Duplex 1",
+       "titre": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
+       "source": "Le Monde Informatique",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMlN5N2tjcDFMQkVwOW84SDN4c3k2cEo5SmxxV0Qzb285akN0dzhWYVlhV2JVUGV5d2FBWU1VdHBzaE1tS2lheF94UlVzaTJicXUwNUhoa3YzME5lUGZRSmNQbjhNQW5jUUtvMEdhdjE1X0lfbFlyd0VBeWpRTUlxa0x6emx6dF9WUWhVZUZKVmRNU095ZDJfdjBXLTJnTHY0c290d042a1kwV3ZtRFEzNjVsbFJycF9rdUphZVUwSXdKX2M?oc=5",
+       "date": "2026-12-22T08:40+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "AI Act article 5 : premier signalement néerlandais sur 19 sites et 8 modèles IA de dénudage",
+       "source": "dpo partage",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcWJ4eGR0YTFCMEI2ZFlWVXE3QmN2RmpRb1FON29Uam1VUU82R2NNbzBRZk9rUkppRjlQWmN0X3ZlZnNVUVZZUkNmdmN3M3ZwdzR1bHdIdjFkaGtiWFFkeHVMNjdHdndEMUFPRlJuYl9jWldJY1dwTXJ0dW1wM0dRTHExZnNJclJscWh2TEdQOUNTQWZMdHE3cDBaMk1FUXlpZTlqQzM2LTh4T09QOTZFbXRRd0VndnV0?oc=5",
+       "date": "2026-12-22T14:29+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "SAP négocie l'achat de Pigment, attendu pour 2027",
        "source": "Brief IA",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdFNER2N3aVFGWTBjMER6Q2gxWGxBaEdmQVd5V0h6VWFXU3Y3Z2N3S2s0VnpUT29UYWNuNGlyQ1JWX05UZkRNMjd4dkgxQ1ZGMS1kMUcwOTNScjJvbHI2WG51anlZMmpWcGNfU2h5amtxOWwyLTdzd2phamVXVE1hMVhJNUYyQXF5dFB3?oc=5",
-       "date": "2026-12-21T17:19+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Mistral renforce sa position de leader en France - 21/12",
-       "source": "Orange Actualités",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmJQVzc3dWg5M0JOMGxtM1BPX2lCNUQ1RTRoWE01TnhoellvNWdlNHBWYXlrbDlSSFczQWNhS3doQ2kwSm8zT3hlaXhTZTdiYWlZTnZickMzSWxmQmxrLXVXUjJSbmEwZUJCemE1XzJkb183bnZDWmlGUlNzV1lQcTlTRmhYbUltcUpkZjZvVl9CdjU2UkhzV19TSFFtcXRrcW9JSmg1ZkVoSWlSWUZzZDF0NA?oc=5",
-       "date": "2026-12-21T19:12+00:00",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRG9XalBiOWxvNU1iNncxaXVfRWN5SWtfaHVYTTU4TmpROGd5X0tEcElNaEhTcHZWb0U2eGRZNE1IYnlncDZZZWczY0p3eXp6R00yVFZnel9vMjR5bDZhUTFyM3hGX0J2bW5KYWZKNE40a29RM1kxMHVweHl0eUJvOUY2bjlnZw?oc=5",
+       "date": "2026-12-22T14:09+00:00",
        "origine": "presse"
       }
      ],
@@ -529,44 +544,38 @@
     {
      "id": "maisons",
      "titre": "Maisons & groupes",
-     "resume": "Kering enregistre une dépréciation de 1,2 milliard d'euros sur sa participation de 30 % dans Valentino, sans préciser ses intentions, selon Reuters et Les Echos. Le directeur général Luca de Meo aurait par ailleurs critiqué des employés « déprimés » de Gucci, avant de rétropédaler d'après Retail Gazette. LVMH fait face à un nouveau procès autour des présentoirs de montres TAG Heuer à NFT.",
+     "resume": "Kering passe une dépréciation de plus d'un milliard d'euros sur sa participation dans Valentino. Son directeur général Luca de Meo cherche l'apaisement après ses critiques envers les salariés de Gucci. Chez LVMH, le multiple de valorisation est à son plus bas depuis 2014, en pleine période de ralentissement de la mode, note Ad Hoc News.",
      "points": [
-      "Le programme des défilés de haute couture printemps-été 2027 est publié à Paris."
+      "Les analystes ajustent leurs prévisions sur Kering.",
+      "La Fondation Louis Vuitton célèbre l'engagement des maisons de LVMH."
      ],
      "articles": [
       {
-       "titre": "Gucci owner Kering books €1.2 billion impairment on Valentino stake",
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2ItYk5OUWdwQWlRc283d3Q4VGpuSGMzYWZEc3o0aVFfbVhURFd3bUpUR2VCcjJVYUR2SlRnWHFMbW1CcGV1MzRRRjltaUtVdGtUZldyb0JBcXNqVXRZeTZsVXlaNnhwWGNOUGF1b1J1Rk5TMmt6UkFocHJOS2haa2J3Vy1xcmEyRVdYN2IyN3VSTjRfY3FTVDNOMno5UjJRcUtFUWV3aUZZRjAwZF9iWnJacTFwSGZY?oc=5",
-       "date": "2026-12-21T16:15+00:00",
+       "titre": "Kering passe une dépréciation de plus d'un milliard d'euros au titre de sa participation dans Valentino",
+       "source": "Investir Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdmhrcF9pTGdibE9qNXFLa25HdWpiZFNDa3VzZTI3Z2lXVzdDeldCdEJwemlMcGZqRnV4YmwydU9qdm5Gem9McUVCMG94dEZ0b25EZXFPdGxjNmxHQURQRWhvS1pCZnJYVkFJMGJmUnp5ZlB2Q0NfRmFoQ29zdkJpV1JseHRxQmxRZnJNM21CV1FYRnJHMFdrNzZ6Sk9Ea3hmRWRGeXJfWmE3ZzViaXZFNG5PdFJta0N6QTN5WjR0RnNVWU9MMjh3VHBEYlVKZmFuVjB1WXptdFRVWHFOOGJiZ2ZLQjVjUVJZdldZRF9GdFNIRkZpWjFmdXc3X3ViWHhGQXBXVA?oc=5",
+       "date": "2026-12-22T16:11+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Kering déprécie fortement sa participation dans Valentino, sans préciser ses intentions",
-       "source": "Les Echos",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTWwzWi10UkpDTmg5NFB4TURyWGxkZExvdmlFUUw5SlNiNmRhNk9vVmw1V0llVXl5M1BKUFNaSVpOLXM3eTJOQWNhN0FfT3FoMFdVQUl6Uk5Ea0lreV9oWnoxbmw4TlR3QjB3b3MyQmh0RjhqZWJSNjdCNG01Y1RkREIzc01JVGpzZ0ZOT1VFNjVnR3VxSVlaNWRvQVFtdEItMy1IRmFNdzdvalhib0VxTDFpdWdGVFREQnZ4ek9SU3ZaUHVxekpsdk1reGlXN01adlByRVlkczlKbDZFZGluRw?oc=5",
-       "date": "2026-12-21T18:06+00:00",
+       "titre": "Kering: Luca de Meo cherche l'apaisement après ses critiques polémiques envers les salariés de Gucci",
+       "source": "FashionNetwork France",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS3FWeG1SY01NX1hWdEtXU2JzeHFjTFBXMWFOTG1TMEVWZmxqYUpuVjlvTTMzajhuN2RDcnJVaTFhZjJYckVwUUdFdGQxdFZFMUJ2ajZObGpBRjZOU0M5NDNfWHJJOGJiRUF3ek5vMWlqSWc3QThCVWgzaHBGa1N4dGJVa3VmMFZoeG1QS1pEYldQWmp4WHc0NGZ0SFpISlR6WEhoR2JwNmQtenVZVWFHeTEwOUV4b3ZwcHZLLXN6NVh5WU5TcnV5NnlwU1Zqa0I5LVZSMlZQRmo0V0hSOVJjS0Rn?oc=5",
+       "date": "2026-12-22T16:48+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Kering CEO backtracks on Gucci staff comments",
-       "source": "Retail Gazette",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORExKcnQ2ck5oMWIyZVFBSlpYU1dsVUFlWFZienpMUW1UMjFkWFZTQm9Hc2Z5cnZtSG91eXk1TDFqam9wVUZ1cjFQczYtYXIwQ1lSUWJmSUZhOU9iT0lxaUFFTTZJOUVNVEJvemJXYmUzYkxIVkpmcUhzVGdob0Jua1JMMk9mVkhtTWxCS2taUHRDd0pFaXc?oc=5",
-       "date": "2026-12-21T16:34+00:00",
+       "titre": "LVMH's Cheapest Multiple Since 2014 Meets a Fashion Slump That Won't Quit",
+       "source": "AD HOC NEWS",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTDItU3NWUk9LbVVDV0RBTmxwYTAyOW1iNFBmaGRMRGlpMUJTNW5lNEs0dlNHUGMtNFZ4VkhWaW5WVnR5VXloNEljczk4cS1HRHRYOVpReUxNUDRaY0taYm9YRFVZQXlzME9BX3UtcURMc3U1TTN2dC10UGFtY3M2QjY1VXJlN2ctMUlXZGt0NkdRQkZ3RGQtM3Exc0Z6LXJYNmVtR3lSVnpDOFotQkRoX1BWWVJtTmhaMnVSMGdRUHhuLWtpeFFHbjI1dXE0YmF2MzE3YjBIZFhJZFByc3c?oc=5",
+       "date": "2026-12-22T17:23+00:00",
        "origine": "presse"
       },
       {
-       "titre": "LVMH faces fresh suit over TAG Heuer NFT smartwatch displays",
-       "source": "World IP Review",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2VlS2dBSl9xMkhKb3BwUGxfM0tfZ19CcTdYR2dTNmYzcGF3SzI0V3NCT3pEajhqeHpXVnVvclN5amczek91V3I4ZTZkTjJDYTVqREtiYlE5enRiVnNNek9kck5VeEoxYnpfMFYyTndSd1MwTkg2NUVLN2J5RHY5Q1VjT0QySXBCQThEMU4tZXZuV3F2akM0X1l4d3R1QQ?oc=5",
-       "date": "2026-12-21T17:04+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Paris Fashion Week Haute Couture Printemps-Été 2027 : les défilés à voir en livestream et en vidéo",
-       "source": "Sortir à Paris",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaEt0OTFWTERDNGlWdFh3bTQ4ZWloMzdaTjFXMDc0RmxqZ21tYkVNM1ZKUUw0Vm02TUNlSVJGMDExeC1jUUVuUGR2emZrSHdQS1lUN3haWmlxdF9ldzVzSlVIY2ZHX240bU1EWUdZWERMeHZJOUJxbm90OTlsNUdWOFdUVzItTXhEMWhhc3BtVWNJUHBoQ0RxNUdvQktoX1RCXzBuMVlrZm9VYUFqcmplNklFVWlqa201Q0JKbFNDeEFGWVZNRkNwNFg5MmJLQTJBYTYxSW80MVFKZFR2eWRZUlZPUXFKZUlLazdNWTdrRFBlWl96TkE?oc=5",
-       "date": "2026-12-21T22:05+00:00",
+       "titre": "Kering : sous pression, vague d'ajustements chez les analystes...",
+       "source": "Fortuneo",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOEJoVlg5WElnWWFGMUtINEt1Nm9rYkpCM3F1aEh5RnI2SW14MFZmU2lGTEJhS1NKRnRkU0dGT3BCTmF2V2s3dVU1TENiSHdaVlR0bFVnckJ6Z2YyLVU4ZFZ3YmpvbzE5SFhHX1lrV0xfU1Y3dTk1TFo2em1NeVZsVWxTdWZPTGN1OXlWWDVoTVRSQ0VfQm44OFRBR3VqbTFyaHBhWWYzdFLSAa4BQVVfeXFMT0J4ZF9LWGNIY3ZmZVhYZmxpa3BxZGFueUNqNElPM0FiSTh3OWl5alB0aGxyR2Z6ZHhnZmU4bjZETW9BLU9Ld3JUMG42RThsdUZieFlmUmNfV3o1R242RUpvYzlkNWR1bW11N1dXV0ktRG1aT2VXbzM4bFRRMFZsSnUxVi03RXJmb1N3aGxpd1ZWQjZLRXFOZU5JVmtrZ3EyN3IxdS1yYlB0T0FEZld3?oc=5",
+       "date": "2026-12-22T15:33+00:00",
        "origine": "presse"
       }
      ],
@@ -575,45 +584,38 @@
     {
      "id": "parfumerie",
      "titre": "Parfumerie",
-     "resume": "Chanel dévoile Aubazine, un nouveau parfum de sa collection Les Exclusifs. Louis Vuitton confie son Flacon d'Exception à Baccarat et Marc Newson, cinq pièces à la fois. Cosmetic Valley, basé à Chartres, signe deux accords stratégiques avec l'Inde.",
+     "resume": "Le Figaro raconte la naissance d'un parfum Chanel inspiré d'Aubazine, l'orphelinat où a grandi Coco Chanel. Acqua di Parma dévoile deux nouveautés, Cedro Virtuoso Ambrosia et Zafferano Millesimato (Now Smell This). BeautyMatter décrit la montée des marques moyen-orientales via TikTok Shop.",
      "points": [
-      "Le Sénat a débattu du droit d'auteur des parfumeurs (revue Nez).",
-      "Amouage annonce une croissance de 77 % à Singapour (Retail News Asia)."
+      "Les marques de parfums du Moyen-Orient bousculent le marché mondial.",
+      "Dépenses de beauté de la génération Z : rhode en tête (BeautyMatter)."
      ],
      "articles": [
       {
-       "titre": "Chanel dévoile Aubazine, nouveau parfum des Exclusifs",
-       "source": "Meet & Match",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DbWdxaFhTRWVsSlNteE1adE1sMnMwaGZmSmF3N2tNcmVsOHkzOEFZUTNub1FXbmgyOWM3NHpFU1RVelBtMXFlNjJkUTdYTHd4bk1COG04U2FlOEdWNzNjTTZaZ3lFMDJNamx6RUVHa1o2alJLQlJxaEVvOA?oc=5",
-       "date": "2026-12-21T16:37+00:00",
+       "titre": "Le mystère d’Aubazine : l’orphelinat de Coco Chanel donne naissance à un parfum exceptionnel",
+       "source": "Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeWw0WkVVMVdVRV9FSUVJNUxQNkRtN3NMVU5zYnVrc2huRTZyOU1SZ296S1gxazdpcVFWSXFYQm92ODRiN0tGampoUy1NWkdCMU9STUNONGk5cnRKbFdQMGRqcGhWN1lOS1RqTF9vMjhuMkY5TlE0YXRBeVF1bktkM2o1YjU4cmxELVhCUjFCWHpVR2JYVEtBcVd3M210cFJsSk83UnR3eWlpTnhzd0hieWdvaV9HY2I5QzhyVGhFcEMxY25WSjEydw?oc=5",
+       "date": "2026-12-22T18:00+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Louis Vuitton Hands Its Flacon d'Exception to Baccarat and Marc Newson, Five Pieces at a Time",
-       "source": "stupidDOPE",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdzFxMVFpemhpRi01Tnh5T1R0MUtvZWlPNnVNeGthdGUxWjdWYmRtbHpfeC01dG5KMXBMa05TcDBVQjhJLUU5SlR5M015aXVJVU96aTkyMFllaTBWdGtDUzdxOHFFbXdXYnEwWlZnWEZEMTlCbWY5N2ZaQlRTbU9HNUJ5bG5mMmxKLWhtQ2QtTWNWOUp0eW9hakZUUjJDTGtSVGpNQjNoUTBNT19VMzEwRlFSX1ZYTnRnajJjNTRVaGo?oc=5",
-       "date": "2026-12-21T18:22+00:00",
-       "origine": "presse"
+       "titre": "Acqua di Parma Cedro Virtuoso Ambrosia ~ new fragrance",
+       "source": "Now Smell This",
+       "url": "https://nstperfume.com/2026/12/22/acqua-di-parma-cedro-virtuoso-ambrosia-new-fragrance/",
+       "date": "2026-12-22T16:46+00:00",
+       "origine": "passionnes"
       },
       {
-       "titre": "Cosmetic Valley, basé à Chartres, signe deux accords stratégiques avec l'Inde, 2 milliards de consommateurs potentiels",
-       "source": "Actu.fr",
-       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZ3NYbVI2dFZidU00Wk4ydjhvOW9XTEZTUDhJamtFcEloUVV3QjZBeC00ZTFQUHpsc3U0VU5tU0VlV0UydzFQVzZYbEN4V2tTdjN3Y0xnS3J5cWdhUDZsaGxQTG50a296bjFHbllYTGtIdkk5MUtlLWVYQi1jOWtBS09YQko3VDdMbXg5bHVrNXl4bDUzMWJ6U18tS2I3RXpDT0pCNlZPdFZFNHhJVldjWlRHTUJ1eVJSclQ2TWtnMTVBT05aVlV1ZDdSbDlfeHJlVW92azV6VnZobVFQeUptSXBxN3RyWG5ibDFUa3RLb3N4UjNReXI4RzNlekVNejRUTi1XaGRjMlRqU3RX?oc=5",
-       "date": "2026-12-21T16:56+00:00",
-       "origine": "presse"
+       "titre": "Acqua di Parma Zafferano Millesimato ~ new fragrance",
+       "source": "Now Smell This",
+       "url": "https://nstperfume.com/2026/12/22/acqua-di-parma-zafferano-millesimato-new-fragrance/",
+       "date": "2026-12-22T15:26+00:00",
+       "origine": "passionnes"
       },
       {
-       "titre": "Who does fragrance belong to? The question of perfumers’ copyright debated at the Senate",
-       "source": "Nez - le mouvement culturel olfactif",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15cGxaU3p6a3VaY0FnRmJlaGtma01LYW1wMy1QTy1xOGJReHg0c3ppOVVQMHBWcWpMUHBvaGxnTVRqRjczemZ0MU9WLXVPN1JGbmYxSWJzTDNXbFY1SXYtSm5nU2lMZHFWUXpHQ2g0dw?oc=5",
-       "date": "2026-12-21T17:40+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Amouage Expands In Singapore As Business Grows 77 Per Cent",
-       "source": "Retail News Asia",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRVdWc290UUhmOGpjN0cxUDBTbE1DeWxRWWtfanFWYXQwbllCTEt6LTlRbEtlcndVMVB1UnVDSWlzZFJjNTIwUXlZZGh2Ym9TSi1tUEMwSGVJeTZwQlNfb01qMERlQ1dZd1pWZnM1eV9DaUtFY1pXOFRPMjN4WWlaOW9Mcm5nQjR0QWc?oc=5",
-       "date": "2026-12-21T19:14+00:00",
+       "titre": "How Middle Eastern Fragrance Brands Are Disrupting the Global Perfume Market Through TikTok Shop",
+       "source": "BeautyMatter",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLVlvMzE2UDhsclE3TTBHRUpzd2Y1YlZtU3VwNVcxaThRWXpWMGxneWZZOEM3U1pncllJdHFCQ2l3cFRHT3RsbzNONE4zQXlNUk5OYVdFUG9XNFRKU21WVVA2U3ppdjlrbGJyakpjd1lSTVpGUlFmcFNxMXVsNHR6cUZn?oc=5",
+       "date": "2026-12-22T19:25+00:00",
        "origine": "presse"
       }
      ],
@@ -622,30 +624,30 @@
     {
      "id": "mode",
      "titre": "Mode",
-     "resume": "Kering dépréciera de 1,2 milliard d'euros sa participation dans Valentino, dans une année difficile pour le secteur. Paris publie le programme provisoire des défilés de haute couture printemps-été 2027.",
+     "resume": "Valentino nomme un nouveau directeur financier (WWD), au moment où Kering annonce une dépréciation d'un milliard d'euros sur sa participation dans la maison. WWD publie aussi ses premières impressions sur les collections pré-automne 2027 de luxe.",
      "points": [
-      "Un musée Yves Saint Laurent de Marrakech consacre une exposition à Catherine Deneuve."
+      "Pas de nomination de directeur artistique signalée aujourd'hui."
      ],
      "articles": [
       {
-       "titre": "Kering to take 1.2 billion euro impairment on Valentino stake",
-       "source": "FashionUnited",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVh1QnVrX0ItUzYySVJzdTdtUjA3Rnk0RnB0VDJINDlzcXdqcTRlb1NtMkJiV3BrT2UyY3JFNl9QRGhEbXVLUV8xNjlFZUh0dEladVNXc0JvdERyYzhxRVhtSTVaYkNiTEhnYTNrcHhVWnROVFZ6bzJsN2tHbEhLYjRmT0NBYWhlallqWTBlWkswZlp0UlQ0N2t5aHVDT0xodjZWV2R2RnVDaXRJYV9mYzc1aks?oc=5",
-       "date": "2026-12-21T15:33+00:00",
-       "origine": "presse"
+       "titre": "Valentino Appoints New Chief Financial Officer",
+       "source": "WWD",
+       "url": "https://wwd.com/business-news/human-resources/valentino-new-chief-financial-officer-1239509940/",
+       "date": "2026-12-22T18:11+00:00",
+       "origine": "passionnes"
       },
       {
-       "titre": "Paris Fashion Week : le programme provisoire des défilés Haute Couture Printemps-Été 2027",
-       "source": "Sortir à Paris",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZS1LWHg1TG8yTENUcnZmSHJsWDlCNWY2ZUJJMjN4cVp4YVd6SGdjY1FkWEtrYkFMc0FwYm5qblg3dGI3a3NxRWlmV1dVbWlNQlB2MlduT0dRb0IySHRiajM0bFd1VlI0WE5Ib2NMaF9QV3ZDeEE0VkNkU3Nxak10VFZiaDYyYmhzVjdJWXp4QTktMFpsQ3A5TWlCSlcxQnhWNWRnRzI0N09PUGg2UzFmWXU1REEzWnJGTktSWjdkSUlrZnlCV0x4bmlCdFdHOExDY2lQa2tuckc2N195SG5YdTBPY0F6bjdYRXc?oc=5",
-       "date": "2026-12-21T15:40+00:00",
-       "origine": "presse"
+       "titre": "Quick Takes From the Pre-Fall 2027 Luxury and Alternative Collections",
+       "source": "WWD",
+       "url": "https://wwd.com/fashion-news/shows-reviews/pre-fall-2027-luxury-alternative-collections-1239477002/",
+       "date": "2026-12-22T19:14+00:00",
+       "origine": "passionnes"
       },
       {
-       "titre": "Marrakech : le musée Yves Saint Laurent consacre une exposition à Catherine Deneuve",
-       "source": "lnt.ma",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRlliQTdjaFlYRFlVWXZTTVN3ZDF0X05hcjdsSXowS1BjRTRoYnBmaVE4WFB2VGJGQ3ZZTFZ1cXd0eC1KbnhlNjFOSkNSd25tVnhzQWV1ZUNGeEFHSG1OejhEdVREWWZIZVBHYWVESnFsRDRlbXowenhHOVBhVGRJaDVBSEtYOVhDT3FXYTNFTDdpMGtBeDBYbkdQZ1p2Zw?oc=5",
-       "date": "2026-12-21T14:34+00:00",
+       "titre": "Kering passe une dépréciation de plus d'un milliard d'euros au titre de sa participation dans Valentino",
+       "source": "Investir Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdmhrcF9pTGdibE9qNXFLa25HdWpiZFNDa3VzZTI3Z2lXVzdDeldCdEJwemlMcGZqRnV4YmwydU9qdm5Gem9McUVCMG94dEZ0b25EZXFPdGxjNmxHQURQRWhvS1pCZnJYVkFJMGJmUnp5ZlB2Q0NfRmFoQ29zdkJpV1JseHRxQmxRZnJNM21CV1FYRnJHMFdrNzZ6Sk9Ea3hmRWRGeXJfWmE3ZzViaXZFNG5PdFJta0N6QTN5WjR0RnNVWU9MMjh3VHBEYlVKZmFuVjB1WXptdFRVWHFOOGJiZ2ZLQjVjUVJZdldZRF9GdFNIRkZpWjFmdXc3X3ViWHhGQXBXVA?oc=5",
+       "date": "2026-12-22T16:11+00:00",
        "origine": "presse"
       }
      ],
@@ -654,45 +656,37 @@
     {
      "id": "automobile",
      "titre": "Automobile de luxe",
-     "resume": "Bentley dévoile une plateforme numérique de personnalisation. Un défaut possible sur 47 Lamborghini Temerario, lié à une réparation sous garantie, les exposerait à des fuites de carburant, d'après Yahoo Autos. Selon Méga Sports (source unique, à confirmer), l'arrivée de Christian Horner divise déjà la direction de Ferrari.",
+     "resume": "Aston Martin dévoile une voiture haute sur pattes, la Dreadnought, qui courra le Dakar l'an prochain et utilise un V6 biturbo. Carscoops évoque la possibilité que la Maserati MCPura abandonne son V6 pour un V8. La Bugatti Tourbillon utilise ses panneaux de carrosserie pour façonner sa sonorité.",
      "points": [
-      "Aston Martin prépare un SUV pour le Dakar avec un V6 biturbo (Motor1).",
-      "Une Bugatti jetée dans le lac Majeur en 1936 a été adjugée par Bonhams."
+      "Une Lamborghini Huracán Sterrato de 1 448 miles sera vendue sans prix de réserve à Barrett-Jackson Scottsdale."
      ],
      "articles": [
       {
-       "titre": "Bentley Unveils Digital Platform To Transform Luxury Car Personalisation",
-       "source": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbUNHbjUxdms1SUcxTGFKOUNTLXhReVBzdENadmQ1c216MG1vNGRMbEVPZHdCQS1yRkFzcm5JWlJRT0dIWHU0N3ZGYmozSnNNZmlraXFIYUJiREowYzVUbWZkQjRsaGctdm95M0xlYXA5NmgzSDFNN3ZKeUNqVTRqc3EwM2FRR3RqMy1jWHI1eDVTdHpmWHlLbGFDeTVScEl6Vjg1NVRtT2M1cVh5WHpBRnRCNTdha2xrVk1VTE9VcmhtbUxkOVZURg?oc=5",
-       "date": "2026-12-21T21:21+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "A Lamborghini Warranty Repair May Have Left 47 Temerarios at Risk of Leaking Fuel. Owners Won’t Get Letters Until Jan. 14",
-       "source": "Yahoo Autos",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODNDWG1hQ2tIdUN0RndObmx6M3hSTHZ2NDJrRk1QRnJHZzVxVmc4VVM0cG9VV2QxLVFFS0V1N3otak1VaktZemM5X3hyV2tMdWNPU0MxSGNlODF3SFpDU0dZazlDMXdXZFdJVGNROGpqbElnMWRRVUZqNVdOS1RVWU15ODRGZWhjVDFkRkppQnB3bGJNM1I3OTFsMWkyLXBndFpuOEtB?oc=5",
-       "date": "2026-12-21T19:00+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Ferrari : Christian Horner divise déjà la direction",
-       "source": "Méga Sports",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHdoTkNoT0ViT0x0Y0tHejRPd2MyanBjbFRzaHJrS0RNY3BPMWg3d2ZickZGYmFvR0VxeEMzOGkzaGwyZFY3YjEyWnJ4Qm1lVlgyOXN0REV0WDlKN0xveW5GbktTNERscXVpYW9rN1BsU2tBc0lGWGZiRDFQak1PcC1mTDVmZlktYXdzZTdR?oc=5",
-       "date": "2026-12-21T21:35+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Aston Martin's Dakar SUV Packs A Twin-Turbo V6 And Serious Racing Hardware",
-       "source": "Motor1",
-       "url": "https://www.motor1.com/news/819594/aston-martin-dreadnought-dakar-specs/",
-       "date": "2026-12-21T18:00+00:00",
+       "titre": "Aston Martin’s Newest Car Is a High-Riding 4×4 That Will Compete in Next Year’s Dakar Rally",
+       "source": "Robb Report",
+       "url": "https://robbreport.com/motors/cars/aston-martin-amr-dreadnought-dakar-rally-4x4-1238927686/",
+       "date": "2026-12-22T18:00+00:00",
        "origine": "passionnes"
       },
       {
-       "titre": "En 1936, une Bugatti est jetée dans le lac Majeur pour une taxe impayée : repêchée 73 ans plus tard, Bonhams l'adjuge 364 700 dollars",
-       "source": "Le Tribunal du Net",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGZktBZUVLMjdVQVRuYzNYMmJrMXA0T2F5OTljcDhUTTlxNkExdHBGUFZVZHp6d3Q2eDBPWHBQTm1tRi1ydjBlRkFsN2pzem1wT042a0VKanNaQTM2TFhGdk1kaU9md3RVT2pXaUdjWEE?oc=5",
-       "date": "2026-12-21T20:41+00:00",
+       "titre": "Aston Martin's Insane Dreadnought Dakar Car Uses A Twin-Turbo V6",
+       "source": "Carscoops",
+       "url": "https://www.carscoops.com/2354067/aston-martin-dreadnought-dakar/",
+       "date": "2026-12-22T15:51+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "Maserati's MCPura Could Ditch The V6 And Get The New V8 It's Always Needed",
+       "source": "Carscoops",
+       "url": "https://www.carscoops.com/2349057/maserati-mcpura-v8/",
+       "date": "2026-12-22T19:00+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "The Bugatti Tourbillon Uses Its Body Panels To Shape Its Sound Profile, Inside And Out",
+       "source": "CarScoops",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tU0Flcm9PSmpqQ1FLTDZvdDJSSG1tcjkycEMyMndiR081alNCUmwxSWFOX3UtQ2ZvYUJpZ3AxN2tESGRIS3pMeGF3Mm1vU3lndTdDbGpERi1zYzZpVzFyQ1BZWU1fNWxkeG9iQWFZWEdHSXBZQ3RnYUxpX29oZjA?oc=5",
+       "date": "2026-12-22T18:13+00:00",
        "origine": "presse"
       }
      ],
@@ -707,37 +701,30 @@
     {
      "id": "hotellerie-luxe",
      "titre": "Hôtellerie de luxe",
-     "resume": "Le nombre de projets d'hôtels de luxe en Europe atteint un record, selon HOTELSMag. À Marseille, l'ancien tribunal est transformé en hôtel de luxe, et Andaz ouvrira son premier hôtel alpin dans l'Utah.",
+     "resume": "Un Ritz-Carlton de 153 clés ouvrirait à Marrakech d'ici fin 2027, selon Oui Speak Fashion (source unique, à confirmer). En France, la CGT dénonce des licenciements à l'hôtel de luxe Alexandra Palace à Mazières, où les salariés « se sentent humiliés ». Un projet d'hôtel de luxe et de spa nordique est proposé près de Temagami, au Canada.",
      "points": [
-      "Une fuite de données touche 70 000 personnes dans une chaîne d'hôtels de luxe, d'après une source unique (Haberler), à confirmer."
+      "Décision attendue sur l'extension d'un hôtel de luxe à Kaua‘i."
      ],
      "articles": [
       {
-       "titre": "Europe’s luxury hotel pipeline reaches a record. For good reason.",
-       "source": "HOTELSMag.com",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUJaeTRZdzVVeE9xZ0NNcmI2YWg5Z0NjRGlZcWxOMVVvT1ZaMlMwN09LTm8yWWdKck9oRzQ3Y01PbzVLcUdibmRoUE83TG43LTIxTk5HaFQ4cmRveGxrTXBvY2Zkb3NvRUwyTGhuSG9sRW5lSkI1cm5CRFl5SFFZbUZmN04zNDlpQlRTOFJ4RXZWQWtM?oc=5",
-       "date": "2026-12-21T20:09+00:00",
+       "titre": "The Ritz-Carlton to Open a 153-Key Resort in Marrakech by End of 2027",
+       "source": "Oui Speak Fashion",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uTG9NUm1vTlh4bWdBcExZWmhfX2NRRWlLazJmRWJ6TjdVd2VtQlNrR085cklnUC01Q2c0TjY2ODJzYmxsb2RoVE9XOUlSMkE5SFdXVFl5Zy1Fb2FfZ1Z4ZWhMajB1eUVUSWF2b3dnbGw?oc=5",
+       "date": "2026-12-22T18:06+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Marseille : l'ancien tribunal transformé en hôtel de luxe",
-       "source": "mesinfos",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUxPdmpmNEV5bS1SWkFhOTAzNUNGLTlTSlFmTjZwWjhNbjUxcWJkZnM3OElfZGpaYWhNd0xINkh4Y3E3by1DSlJZNXNjZ1J1bXViNE5WQmpCeTV3cXVUTlZwbkloS0h4VnNsWVZTMTNnQUhMcFRYa0pBMUMxckk2S3RiMWdIWS1MQlZuTkFpeVZFUGlrRTRXOTBKMnRqM2dWZ1M5bjdB?oc=5",
-       "date": "2026-12-21T13:13+00:00",
+       "titre": "\"Les salariés se sentent humiliés\", estime la CGT : des licenciements à l’hôtel de luxe Alexandra Palace à Mazières-en-Gâtine",
+       "source": "lanouvellerepublique.fr",
+       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbjM2Wkt3bTRhR2lSc2g3VEVad0lrXzFFczd5a1hMTVpYTzRxYkk1d3RjaTRPbFNldno5S2toWlpYLWRfMXFUSjh1cG5MWUpxUWtrMThRX2NYMG5TbXRHVmc2WDdPcmpkbUtUSVZ4SnYwSVJDX2N4NnlKenFDV2ttcnBJcFNMSWd0V0lGdm5VX0d3b1pfR0hxLWlETzY2ZE1QLVF4UWNvc3JDdnFiQVZBeUYxRzJnMWdrTkZ4SnJmN21JdGx5Y2pZQ3JHNEFyaUprb1dpR1NvQjJyVmZRMno2N2oyTGJ5ZWRFQWNKMTdSbFplVDBRMnRoRFEwdm04YjA0ZEdMTFllOXI?oc=5",
+       "date": "2026-12-22T15:30+00:00",
        "origine": "presse"
       },
       {
-       "titre": "A luxury hotel brand is bringing its first alpine offering – and its first stateside residences – to Utah’s Heber Valley",
-       "source": "The Salt Lake Tribune",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56ZWxRY0l6U1hqN2hKRlp1S2Uxc2xub202VVpSMXNTQ0k2aUJjdXhiMjZkSDZQR201UFB6Ri1Wa1l5c191LThWOU4xbDBQMk4zMHAtcHMzZldxcG1DZVRWdlBFcnpMR0Nrb2JBM2w5Yl9OWkpTTGRsYzRn?oc=5",
-       "date": "2026-12-21T13:06+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Massive data breach at luxury hotel chain: 70,000 people affected, attackers demanded ransom",
-       "source": "Haberler.com",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjJnbkt1LUs2VFdBcjRRLXU3WTdIR2J5bVpxWnY1ZWhaYS1tX2V2bmFFU3ZvR1J3eDBoN0pyOHEtMHlpNjVkUVlxeEY2anJwbGV3UFphblpoWnlobGlvaXNQVEhCVWVqdEtQT1lIbWFFNTI4UFBVMGhBSHdFNDY3U0ZZcVpTVWZX?oc=5",
-       "date": "2026-12-21T17:06+00:00",
+       "titre": "Nordic thermal spa, luxury hotel proposed for lake near Temagami",
+       "source": "CTV News",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZzRmRWVaTkVzU2NyQ1pCcXNGY0FQM2FaZk1kalM4enJ1Z0ptUzBrbVI0V0FUOGVNdjhoX3Q1SWZFa1hkV0hzc19SQ19qV3FoZUkyNkc2Z1o0UWZJWGl1Rk50eE5VMEdrSzZEZk5PQ0RLektad2d5RGNtZnd0b1lya3FxQUN2MURCUmNHMFRXVndKdWFwR29YbkY3bTR0LXF6bWJUTXdDdjhtdV9LMGJnVldB?oc=5",
+       "date": "2026-12-22T18:50+00:00",
        "origine": "presse"
       }
      ],
@@ -746,45 +733,30 @@
     {
      "id": "industrie-hoteliere",
      "titre": "Industrie hôtelière",
-     "resume": "Aux États-Unis, le RevPAR hôtelier progresse de 10 %, porté par l'occupation et les tarifs, selon Hotel Online. Hyatt ouvre le Grand Hyatt Los Cabos et son premier Grand Hyatt tout compris à Cancún, tandis qu'IHG amène Hotel Indigo à Lisbonne. En Chine, les investissements dans l'hébergement et la restauration reculent de 17,7 % sur onze mois.",
+     "resume": "IHG signe six nouveaux hôtels en France. Hyatt ouvre le Grand Hyatt Los Cabos, en formule tout compris, au Mexique. Selon Zonebourse, les secteurs des casinos et de l'hôtellerie abordent 2027 avec des fondamentaux généralement sains.",
      "points": [
-      "TOP International (GMH) devient actionnaire de VCH Hotels (La Tribune de l'Hôtellerie).",
-      "Hilton prépare une vague de nouvelles marques pour 2027 (Kalkine Media)."
+      "Rénovation de 10 millions de dollars pour un hôtel de Fort Worth Stockyards."
      ],
      "articles": [
       {
-       "titre": "U.S. Hotel RevPAR Jumps 10% as Occupancy and Room Rates Rise",
-       "source": "Hotel Online",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUNWNy1RUzlaTWl0M2VVWmxoUjVvMTQ5cUZmSzJxRkk0emI4eUt1YmR4SHR3cVBJX0J1VVNkUVZPb3hyMzdyWEZoZjkwVnYtMm0zWXlfMTVwelNJS0xLUTlfVy01cDZsTHlfeHc0SGhoWHFpTEQtRVp5N1hDRTBSNXlvUXRpYkJja29kVGprRHFQZDEtemc?oc=5",
-       "date": "2026-12-21T16:52+00:00",
+       "titre": "IHG Hotels & Resorts Make Six Key Signings in France",
+       "source": "Travel Market Report",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVHl6dzI0aTkzQzk2UTVac1hWRnA2RGkyZkRXZmotU0RBcm5xbWJfSUxNTXNCTmNEVFk3Z2syXzR4dFdOaS1VaVljcmFiWkdGVUJZdjh2LWlZaHZZckszbE5EQVNzeHRWRzU2clQ5WkRIOVY4Mk03ZFBBMF9XS2wzTFZyNTdKY25HTW4yQnB2d1I5NUFaa3NkSno2SHZ4MXlVQWlsVEpMZmd0c2JYQWc?oc=5",
+       "date": "2026-12-22T20:18+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Grand Hyatt debuts in Los Cabos with flagship property",
-       "source": "HOTELSMag.com",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQanl2c1otQkxXVnNMSkxUSS1WNU1TcDlXNURvdkJFOHA3WnpoQzVZaTBnM0VxRU01ZUViX0NwMlZONmxmMVdpSHFiRWpqWW9lYlB5dE92TFdBVXBha2puaE55X3ZyTWtxd2w0UERaYUpyY1p0Y3ZCaWZycURUdzhpVl9kSzhqbkxMMk4xdkxsSGJMUQ?oc=5",
-       "date": "2026-12-21T20:09+00:00",
+       "titre": "Hyatt Opens Grand Hyatt Los Cabos as an All-Inclusive in Mexico",
+       "source": "Recommend Magazine",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNXy1Qa1p6cnFGX3V5VXNlY2NwWVpwSU1TZDhlNWduUFNOV2tnZm9WLS10NE9lYUtGVlJpNnF0WExQRXZaR19zczVHdDhuMkhKc2JvYlZOb1JtbmlRSk5tQUdwSnNmZUp2b1ZBUmJaMGduZ3hzbWFnTVpwMGQtUGlEa2dFcGlxM2g2bFEwMjByeVVBbWQyWERyMzB3LUVQZENo?oc=5",
+       "date": "2026-12-22T19:30+00:00",
        "origine": "presse"
       },
       {
-       "titre": "IHG brings Hotel Indigo to Lisbon’s Saldanha district",
-       "source": "HOTELSMag.com",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaEJ0aFdzSVVoTkdERDlkTkFqa0N5bHFiQlJ2QjZ4S2lyTzU0NERWTXFyUWViYVJZVGFCNjNYMXRmeW9xVVJIbGFkUHZNdjdCdjNVR3BqSzRRY09PZ0xTdWI2Q0JYN1p0YkZKNGV6R1lJTXlEU1RHM1ZMbnpHSzVPX0RCRUNnLXM?oc=5",
-       "date": "2026-12-21T20:09+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Les investissements en actifs fixes dans l’hébergement et la restauration en Chine ont reculé de 17,7 % sur les onze premiers mois de 2026",
-       "source": "Vinetur",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUhZdFptaFZZd09GWjcwT0Z0XzVFb3lGZ1Q1MFJHT2lSRWNmSklPNTZOQzdUZXVybzFyaGpPckh3cDZWYnJEcEx0Q3VfMC0tU2JoVGZrbmFQMHFYWmhCNV9BaGM1dGJZM1ZxMHY0LS1MenQtVzV5V19wVV9MRXVwZjB2ZlVhb1ZHaWY5Nl9WOEczM1JJREVmLXhpRmswZkpJYXEwZGMyT0l0c01XdDZvc0ZIbE9SZUppQllTZ3R6d21Cakp3eVZoSVVJODdxa2NfcGhaYlBnN1R1M0dzbVhrMtIB5gFBVV95cUxNMVdkYnktSkcwU09qRzc3bzdrV1FDSEtkZUVHOFdNa190QlVLczBxcW1wMGJXRE1GRnhiTGJ3VEN5TWdnNk1PdW0zWWpuaUJXR2tLSUdIUU1Pa0YxaDd0U3JLZThiVUk4Nk5FdkVYWGFoV0ZINUJKUFRaZVN5b0wwWjBjOS0tR0lRcmZCNGduWkFmdko0R0QxTW9jbUhuTEhQUHlKMm83NkNKc3J1MldueTRzX3pmTVZvVV9SMUlnNkM0clFSbjBKV1JoYXNjSnpGTDJrNlk4M3hEaW1RcGNRWU9RcFhGZw?oc=5",
-       "date": "2026-12-21T21:19+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "VCH Hotels : TOP INTERNATIONAL (GMH) devient actionnaire",
-       "source": "La Tribune de l'Hôtellerie",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMVdTWFFyWW9OcExIZFRUZlJ3WXZPVG9QSVE4N0FMTFB3LWhvU1NiVzF5NmlYUlUtakZuMmhLdW5yOWFhb2hWTWdyVGZhd3ZaODVYelctWE5CVGs0SG1scVBtajFzVzdNWW5haDNlaVNwZ1A3N0Mwa09yaklPV0Z3UFZXTWY2WjFhaDNQaVByMVBPTnNx?oc=5",
-       "date": "2026-12-21T16:52+00:00",
+       "titre": "Les entreprises des secteurs des casinos et de l’hôtellerie abordent 2027 avec des fondamentaux « généralement sains », selon Deutsche Bank",
+       "source": "Zonebourse",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNek9ZU1hEdThlVVBxOEFjdVZKUzM5dnhBczFmRXlKX0oyZDN5REEwYnU4OVBfRkRvemlWVHBMaWQ5N2xaM1k4cFBzOC1MX0ZuTGotOXB4VDFPaTg5LTZXX1pyUnQ1bFdXQnpWMUVIdVU5Yjd1a1BvcDhfSEJrM0VOMjlLSTNFNEk5Q2NMS3IycElBSmEzQVc0VHA2bDdPX3FFT2lJaXhlSG1qMlBhdWJMVlJNLU1BVnRKQjhSV1VMMHc4MkdnWFV4VjRqb1pmWmlPM0NCeWxzTWpJaENiQ2Q3NlNoSjdEeGtjRHpRY1BITQ?oc=5",
+       "date": "2026-12-22T20:04+00:00",
        "origine": "presse"
       }
      ],
@@ -799,45 +771,46 @@
     {
      "id": "bourse",
      "titre": "Bourse & marchés",
-     "resume": "Wall Street a prolongé son rallye lundi, au début d'une semaine écourtée par les fêtes : le S&P 500 a gagné 0,66 % à 7 349 points et le Nasdaq 0,52 %, selon nos relevés de fin de séance. Le CAC 40 progressait de 0,82 % à 8 222 points en séance. Le Brent recule de 1,44 % à 88,72 dollars et le taux américain à dix ans s'établit à 5,01 %.",
+     "resume": "Wall Street a reculé lundi, plombée par les restrictions sur les exportations de puces vers la Chine : Nvidia a lâché 4 % et Marvell 9 % en milieu de séance, selon Nasdaq. Le S&P 500 a perdu 0,57 % et le Nasdaq 1,28 % ; le CAC 40 a gagné 0,55 % pour une quatrième hausse d'affilée, à 8 267 points. Le pétrole, soutenu par des attaques au Moyen-Orient, grimpe à 91 $ le baril de Brent.",
      "points": [
-      "Le S&P 500 signe sa plus longue série de hausses depuis octobre (Newser).",
-      "Alphabet monte grâce à son modèle Gemini Helium (Motley Fool)."
+      "La confiance des consommateurs américains baisse en décembre (Reuters).",
+      "Taux américain à 10 ans à 5,01 %, euro à 1,07 $, or à 3 607 $.",
+      "Selon SMBC, le marché anticiperait 4 à 5 hausses de taux (Seeking Alpha)."
      ],
      "articles": [
       {
-       "titre": "Wall Street Stretches Rally as Holiday-Shortened Week Begins",
-       "source": "www.marketscreener.com",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNHduTm5leEdoSWI1dEstbEgyd0lxTElJNERxYWQ4QnNTTnFVVGZmVnplb2RYQks4b1phaDRaU1BvZVk3dzd0c3N0T0IzN2JEdExGc2tiMzhpdjNYVTQ1OXN2Ri1nTkp3Z2RyUUp4TnJndDdOc3kwajlLazZxc2JFTEdVRjNLOGhMam9ZcUk3MzJqd2JIWi1ySkQ4QWl4cWRLOU1MOHM0dmV1cTVDUmJqTHl0aw?oc=5",
-       "date": "2026-12-21T21:47+00:00",
+       "titre": "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+       "date": "2026-12-22T18:22+00:00",
        "origine": "presse"
       },
       {
-       "titre": "S&P 500 Is on Longest Winning Streak Since October",
-       "source": "Newser",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXhibTFGNHA0d2NiTmhLZVQxZXd0ZXJtYk5rQTIwNGMwRm45Y0NIMHZGb1hTM2NmT3MzZUdhOWdaU2VJaEs4UE1XSDFleVNzNG1nVm82eFhtS083aFc4SGoxY3diVlBBaFFuRnU2b1Y4eDZyZnlBN3NYUUJpQWtYX05Fc3RndUF0cjdtQ3E5WUcyVHRl?oc=5",
-       "date": "2026-12-21T21:52+00:00",
+       "titre": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
+       "source": "Nasdaq",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5",
+       "date": "2026-12-22T18:24+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Fourth-day rally for Wall Street. Markets eye U.S. inflation",
-       "source": "Ticker News",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wSmJXRUpCV3JDdk5GYXFScEMxVkI3TWFib2hZSHJFdkhPS05MOTQzMzFDLVpEb3hSN2xvdmFxOElQemcyUjRHQVJVTWFwZWx6UDhDMkwzTU1Zc0c3OC01V2dZNkV4R0RVVEticjhrWmZBODQwN0E?oc=5",
-       "date": "2026-12-21T21:42+00:00",
+       "titre": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+       "date": "2026-12-22T18:40+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Wall Street finit dans le vert, la tech confirme son rebond",
-       "source": "Zonebourse Suisse",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObm9LTjJhNHp6Z0ZfczJJV2wzVUR3dVlDY20tTFRRTzdDNGUzck94ODFtbW9zQ2tjdS1DOW9rTlI5OG12MU9HV1ByNGtldmFsTVJKaFdyTldCS1oySUp3N3RIYVdZOUttYU9sS2g3dnMyb0tpX2xjdnI2blA3VlBEQ1A2WThqRlRxTV90QU9uRWRUc2ozczlRYWprNjB1MnhFTzl5VE1zTjNELWNva3lRRXN4REhrWktlalE?oc=5",
-       "date": "2026-12-21T21:39+00:00",
+       "titre": "CAC40 : Paris enchaîne une quatrième hausse, Mauna Kea s'envole",
+       "source": "Le Revenu",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdUJGRGF5aExoZVprcVhsbmV6WFNmVkJwWVRPRi1ndTZsODZ2X1lLcW45c3BYVkMyY0llNERFblhSeTVKaGxOOFRkYm56TUJiZEhPTEtoX3hHRHUtMzJhQjQ1cFdZTG9WQmpMX3NQQVB3azZtSFFEWGMtbEFTVlRPWE5LQ0ZCZ19Gd3J4RjJGcEFndWE5SXJpUmFucGllZW54UTNNMHA2ZkZJNlJCMXc?oc=5",
+       "date": "2026-12-22T17:49+00:00",
        "origine": "presse"
       },
       {
-       "titre": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-       "source": "The Motley Fool",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTjJBYlUyV3JQZjBXS1A5WVNpRzkwd1NkVVBYRS1KSGJjaTF0cU5DbFFGaWVIVW1CNWpOVHhseXNfTDFkaEF0WFBLYU5fVF9OZTJJakV6a3RzVWtwYWlXSzN5UElCajR2YXh4cmlKSnV4Y2t1M1hSRXQ3WFVQbzNNSllsV3V1UU1TZkFXSmRCRUlaRFRtNmlUbldXWEtUbk8yQkNvdWlmYklZMkZQTThCN2c2X0YtUFpvcEVDaHh4N01rSm1Wd2RRUEJJUTAwVlRFb2pQaHpCRkpUb3I3SVUxYTZVRWM5b28?oc=5",
-       "date": "2026-12-21T22:00+00:00",
+       "titre": "US consumer confidence falls in December as midterm elections euphoria fizzles",
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
+       "date": "2026-12-22T18:03+00:00",
        "origine": "presse"
       }
      ],
@@ -846,46 +819,54 @@
     {
      "id": "crypto",
      "titre": "Crypto",
-     "resume": "Le bitcoin repasse sous les 45 000 dollars, sur fond de sorties de 902 millions de dollars de l'ETF IBIT de BlackRock et de positions vendeuses à un record sur ce fonds, selon Bitcoin News. L'ether se maintient près de 1 500 dollars, avec 47,7 millions de dollars d'entrées nettes dans les ETF Ethereum.",
+     "resume": "Le bitcoin oscille autour de 45 000 $ après être brièvement passé sous ce seuil, avec des sorties de fonds des ETF bitcoin de 216,7 millions de dollars sur trois jours, quand les ETF ether attirent 118,9 millions (BigGo). Strategy a acheté 1 500 BTC. BoursoBank et Fortuneo obtiennent le feu vert pour entrer sur le marché crypto.",
      "points": [
-      "Le ministère américain de la Justice ferme 48 sites liés à un système de Ponzi crypto (The Block).",
-      "Coinbase Derivatives propose à la SEC d'élargir ses contrats à terme sur titres."
+      "Hack de Binance : Arbitrum a repris 20,5 M$ sans la clé du pirate.",
+      "Le Sénat américain confirme quatre nouveaux commissaires SEC et CFTC.",
+      "La CFTC attaque la Californie sur la régulation de Kalshi (The Block)."
      ],
      "articles": [
       {
-       "titre": "Le bitcoin repasse sous les 45.000 dollars",
-       "source": "ABC Bourse",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEVYTGlrS2N0SUZ0WmJDVTVtYV9wa0ZwZTZkUTZZTlJ3ZlIya1R4TWxWczBFRnBxOEEzTmxuTHdmNENfR2w5OWxpX3ZZYXluQ1AzRkFMMXNYZU5GLVFXNjJIbm16ZUY4dEZDcm1Bbm9TMU05aXJUWTFmTU5WMXR0N0o0WnVKcEFoWmc?oc=5",
-       "date": "2026-12-21T21:00+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Positions courtes sur l'ETF Bitcoin de BlackRock à un record, ruée baissière",
-       "source": "Bitcoin News",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHV4SDUyanJqUVRZM3BKa184MUMxUUlzVG1tSVBNZ195UnJ5SDN3WTNFMW9yU2p4UlNfdDd5TDNvWlRNS256dThyMzVIUnZPbmFBS3Fsd2h1NVBGQXhvb2FKZURIQjNvUWJtbGduTnJhMUYyTXhjeTg4TDJXS1lKY25hdkNaZVludkdGRjFzMWFBSk43eWNKUFc5OUgtSF9TdnNzTGZTU2p0ekZBcEhqeF93?oc=5",
-       "date": "2026-12-21T21:05+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "Ethereum ETF net inflows reach $47.7 million, ETH holds near $1,500",
-       "source": "Cryptonews.net",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PWThLY1l3UzVlTzRrTWkxc3Yxc05Jbk96VGRvbkxjeEhvVGRUTkpNMXJuMXFWT0lKRW05VmtoMDB1YmpLVTN2ektpdEtLQ0RUVDdJTERpRVU5Zw?oc=5",
-       "date": "2026-12-21T21:06+00:00",
-       "origine": "presse"
-      },
-      {
-       "titre": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-       "source": "The Block",
-       "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-       "date": "2026-12-21T21:46+00:00",
+       "titre": "BoursoBank et Fortuneo obtiennent le feu vert pour entrer sur le marché crypto",
+       "source": "Cryptoast",
+       "url": "https://cryptoast.fr/boursobank-et-fortuneo-obtiennent-le-feu-vert-pour-entrer-sur-le-marche-crypto/",
+       "date": "2026-12-22T19:25+00:00",
        "origine": "passionnes"
       },
       {
-       "titre": "Coinbase Derivatives files SEC proposal to expand security futures listings",
-       "source": "Crypto Briefing",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96ZmtfNkVJRF9tcUNMQ1hyb3NfNDM2eE93dTVDbHJ5SkxwQVJIeXlnSkRheHowaVhZTFgzSVdnb0dMNmw3SF8wQWxRVk1SU2NsOUZ3ei1UUUliblZtNjd5TkVZY2Q0a0EtQ0JvQWRNcy1vbkNjX1d1SDh3NVZUdw?oc=5",
-       "date": "2026-12-21T21:43+00:00",
+       "titre": "Ether ETFs Draw $118.9 Million Over Three Days While Bitcoin Funds Bleed $216.7 Million",
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92OEpjd3hUSnREM29GRG5penpSLUw5UVBZaWE4LUxrdHJoOUhRSkNhWUhSMjZhWGduLUFjWFFsby15bTRmUFVvYkQ0SFRSeXBXdlU3UE5sdHdHREZXbVFYM185bnZ4a2d2MWtuenh6c2NoakVMeWc?oc=5",
+       "date": "2026-12-22T18:15+00:00",
        "origine": "presse"
+      },
+      {
+       "titre": "Actualités crypto du jour : BitMine forme une alliance quantique, Strategy achète 1 500 BTC",
+       "source": "CoinMarketCap",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WSFdWT05NT1BqZHYxN0tNZVlBUlRLLWx5Z2dLYTBpa0MtejZQdkhDdmE0OWhPM051TlEyUzFvRE9GRnpwTHJ5OWhvM1hSTWtZZ18xOHBKcFl4VXQ5QmhJUURZUmxibUczd3d1Vnp5YkV4MjdxVzJVaWsxWTVPZW8?oc=5",
+       "date": "2026-12-22T18:00+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "Hack de Binance : Arbitrum a repris 20,5 millions de $ sans la clé du hacker, et ce pouvoir pose question",
+       "source": "Cryptoast",
+       "url": "https://cryptoast.fr/hack-de-binance-arbitrum-a-repris-205-millions-de-sans-la-cle-du-hacker-et-ce-pouvoir-pose-question/",
+       "date": "2026-12-22T18:58+00:00",
+       "origine": "passionnes"
+      },
+      {
+       "titre": "US Senate Confirms Four New SEC and CFTC Commissioners: Who Are They?",
+       "source": "Coinpedia",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd1BxVXRIaGNETmhhYTZaQlVYdXhFOFdzZWQ3TUw5aDByS1NtaW91RUpmMVVoWkxLQmNpMEg4TEp5eDU2bFZpSVcxVFBLOTBzbmJ5Zzl3MjZSaW5GTkMtOWRIQUwzRkh4a2pKaDNwNzUweXBORzFxSmlKd05ZRnpsaC12UXlCZ2s1ZTlYNVpUa2dHdEgyMkRNdkFkWdIBoAFBVV95cUxPVDl0d3V2WEZwcGl2RmVsa291Mm9ScDlrNHhaVWtYWDZZQUk1Z2NjQVpQZXBCdzhYbUNKVV9rSHlMQlE3T0lMSXhMTHpER1R6V0NqNk5TUGZnUy1PWlpYemxyREVKUTVzS1hyTjdvejViRi1MVmplR2wyRHNweTAxSk1iZTFNRGlNa0lfM3Fpb0tYLUhnSFhhQ2VGNW1XMkV1?oc=5",
+       "date": "2026-12-22T18:37+00:00",
+       "origine": "presse"
+      },
+      {
+       "titre": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+       "source": "The Block",
+       "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+       "date": "2026-12-22T16:23+00:00",
+       "origine": "passionnes"
       }
      ],
      "joueurs": []
@@ -893,5 +874,5 @@
    ]
   }
  ],
- "genere_le": "2026-12-22T06:07+00:00"
+ "genere_le": "2026-12-23T06:07+00:00"
 }
