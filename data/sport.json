@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-23T12:23+00:00",
+ "genere_le": "2026-12-23T20:00+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -2540,14 +2540,14 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-23T12:23+00:00",
+  "genere_le": "2026-12-23T20:00+00:00",
   "matchs": [
    {
     "id": "401874412",
     "date": "2026-12-23T19:00Z",
     "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/23 - 2:00 PM EST",
+    "etat": "in",
+    "detail": "8:55 - 2nd",
     "neutre": true,
     "titre": "AWM New Orleans Bowl",
     "dom": {
@@ -2557,7 +2557,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
      "rang": null,
      "bilan": "10-3",
-     "score": null
+     "score": "10"
     },
     "ext": {
      "nom": "Louisiana",
@@ -2566,7 +2566,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
      "rang": null,
      "bilan": "9-3",
-     "score": null
+     "score": "14"
     }
    },
    {
