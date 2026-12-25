@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-25T00:19+00:00",
+ "genere_le": "2026-12-25T12:18+00:00",
  "cours": [
   {
    "id": "^FCHI",
@@ -7,7 +7,7 @@
    "nom": "CAC 40",
    "valeur": 8382.2,
    "unite": "pts",
-   "variation": 1.39,
+   "variation": 0.32,
    "maj": "2026-12-24T17:05+00:00"
   },
   {
@@ -51,10 +51,10 @@
    "id": "EURUSD=X",
    "sujet": "bourse",
    "nom": "Euro / dollar",
-   "valeur": 1.0709,
+   "valeur": 1.0716,
    "unite": "$",
-   "variation": 0.32,
-   "maj": "2026-12-25T00:18+00:00"
+   "variation": 0.39,
+   "maj": "2026-12-25T07:49+00:00"
   },
   {
    "id": "BZ=F",
@@ -78,31 +78,31 @@
    "id": "bitcoin",
    "sujet": "crypto",
    "nom": "Bitcoin",
-   "valeur": 45902,
+   "valeur": 46889,
    "unite": "€",
-   "variation": 4.28,
+   "variation": 4.02,
    "sur": "24 h",
-   "maj": "2026-12-25T00:17+00:00"
+   "maj": "2026-12-25T12:17+00:00"
   },
   {
    "id": "ethereum",
    "sujet": "crypto",
    "nom": "Ethereum",
-   "valeur": 1454.2,
+   "valeur": 1501.93,
    "unite": "€",
-   "variation": 1.69,
+   "variation": 2.93,
    "sur": "24 h",
-   "maj": "2026-12-25T00:17+00:00"
+   "maj": "2026-12-25T12:18+00:00"
   },
   {
    "id": "solana",
    "sujet": "crypto",
    "nom": "Solana",
-   "valeur": 57.04,
+   "valeur": 58.14,
    "unite": "€",
-   "variation": 3.04,
+   "variation": 2.76,
    "sur": "24 h",
-   "maj": "2026-12-25T00:17+00:00"
+   "maj": "2026-12-25T12:18+00:00"
   }
  ]
 }
