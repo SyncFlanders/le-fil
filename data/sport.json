@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T11:44+00:00",
+ "genere_le": "2026-12-26T18:54+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -2540,14 +2540,14 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-26T11:44+00:00",
+  "genere_le": "2026-12-26T18:54+00:00",
   "matchs": [
    {
     "id": "401874417",
     "date": "2026-12-26T17:00Z",
     "chaine": "ABC",
-    "etat": "pre",
-    "detail": "12/26 - 12:00 PM EST",
+    "etat": "in",
+    "detail": "13:06 - 3rd",
     "neutre": true,
     "titre": "Bad Boy Mowers Pinstripe Bowl",
     "dom": {
@@ -2557,7 +2557,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
      "rang": null,
      "bilan": "7-5",
-     "score": null
+     "score": "7"
     },
     "ext": {
      "nom": "Virginia",
@@ -2566,7 +2566,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
      "rang": null,
      "bilan": "7-5",
-     "score": null
+     "score": "7"
     }
    },
    {
