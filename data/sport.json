@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T23:43+00:00",
+ "genere_le": "2026-12-27T11:51+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -492,20 +492,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "prochains": [
     {
-     "date": "2026-12-27T00:00Z",
-     "competition": "Regular Season",
-     "adversaire": "Toronto Raptors",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-     "domicile": true,
-     "lieu": "Kia Center",
-     "tv": [
-      "NBA League Pass"
-     ],
-     "termine": false,
-     "id": "401910191",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-27T23:00Z",
      "competition": "Regular Season",
      "adversaire": "Milwaukee Bucks",
@@ -533,44 +519,58 @@
      "termine": false,
      "id": "401910212",
      "ligue": ""
+    },
+    {
+     "date": "2026-12-31T20:00Z",
+     "competition": "Regular Season",
+     "adversaire": "Indiana Pacers",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+     "domicile": false,
+     "lieu": "Gainbridge Fieldhouse",
+     "tv": [
+      "NBA League Pass"
+     ],
+     "termine": false,
+     "id": "401910229",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-12-24T00:00Z",
+    "date": "2026-12-27T00:00Z",
     "competition": "Regular Season",
-    "adversaire": "Charlotte Hornets",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "adversaire": "Toronto Raptors",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
     "domicile": true,
     "lieu": "Kia Center",
     "tv": [
      "NBA League Pass"
     ],
     "termine": true,
-    "id": "401910173",
+    "id": "401910191",
     "ligue": "",
-    "score": "114-129",
-    "resultat": "D",
+    "score": "94-84",
+    "resultat": "V",
     "tops": [
      {
       "nom": "Desmond Bane",
       "poste": "Points",
       "numero": "3",
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
-      "valeur": "28"
+      "valeur": "29"
      },
      {
-      "nom": "Jalen Suggs",
+      "nom": "Desmond Bane",
       "poste": "Passes déc.",
-      "numero": "4",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
-      "valeur": "9"
+      "numero": "3",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
+      "valeur": "6"
      },
      {
-      "nom": "Nikola Vucevic",
+      "nom": "Wendell Carter Jr.",
       "poste": "Rebonds",
-      "numero": "9",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/6478.png",
-      "valeur": "8"
+      "numero": "34",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png",
+      "valeur": "12"
      }
     ]
    },
@@ -578,10 +578,10 @@
     "type": "liste",
     "titre": "Cinq de départ du dernier match",
     "match": {
-     "adversaire": "Charlotte Hornets",
-     "date": "2026-12-24T00:00Z",
-     "score": "114-129",
-     "resultat": "D",
+     "adversaire": "Toronto Raptors",
+     "date": "2026-12-27T00:00Z",
+     "score": "94-84",
+     "resultat": "V",
      "domicile": true
     },
     "joueurs": [
@@ -2540,143 +2540,8 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-26T23:43+00:00",
+  "genere_le": "2026-12-27T11:51+00:00",
   "matchs": [
-   {
-    "id": "401874417",
-    "date": "2026-12-26T17:00Z",
-    "chaine": "ABC",
-    "etat": "post",
-    "detail": "Final",
-    "neutre": true,
-    "titre": "Bad Boy Mowers Pinstripe Bowl",
-    "dom": {
-     "nom": "Northwestern",
-     "surnom": "Wildcats",
-     "abr": "NU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
-     "rang": null,
-     "bilan": "8-5",
-     "score": "20"
-    },
-    "ext": {
-     "nom": "Virginia",
-     "surnom": "Cavaliers",
-     "abr": "UVA",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-     "rang": null,
-     "bilan": "7-6",
-     "score": "14"
-    }
-   },
-   {
-    "id": "401874418",
-    "date": "2026-12-26T19:00Z",
-    "chaine": "ESPN",
-    "etat": "post",
-    "detail": "Final",
-    "neutre": true,
-    "titre": "Wasabi Fenway Bowl",
-    "dom": {
-     "nom": "Pittsburgh",
-     "surnom": "Panthers",
-     "abr": "PITT",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-     "rang": null,
-     "bilan": "6-7",
-     "score": "17"
-    },
-    "ext": {
-     "nom": "James Madison",
-     "surnom": "Dukes",
-     "abr": "JMU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
-     "rang": null,
-     "bilan": "10-3",
-     "score": "31"
-    }
-   },
-   {
-    "id": "401874419",
-    "date": "2026-12-26T20:30Z",
-    "chaine": "ABC",
-    "etat": "post",
-    "detail": "Final",
-    "neutre": true,
-    "titre": "Duke's Mayo Bowl",
-    "dom": {
-     "nom": "North Carolina",
-     "surnom": "Tar Heels",
-     "abr": "UNC",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-     "rang": null,
-     "bilan": "6-7",
-     "score": "14"
-    },
-    "ext": {
-     "nom": "Illinois",
-     "surnom": "Fighting Illini",
-     "abr": "ILL",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-     "rang": null,
-     "bilan": "7-6",
-     "score": "35"
-    }
-   },
-   {
-    "id": "401874420",
-    "date": "2026-12-26T22:30Z",
-    "chaine": "ESPN",
-    "etat": "in",
-    "detail": "3:46 - 2nd",
-    "neutre": true,
-    "titre": "68 Ventures Bowl",
-    "dom": {
-     "nom": "Central Michigan",
-     "surnom": "Chippewas",
-     "abr": "CMU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": "10"
-    },
-    "ext": {
-     "nom": "Marshall",
-     "surnom": "Thundering Herd",
-     "abr": "MRSH",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": "14"
-    }
-   },
-   {
-    "id": "401874422",
-    "date": "2026-12-27T00:30Z",
-    "chaine": "ABC",
-    "etat": "pre",
-    "detail": "12/26 - 7:30 PM EST",
-    "neutre": true,
-    "titre": "Cactus Bowl",
-    "dom": {
-     "nom": "UCF",
-     "surnom": "Knights",
-     "abr": "UCF",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    },
-    "ext": {
-     "nom": "Minnesota",
-     "surnom": "Golden Gophers",
-     "abr": "MINN",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    }
-   },
    {
     "id": "401874423",
     "date": "2026-12-28T19:00Z",
