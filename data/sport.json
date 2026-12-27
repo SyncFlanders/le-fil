@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-27T18:55+00:00",
+ "genere_le": "2026-12-27T23:58+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -576,12 +576,12 @@
    },
    "composition": {
     "type": "liste",
-    "titre": "Cinq de départ du dernier match",
+    "titre": "Cinq de départ",
     "match": {
-     "adversaire": "Toronto Raptors",
-     "date": "2026-12-27T00:00Z",
-     "score": "94-84",
-     "resultat": "V",
+     "adversaire": "Milwaukee Bucks",
+     "date": "2026-12-27T23:00Z",
+     "score": null,
+     "resultat": null,
      "domicile": true
     },
     "joueurs": [
@@ -2540,7 +2540,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-27T18:55+00:00",
+  "genere_le": "2026-12-27T23:58+00:00",
   "matchs": [
    {
     "id": "401874423",
