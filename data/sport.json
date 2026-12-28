@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-27T23:58+00:00",
+ "genere_le": "2026-12-28T14:24+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -244,20 +244,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
    "prochains": [
     {
-     "date": "2026-12-28T01:20Z",
-     "competition": "Regular Season",
-     "adversaire": "Dallas Cowboys",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-     "domicile": false,
-     "lieu": "AT&T Stadium",
-     "tv": [
-      "NBC"
-     ],
-     "termine": false,
-     "id": "401873154",
-     "ligue": ""
-    },
-    {
      "date": "2027-01-02T21:30Z",
      "competition": "Regular Season",
      "adversaire": "Washington Commanders",
@@ -285,48 +271,48 @@
     }
    ],
    "dernier": {
-    "date": "2026-12-20T18:00Z",
+    "date": "2026-12-28T01:20Z",
     "competition": "Regular Season",
-    "adversaire": "Houston Texans",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+    "adversaire": "Dallas Cowboys",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
     "domicile": false,
-    "lieu": "Reliant Stadium",
+    "lieu": "AT&T Stadium",
     "tv": [
-     "CBS"
+     "NBC"
     ],
     "termine": true,
-    "id": "401873132",
+    "id": "401873154",
     "ligue": "",
-    "score": "16-10",
+    "score": "30-24",
     "resultat": "V",
     "tops": [
      {
-      "nom": "Quinn Ewers",
+      "nom": "Trevor Lawrence",
       "poste": "Passes",
-      "numero": "10",
-      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4889929.png",
-      "valeur": "11/23, 80 yds, 1 int."
+      "numero": "16",
+      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
+      "valeur": "12/24, 141 yds, 2 TD, 1 int."
      },
      {
-      "nom": "Bhayshul Tuten",
+      "nom": "J.K. Dobbins",
       "poste": "Course",
-      "numero": "33",
-      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4882093.png",
-      "valeur": "21 courses, 70 yds, 1 TD"
+      "numero": "27",
+      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4241985.png",
+      "valeur": "13 courses, 79 yds"
      },
      {
-      "nom": "Parker Washington",
+      "nom": "Jakobi Meyers",
       "poste": "Réception",
-      "numero": "11",
-      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4432620.png",
-      "valeur": "5 réc., 33 yds"
+      "numero": "3",
+      "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3916433.png",
+      "valeur": "4 réc., 41 yds, 1 TD"
      },
      {
       "nom": "Josh Hines-Allen",
       "poste": "Sacks",
       "numero": "41",
       "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3915239.png",
-      "valeur": "1"
+      "valeur": "2"
      }
     ]
    },
@@ -492,21 +478,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "prochains": [
     {
-     "date": "2026-12-27T23:00Z",
-     "competition": "Regular Season",
-     "adversaire": "Milwaukee Bucks",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-     "domicile": true,
-     "lieu": "Kia Center",
-     "tv": [
-      "NBA League Pass",
-      "MyMi"
-     ],
-     "termine": false,
-     "id": "401910199",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-30T00:00Z",
      "competition": "Regular Season",
      "adversaire": "Charlotte Hornets",
@@ -533,55 +504,70 @@
      "termine": false,
      "id": "401910229",
      "ligue": ""
+    },
+    {
+     "date": "2027-01-02T00:30Z",
+     "competition": "Regular Season",
+     "adversaire": "Detroit Pistons",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+     "domicile": false,
+     "lieu": "Little Caesars Arena",
+     "tv": [
+      "NBA TV"
+     ],
+     "termine": false,
+     "id": "401910236",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-12-27T00:00Z",
+    "date": "2026-12-27T23:00Z",
     "competition": "Regular Season",
-    "adversaire": "Toronto Raptors",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+    "adversaire": "Milwaukee Bucks",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
     "domicile": true,
     "lieu": "Kia Center",
     "tv": [
-     "NBA League Pass"
+     "NBA League Pass",
+     "MyMi"
     ],
     "termine": true,
-    "id": "401910191",
+    "id": "401910199",
     "ligue": "",
-    "score": "94-84",
+    "score": "113-92",
     "resultat": "V",
     "tops": [
      {
-      "nom": "Desmond Bane",
+      "nom": "Kevin Porter Jr.",
       "poste": "Points",
-      "numero": "3",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
-      "valeur": "29"
-     },
-     {
-      "nom": "Desmond Bane",
-      "poste": "Passes déc.",
-      "numero": "3",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
-      "valeur": "6"
+      "numero": "7",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
+      "valeur": "27"
      },
      {
       "nom": "Wendell Carter Jr.",
-      "poste": "Rebonds",
+      "poste": "Passes déc.",
       "numero": "34",
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png",
-      "valeur": "12"
+      "valeur": "6"
+     },
+     {
+      "nom": "Kevin Porter Jr.",
+      "poste": "Rebonds",
+      "numero": "7",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
+      "valeur": "8"
      }
     ]
    },
    "composition": {
     "type": "liste",
-    "titre": "Cinq de départ",
+    "titre": "Cinq de départ du dernier match",
     "match": {
      "adversaire": "Milwaukee Bucks",
      "date": "2026-12-27T23:00Z",
-     "score": null,
-     "resultat": null,
+     "score": "113-92",
+     "resultat": "V",
      "domicile": true
     },
     "joueurs": [
@@ -724,7 +710,7 @@
   "mario rivas": {
    "nom": "Mario Rivas",
    "equipe": "real-madrid",
-   "poste": "Défenseur",
+   "poste": "Attaquant",
    "numero": "33",
    "essai_wiki": "2026-12-26T00:06+00:00"
   },
@@ -2540,7 +2526,7 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-27T23:58+00:00",
+  "genere_le": "2026-12-28T14:24+00:00",
   "matchs": [
    {
     "id": "401874423",
