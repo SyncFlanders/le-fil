@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T01:08+00:00",
+ "genere_le": "2026-12-29T13:37+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -2525,35 +2525,8 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-29T01:08+00:00",
+  "genere_le": "2026-12-29T13:37+00:00",
   "matchs": [
-   {
-    "id": "401874423",
-    "date": "2026-12-28T19:00Z",
-    "chaine": "ESPN",
-    "etat": "post",
-    "detail": "Final",
-    "neutre": true,
-    "titre": "Freedom Mortgage Military Bowl",
-    "dom": {
-     "nom": "Virginia Tech",
-     "surnom": "Hokies",
-     "abr": "VT",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
-     "rang": null,
-     "bilan": "6-7",
-     "score": "18"
-    },
-    "ext": {
-     "nom": "Army",
-     "surnom": "Black Knights",
-     "abr": "ARMY",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
-     "rang": null,
-     "bilan": "8-5",
-     "score": "34"
-    }
-   },
    {
     "id": "401874424",
     "date": "2026-12-29T19:00Z",
