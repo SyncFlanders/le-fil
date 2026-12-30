@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T21:15+00:00",
+ "genere_le": "2026-12-30T12:54+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -434,10 +434,10 @@
         "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4240610.png"
        },
        {
-        "nom": "Dennis Gardeck",
+        "nom": "Jalen McLeod",
         "poste": "Linebacker",
-        "numero": "47",
-        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4334300.png"
+        "numero": "35",
+        "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4576129.png"
        },
        {
         "nom": "Travis Hunter",
@@ -479,20 +479,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "prochains": [
     {
-     "date": "2026-12-30T00:00Z",
-     "competition": "Regular Season",
-     "adversaire": "Charlotte Hornets",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-     "domicile": false,
-     "lieu": "Spectrum Center",
-     "tv": [
-      "NBA League Pass"
-     ],
-     "termine": false,
-     "id": "401910212",
-     "ligue": ""
-    },
-    {
      "date": "2026-12-31T20:00Z",
      "competition": "Regular Season",
      "adversaire": "Indiana Pacers",
@@ -517,44 +503,58 @@
      "termine": false,
      "id": "401910236",
      "ligue": ""
+    },
+    {
+     "date": "2027-01-03T23:00Z",
+     "competition": "Regular Season",
+     "adversaire": "Memphis Grizzlies",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+     "domicile": true,
+     "lieu": "Kia Center",
+     "tv": [
+      "NBA League Pass",
+      "DAZN MEM"
+     ],
+     "termine": false,
+     "id": "401910253",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-12-27T23:00Z",
+    "date": "2026-12-30T00:00Z",
     "competition": "Regular Season",
-    "adversaire": "Milwaukee Bucks",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-    "domicile": true,
-    "lieu": "Kia Center",
+    "adversaire": "Charlotte Hornets",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "domicile": false,
+    "lieu": "Spectrum Center",
     "tv": [
-     "NBA League Pass",
-     "MyMi"
+     "NBA League Pass"
     ],
     "termine": true,
-    "id": "401910199",
+    "id": "401910212",
     "ligue": "",
-    "score": "113-92",
-    "resultat": "V",
+    "score": "79-102",
+    "resultat": "D",
     "tops": [
      {
       "nom": "Kevin Porter Jr.",
       "poste": "Points",
       "numero": "7",
       "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
-      "valeur": "27"
+      "valeur": "19"
      },
      {
-      "nom": "Wendell Carter Jr.",
+      "nom": "Anthony Black",
       "poste": "Passes déc.",
-      "numero": "34",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png",
+      "numero": "0",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4712849.png",
       "valeur": "6"
      },
      {
-      "nom": "Kevin Porter Jr.",
+      "nom": "Tristan da Silva",
       "poste": "Rebonds",
-      "numero": "7",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
+      "numero": "23",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png",
       "valeur": "8"
      }
     ]
@@ -563,11 +563,11 @@
     "type": "liste",
     "titre": "Cinq de départ du dernier match",
     "match": {
-     "adversaire": "Milwaukee Bucks",
-     "date": "2026-12-27T23:00Z",
-     "score": "113-92",
-     "resultat": "V",
-     "domicile": true
+     "adversaire": "Charlotte Hornets",
+     "date": "2026-12-30T00:00Z",
+     "score": "79-102",
+     "resultat": "D",
+     "domicile": false
     },
     "joueurs": [
      {
@@ -709,7 +709,7 @@
   "mario rivas": {
    "nom": "Mario Rivas",
    "equipe": "real-madrid",
-   "poste": "Attaquant",
+   "poste": "Défenseur",
    "numero": "33",
    "essai_wiki": "2026-12-26T00:06+00:00"
   },
@@ -1779,6 +1779,14 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685415.png",
    "credit": "ESPN"
   },
+  "michael jordan": {
+   "nom": "Michael Jordan",
+   "equipe": "jaguars",
+   "poste": "Garde",
+   "numero": "",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4040622.png",
+   "credit": "ESPN"
+  },
   "tanner koziol": {
    "nom": "Tanner Koziol",
    "equipe": "jaguars",
@@ -1921,14 +1929,6 @@
    "poste": "Tackle défensif",
    "numero": "90",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4381558.png",
-   "credit": "ESPN"
-  },
-  "dennis gardeck": {
-   "nom": "Dennis Gardeck",
-   "equipe": "jaguars",
-   "poste": "Linebacker",
-   "numero": "47",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4334300.png",
    "credit": "ESPN"
   },
   "davon godchaux": {
@@ -2153,6 +2153,14 @@
    "poste": "Défensif de ligne",
    "numero": "58",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/5121433.png",
+   "credit": "ESPN"
+  },
+  "dennis gardeck": {
+   "nom": "Dennis Gardeck",
+   "equipe": "jaguars",
+   "poste": "Linebacker",
+   "numero": "47",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4334300.png",
    "credit": "ESPN"
   },
   "b j green ii": {
@@ -2525,89 +2533,8 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-29T21:15+00:00",
+  "genere_le": "2026-12-30T12:54+00:00",
   "matchs": [
-   {
-    "id": "401874424",
-    "date": "2026-12-29T19:00Z",
-    "chaine": "ESPN",
-    "etat": "in",
-    "detail": "13:50 - 3rd",
-    "neutre": true,
-    "titre": "JLab Birmingham Bowl",
-    "dom": {
-     "nom": "South Carolina",
-     "surnom": "Gamecocks",
-     "abr": "SC",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": "21"
-    },
-    "ext": {
-     "nom": "East Carolina",
-     "surnom": "Pirates",
-     "abr": "ECU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": "24"
-    }
-   },
-   {
-    "id": "401874425",
-    "date": "2026-12-29T22:30Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/29 - 5:30 PM EST",
-    "neutre": true,
-    "titre": "Pop-Tarts Bowl",
-    "dom": {
-     "nom": "Clemson",
-     "surnom": "Tigers",
-     "abr": "CLEM",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
-     "rang": null,
-     "bilan": "8-4",
-     "score": null
-    },
-    "ext": {
-     "nom": "Oklahoma State",
-     "surnom": "Cowboys",
-     "abr": "OKST",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
-     "rang": null,
-     "bilan": "8-4",
-     "score": null
-    }
-   },
-   {
-    "id": "401874426",
-    "date": "2026-12-30T02:00Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/29 - 9:00 PM EST",
-    "neutre": true,
-    "titre": "Valero Alamo Bowl",
-    "dom": {
-     "nom": "Oregon",
-     "surnom": "Ducks",
-     "abr": "ORE",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-     "rang": 17,
-     "bilan": "8-4",
-     "score": null
-    },
-    "ext": {
-     "nom": "Houston",
-     "surnom": "Cougars",
-     "abr": "HOU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-     "rang": 18,
-     "bilan": "9-3",
-     "score": null
-    }
-   },
    {
     "id": "401874427",
     "date": "2026-12-30T16:30Z",

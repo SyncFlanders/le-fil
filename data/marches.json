@@ -1,23 +1,23 @@
 {
- "genere_le": "2026-12-29T21:15+00:00",
+ "genere_le": "2026-12-30T12:54+00:00",
  "cours": [
   {
    "id": "^FCHI",
    "sujet": "bourse",
    "nom": "CAC 40",
-   "valeur": 8396.09,
+   "valeur": 8392.83,
    "unite": "pts",
-   "variation": -0.06,
-   "maj": "2026-12-29T17:05+00:00"
+   "variation": -0.04,
+   "maj": "2026-12-30T12:39+00:00"
   },
   {
    "id": "^STOXX50E",
    "sujet": "bourse",
    "nom": "Euro Stoxx 50",
-   "valeur": 6296.88,
+   "valeur": 6304.66,
    "unite": "pts",
-   "variation": 0.1,
-   "maj": "2026-12-29T17:00+00:00"
+   "variation": 0.12,
+   "maj": "2026-12-30T12:39+00:00"
   },
   {
    "id": "^GSPC",
@@ -26,7 +26,7 @@
    "valeur": 7393.4,
    "unite": "pts",
    "variation": -0.34,
-   "maj": "2026-12-29T21:15+00:00"
+   "maj": "2026-12-29T21:36+00:00"
   },
   {
    "id": "^IXIC",
@@ -35,7 +35,7 @@
    "valeur": 24936.332,
    "unite": "pts",
    "variation": -0.61,
-   "maj": "2026-12-29T21:15+00:00"
+   "maj": "2026-12-29T22:15+00:00"
   },
   {
    "id": "^TNX",
@@ -51,10 +51,10 @@
    "id": "EURUSD=X",
    "sujet": "bourse",
    "nom": "Euro / dollar",
-   "valeur": 1.063,
+   "valeur": 1.0609,
    "unite": "$",
-   "variation": -0.64,
-   "maj": "2026-12-29T21:15+00:00"
+   "variation": -0.63,
+   "maj": "2026-12-30T12:53+00:00"
   },
   {
    "id": "BZ=F",
@@ -69,40 +69,40 @@
    "id": "GC=F",
    "sujet": "bourse",
    "nom": "Or (once)",
-   "valeur": 3553.0,
+   "valeur": 3540.4,
    "unite": "$",
-   "variation": -1.39,
-   "maj": "2026-12-29T21:05+00:00"
+   "variation": -0.67,
+   "maj": "2026-12-30T12:44+00:00"
   },
   {
    "id": "bitcoin",
    "sujet": "crypto",
    "nom": "Bitcoin",
-   "valeur": 45152,
+   "valeur": 45873,
    "unite": "€",
-   "variation": -0.96,
+   "variation": 1.21,
    "sur": "24 h",
-   "maj": "2026-12-29T21:15+00:00"
+   "maj": "2026-12-30T12:54+00:00"
   },
   {
    "id": "ethereum",
    "sujet": "crypto",
    "nom": "Ethereum",
-   "valeur": 1445.28,
+   "valeur": 1487.46,
    "unite": "€",
-   "variation": -0.95,
+   "variation": 2.45,
    "sur": "24 h",
-   "maj": "2026-12-29T21:15+00:00"
+   "maj": "2026-12-30T12:54+00:00"
   },
   {
    "id": "solana",
    "sujet": "crypto",
    "nom": "Solana",
-   "valeur": 55.61,
+   "valeur": 56.86,
    "unite": "€",
-   "variation": -0.01,
+   "variation": 1.85,
    "sur": "24 h",
-   "maj": "2026-12-29T21:15+00:00"
+   "maj": "2026-12-30T12:53+00:00"
   }
  ]
 }
