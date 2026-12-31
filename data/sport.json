@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-30T20:48+00:00",
+ "genere_le": "2026-12-31T13:11+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -2331,14 +2331,6 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429111.png",
    "credit": "ESPN"
   },
-  "trebor pena": {
-   "nom": "Trebor Pena",
-   "equipe": "jaguars",
-   "poste": "Receveur",
-   "numero": "86",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4575862.png",
-   "credit": "ESPN"
-  },
   "j'mari taylor": {
    "nom": "J'Mari Taylor",
    "equipe": "jaguars",
@@ -2369,6 +2361,14 @@
    "poste": "Tackle offensif",
    "numero": "",
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/3120502.png",
+   "credit": "ESPN"
+  },
+  "kindle vildor": {
+   "nom": "Kindle Vildor",
+   "equipe": "jaguars",
+   "poste": "Cornerback",
+   "numero": "",
+   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4036651.png",
    "credit": "ESPN"
   },
   "michael wortham": {
@@ -2533,62 +2533,8 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-30T20:48+00:00",
+  "genere_le": "2026-12-31T13:11+00:00",
   "matchs": [
-   {
-    "id": "401874427",
-    "date": "2026-12-30T16:30Z",
-    "chaine": "ESPN",
-    "etat": "post",
-    "detail": "Final",
-    "neutre": true,
-    "titre": "TaxSlayer Gator Bowl",
-    "dom": {
-     "nom": "Auburn",
-     "surnom": "Tigers",
-     "abr": "AUB",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-     "rang": 23,
-     "bilan": "9-4",
-     "score": "61"
-    },
-    "ext": {
-     "nom": "Louisville",
-     "surnom": "Cardinals",
-     "abr": "LOU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-     "rang": null,
-     "bilan": "8-5",
-     "score": "17"
-    }
-   },
-   {
-    "id": "401874428",
-    "date": "2026-12-30T20:00Z",
-    "chaine": "ESPN",
-    "etat": "in",
-    "detail": "End of 1st",
-    "neutre": true,
-    "titre": "Liberty Mutual Music City Bowl",
-    "dom": {
-     "nom": "Kentucky",
-     "surnom": "Wildcats",
-     "abr": "UK",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-     "rang": 24,
-     "bilan": "8-4",
-     "score": "7"
-    },
-    "ext": {
-     "nom": "Penn State",
-     "surnom": "Nittany Lions",
-     "abr": "PSU",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": "7"
-    }
-   },
    {
     "id": "401874429",
     "date": "2026-12-31T17:00Z",
