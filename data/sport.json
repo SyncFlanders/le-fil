@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-31T13:11+00:00",
+ "genere_le": "2026-12-31T20:57+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -220,25 +220,91 @@
   "florida-gators": {
    "nom": "Florida Gators",
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-   "prochains": [
-    {
-     "date": "2026-12-31T17:00Z",
-     "competition": "Postseason",
+   "prochains": [],
+   "dernier": {
+    "date": "2026-12-31T17:00Z",
+    "competition": "Postseason",
+    "adversaire": "Nebraska Cornhuskers",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "domicile": false,
+    "lieu": "Raymond James Stadium",
+    "tv": [
+     "ESPN",
+     "ERADM"
+    ],
+    "termine": true,
+    "id": "401874429",
+    "ligue": "",
+    "score": "18-22",
+    "resultat": "D",
+    "tops": [
+     {
+      "nom": "Aaron Philo",
+      "poste": "Passes",
+      "numero": "12",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5132812.png",
+      "valeur": "23/31, 212 yds"
+     },
+     {
+      "nom": "Duke Clark",
+      "poste": "Course",
+      "numero": "20",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5295815.png",
+      "valeur": "13 courses, 90 yds, 1 TD"
+     },
+     {
+      "nom": "Luke Harpring",
+      "poste": "Réception",
+      "numero": "15",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5218907.png",
+      "valeur": "3 réc., 57 yds"
+     },
+     {
+      "nom": "Emmanuel Oyebadejo",
+      "poste": "Sacks",
+      "numero": "99",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5226569.png",
+      "valeur": "1"
+     }
+    ]
+   },
+   "composition": {
+    "type": "liste",
+    "titre": "Joueurs clés du dernier match",
+    "match": {
      "adversaire": "Nebraska Cornhuskers",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-     "domicile": false,
-     "lieu": "Raymond James Stadium",
-     "tv": [
-      "ESPN",
-      "ERADM"
-     ],
-     "termine": false,
-     "id": "401874429",
-     "ligue": ""
-    }
-   ],
-   "dernier": null,
-   "composition": null
+     "date": "2026-12-31T17:00Z",
+     "score": "18-22",
+     "resultat": "D",
+     "domicile": false
+    },
+    "joueurs": [
+     {
+      "nom": "Aaron Philo",
+      "poste": "Passes",
+      "numero": "12",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5132812.png"
+     },
+     {
+      "nom": "Duke Clark",
+      "poste": "Course",
+      "numero": "20",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5295815.png"
+     },
+     {
+      "nom": "Luke Harpring",
+      "poste": "Réception",
+      "numero": "15",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5218907.png"
+     },
+     {
+      "nom": "J'Vari Flowers",
+      "poste": "Défense",
+      "numero": "6",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5161809.png"
+     }
+    ]
+   }
   },
   "jaguars": {
    "nom": "Jacksonville Jaguars",
@@ -561,12 +627,12 @@
    },
    "composition": {
     "type": "liste",
-    "titre": "Cinq de départ du dernier match",
+    "titre": "Cinq de départ",
     "match": {
-     "adversaire": "Charlotte Hornets",
-     "date": "2026-12-30T00:00Z",
-     "score": "79-102",
-     "resultat": "D",
+     "adversaire": "Indiana Pacers",
+     "date": "2026-12-31T20:00Z",
+     "score": null,
+     "resultat": null,
      "domicile": false
     },
     "joueurs": [
@@ -2533,14 +2599,14 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-31T13:11+00:00",
+  "genere_le": "2026-12-31T20:57+00:00",
   "matchs": [
    {
     "id": "401874429",
     "date": "2026-12-31T17:00Z",
     "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/31 - 12:00 PM EST",
+    "etat": "post",
+    "detail": "Final",
     "neutre": true,
     "titre": "ReliaQuest Bowl",
     "dom": {
@@ -2549,8 +2615,8 @@
      "abr": "NEB",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
      "rang": null,
-     "bilan": "7-5",
-     "score": null
+     "bilan": "8-5",
+     "score": "22"
     },
     "ext": {
      "nom": "Florida",
@@ -2558,16 +2624,16 @@
      "abr": "FLA",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
      "rang": 19,
-     "bilan": "8-4",
-     "score": null
+     "bilan": "8-5",
+     "score": "18"
     }
    },
    {
     "id": "401874430",
     "date": "2026-12-31T20:45Z",
     "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/31 - 3:45 PM EST",
+    "etat": "in",
+    "detail": "11:15 - 1st",
     "neutre": true,
     "titre": "Las Vegas Bowl Presented by AWM",
     "dom": {
@@ -2577,7 +2643,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
      "rang": 21,
      "bilan": "8-4",
-     "score": null
+     "score": "0"
     },
     "ext": {
      "nom": "USC",
@@ -2586,7 +2652,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
      "rang": 12,
      "bilan": "9-3",
-     "score": null
+     "score": "0"
     }
    },
    {
