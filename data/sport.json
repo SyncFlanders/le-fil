@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-31T20:57+00:00",
+ "genere_le": "2027-01-01T13:43+00:00",
  "equipes": {
   "real-madrid": {
    "nom": "Real Madrid",
@@ -545,20 +545,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "prochains": [
     {
-     "date": "2026-12-31T20:00Z",
-     "competition": "Regular Season",
-     "adversaire": "Indiana Pacers",
-     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-     "domicile": false,
-     "lieu": "Gainbridge Fieldhouse",
-     "tv": [
-      "NBA League Pass"
-     ],
-     "termine": false,
-     "id": "401910229",
-     "ligue": ""
-    },
-    {
      "date": "2027-01-02T00:30Z",
      "competition": "Regular Season",
      "adversaire": "Detroit Pistons",
@@ -584,55 +570,70 @@
      "termine": false,
      "id": "401910253",
      "ligue": ""
+    },
+    {
+     "date": "2027-01-06T00:00Z",
+     "competition": "Regular Season",
+     "adversaire": "LA Clippers",
+     "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+     "domicile": true,
+     "lieu": "Kia Center",
+     "tv": [
+      "NBA League Pass",
+      "ClipperVision"
+     ],
+     "termine": false,
+     "id": "401910267",
+     "ligue": ""
     }
    ],
    "dernier": {
-    "date": "2026-12-30T00:00Z",
+    "date": "2026-12-31T20:00Z",
     "competition": "Regular Season",
-    "adversaire": "Charlotte Hornets",
-    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "adversaire": "Indiana Pacers",
+    "logo_adversaire": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
     "domicile": false,
-    "lieu": "Spectrum Center",
+    "lieu": "Gainbridge Fieldhouse",
     "tv": [
      "NBA League Pass"
     ],
     "termine": true,
-    "id": "401910212",
+    "id": "401910229",
     "ligue": "",
-    "score": "79-102",
-    "resultat": "D",
+    "score": "135-110",
+    "resultat": "V",
     "tops": [
      {
-      "nom": "Kevin Porter Jr.",
+      "nom": "Desmond Bane",
       "poste": "Points",
-      "numero": "7",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
-      "valeur": "19"
+      "numero": "3",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
+      "valeur": "22"
      },
      {
-      "nom": "Anthony Black",
+      "nom": "Jalen Suggs",
       "poste": "Passes déc.",
-      "numero": "0",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4712849.png",
-      "valeur": "6"
+      "numero": "4",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
+      "valeur": "13"
      },
      {
-      "nom": "Tristan da Silva",
+      "nom": "Nikola Vucevic",
       "poste": "Rebonds",
-      "numero": "23",
-      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png",
-      "valeur": "8"
+      "numero": "9",
+      "photo": "https://a.espncdn.com/i/headshots/nba/players/full/6478.png",
+      "valeur": "9"
      }
     ]
    },
    "composition": {
     "type": "liste",
-    "titre": "Cinq de départ",
+    "titre": "Cinq de départ du dernier match",
     "match": {
      "adversaire": "Indiana Pacers",
      "date": "2026-12-31T20:00Z",
-     "score": null,
-     "resultat": null,
+     "score": "135-110",
+     "resultat": "V",
      "domicile": false
     },
     "joueurs": [
@@ -775,7 +776,7 @@
   "mario rivas": {
    "nom": "Mario Rivas",
    "equipe": "real-madrid",
-   "poste": "Défenseur",
+   "poste": "Attaquant",
    "numero": "33",
    "essai_wiki": "2026-12-26T00:06+00:00"
   },
@@ -792,7 +793,7 @@
    "equipe": "real-madrid",
    "poste": "Défenseur",
    "numero": "40",
-   "essai_wiki": "2026-12-25T12:18+00:00"
+   "essai_wiki": "2027-01-01T13:43+00:00"
   },
   "raul asencio": {
    "nom": "Raúl Asencio",
@@ -951,7 +952,7 @@
    "equipe": "real-madrid",
    "poste": "Attaquant",
    "numero": "41",
-   "essai_wiki": "2026-12-25T12:18+00:00"
+   "essai_wiki": "2027-01-01T13:43+00:00"
   },
   "alexis ciria": {
    "nom": "Alexis Ciria",
@@ -2061,14 +2062,6 @@
    "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4576129.png",
    "credit": "ESPN"
   },
-  "kaevon merriweather": {
-   "nom": "Kaevon Merriweather",
-   "equipe": "jaguars",
-   "poste": "Safety",
-   "numero": "26",
-   "photo": "https://a.espncdn.com/i/headshots/nfl/players/full/4360502.png",
-   "credit": "ESPN"
-  },
   "ventrell miller": {
    "nom": "Ventrell Miller",
    "equipe": "jaguars",
@@ -2599,89 +2592,8 @@
   }
  },
  "college_disney": {
-  "genere_le": "2026-12-31T20:57+00:00",
+  "genere_le": "2027-01-01T13:43+00:00",
   "matchs": [
-   {
-    "id": "401874429",
-    "date": "2026-12-31T17:00Z",
-    "chaine": "ESPN",
-    "etat": "post",
-    "detail": "Final",
-    "neutre": true,
-    "titre": "ReliaQuest Bowl",
-    "dom": {
-     "nom": "Nebraska",
-     "surnom": "Cornhuskers",
-     "abr": "NEB",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-     "rang": null,
-     "bilan": "8-5",
-     "score": "22"
-    },
-    "ext": {
-     "nom": "Florida",
-     "surnom": "Gators",
-     "abr": "FLA",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-     "rang": 19,
-     "bilan": "8-5",
-     "score": "18"
-    }
-   },
-   {
-    "id": "401874430",
-    "date": "2026-12-31T20:45Z",
-    "chaine": "ESPN",
-    "etat": "in",
-    "detail": "11:15 - 1st",
-    "neutre": true,
-    "titre": "Las Vegas Bowl Presented by AWM",
-    "dom": {
-     "nom": "Ole Miss",
-     "surnom": "Rebels",
-     "abr": "MISS",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-     "rang": 21,
-     "bilan": "8-4",
-     "score": "0"
-    },
-    "ext": {
-     "nom": "USC",
-     "surnom": "Trojans",
-     "abr": "USC",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-     "rang": 12,
-     "bilan": "9-3",
-     "score": "0"
-    }
-   },
-   {
-    "id": "401874431",
-    "date": "2027-01-01T00:30Z",
-    "chaine": "ESPN",
-    "etat": "pre",
-    "detail": "12/31 - 7:30 PM EST",
-    "neutre": true,
-    "titre": "Kinder's Texas Bowl",
-    "dom": {
-     "nom": "Missouri",
-     "surnom": "Tigers",
-     "abr": "MIZ",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-     "rang": null,
-     "bilan": "7-5",
-     "score": null
-    },
-    "ext": {
-     "nom": "Baylor",
-     "surnom": "Bears",
-     "abr": "BAY",
-     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
-     "rang": null,
-     "bilan": "6-6",
-     "score": null
-    }
-   },
    {
     "id": "401874342",
     "date": "2027-01-01T21:00Z",
