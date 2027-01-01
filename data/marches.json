@@ -1,5 +1,5 @@
 {
- "genere_le": "2027-01-01T13:44+00:00",
+ "genere_le": "2027-01-01T21:22+00:00",
  "cours": [
   {
    "id": "^FCHI",
@@ -78,31 +78,31 @@
    "id": "bitcoin",
    "sujet": "crypto",
    "nom": "Bitcoin",
-   "valeur": 46947,
+   "valeur": 45478,
    "unite": "€",
-   "variation": -2.35,
+   "variation": -2.82,
    "sur": "24 h",
-   "maj": "2027-01-01T13:43+00:00"
+   "maj": "2027-01-01T21:21+00:00"
   },
   {
    "id": "ethereum",
    "sujet": "crypto",
    "nom": "Ethereum",
-   "valeur": 1539.11,
+   "valeur": 1489.43,
    "unite": "€",
-   "variation": -0.47,
+   "variation": -1.38,
    "sur": "24 h",
-   "maj": "2027-01-01T13:43+00:00"
+   "maj": "2027-01-01T21:21+00:00"
   },
   {
    "id": "solana",
    "sujet": "crypto",
    "nom": "Solana",
-   "valeur": 57.84,
+   "valeur": 56.24,
    "unite": "€",
-   "variation": -2.19,
+   "variation": -0.84,
    "sur": "24 h",
-   "maj": "2027-01-01T13:43+00:00"
+   "maj": "2027-01-01T21:21+00:00"
   }
  ]
 }
